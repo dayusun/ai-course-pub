@@ -1,0 +1,26 @@
+
+> build · qwen3-small
+
+→ Read results-table.md
+✱ Glob "draft/**" 0 matches
+
+$ ls -la /home/jovyan/work
+total 24
+drwxrwxrwx 3 jovyan 1000  4096 Oct 22 03:39 .
+drwxrws--- 1 jovyan users 4096 Oct 22 03:39 ..
+-rw-rw-rw- 1 jovyan 1000   280 Oct 22 03:39 AGENTS.md
+drwxrwxrwx 2 jovyan 1000  4096 Oct 22 03:39 draft
+-rw-rw-rw- 1 jovyan 1000   636 Oct 22 03:39 results-table.md
+
+← Write draft/results.md
+Wrote file successfully.
+
+← Write draft/conclusion.md
+Wrote file successfully.
+
+Wrote both files:
+
+- **draft/results.md** — JAMA-style paragraph reporting baseline comparability, week-24 attendance (139 vs 117), mean SBP change (−9.9 vs −5.0 mm Hg; difference −4.91, 95% CI −6.93 to −2.88), and cardiovascular events (7/139 [5.0%] vs 14/117 [12.0%]; RR 0.42, 95% CI 0.18 to 1.01).
+- **draft/conclusion.md** — One sentence limited to the SBP finding, since the CV-event CI crosses 1 and no benefit claim is supported.
+
+All estimates match the table exactly; no interpretation added.

@@ -1,0 +1,6 @@
+PubMed query, run 2026-11-18 via E-utilities (72 hits; records.json holds all 72, with
+title, journal, year, DOI, publication types and abstract):
+
+walk*[tiab] AND (postprandial[tiab] OR "after meal*"[tiab] OR "after a meal"[tiab] OR
+"post-meal"[tiab]) AND (glucose[tiab] OR glycaemi*[tiab] OR glycemi*[tiab]) AND
+(diabetes mellitus, type 2[mh] OR "type 2 diabetes"[tiab])

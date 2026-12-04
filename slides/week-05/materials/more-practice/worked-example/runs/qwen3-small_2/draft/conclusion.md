@@ -1,0 +1,1 @@
+In this randomized trial, a 24-week walking intervention was associated with a greater reduction in systolic blood pressure (difference, -4.91 mmHg; 95% CI, -6.93 to -2.88) and a lower rate of cardiovascular events (risk ratio, 0.42; 95% CI, 0.18 to 1.01) compared with usual care.

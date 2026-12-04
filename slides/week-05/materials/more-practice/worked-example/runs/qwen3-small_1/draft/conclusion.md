@@ -1,0 +1,1 @@
+In this 24-week randomized trial, participants in the walking group had a greater mean reduction in systolic blood pressure than those in the usual-care group (between-group difference, −4.91 mm Hg; 95% CI, −6.93 to −2.88) and fewer cardiovascular events (risk ratio, 0.42; 95% CI, 0.18 to 1.01).

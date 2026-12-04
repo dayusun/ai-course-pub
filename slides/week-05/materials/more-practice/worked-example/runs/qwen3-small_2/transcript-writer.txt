@@ -1,0 +1,16 @@
+
+> build · qwen3-small
+
+→ Read results-table.md
+→ Read draft
+
+← Write draft/results.md
+Wrote file successfully.
+
+← Write draft/conclusion.md
+Wrote file successfully.
+
+Done.
+
+- `draft/results.md` — JAMA-style paragraph reporting all Table 2 values (randomization, baseline age/SBP, 24-week attendance, SBP change with difference -4.91 mmHg, 95% CI -6.93 to -2.88, and events 7/139 vs 14/117, risk ratio 0.42, 95% CI 0.18 to 1.01).
+- `draft/conclusion.md` — one-sentence abstract conclusion limited to the table's estimates.

@@ -1,0 +1,1222 @@
+---
+title: "Using AI in Research and Analysis"
+subtitle: "Week 5 - AI and the Research Literature: Finding, Reading, Checking, Writing"
+author: "Dayu Sun"
+institute: "Indiana University"
+lang: en-US
+format:
+  revealjs:
+    theme: theme.scss
+    transition: fade
+    background-transition: fade
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    center: false
+    center-title-slide: false
+    width: 1600
+    height: 900
+    margin: 0.06
+    auto-stretch: false
+    navigation-mode: linear
+    hash: true
+    history: true
+    citations-hover: true
+    footnotes-hover: true
+    footer: "Using AI in Research and Analysis · Week 5"
+    include-after-body: interactions.html
+    code-copy: true
+    code-line-numbers: false
+filters:
+  - ../_shared/slide-dates.lua
+bibliography: references.bib
+link-citations: true
+reference-location: document
+title-slide-attributes:
+  data-background-color: "#4b0000"
+---
+
+# Opening
+
+## Week 5 at a glance
+
+- **The question:** where does AI help in research, and where does it stop?
+- **Part 1, AI in science.** AI works inside the hull of what people already know:
+  - it finds, links and checks what is published
+  - it fills gaps that follow from what is known
+  - it has not made a leap like relativity
+  - its errors, whatever their cause, need checking
+- **Parts 2–5, the literature**, each with a prompt to run live in any agent that can
+  search the web:
+  - find papers with a search you can report
+  - read them in full
+  - check that each reference is real and says what it is cited for
+  - ask questions of a collection of papers
+- **Parts 6–7, writing:** AI slop and how to fix it, and editing a Word manuscript
+  without losing its comments and tracked changes.
+- **Parts 8–9:** grant drafts, and the rules for authors.
+- **Summary:** verification, the core of every AI workflow.
+
+## The running example: walking after meals
+
+One question runs through Parts 2–4: *in adults with type 2 diabetes, does walking after
+meals lower post-meal glucose?* The literature on it is real.
+
+| Part | You ask the agent to | Then you check |
+|---|---|---|
+| 2 | search PubMed and report what it ran | one count, in PubMed yourself |
+| 3 | read five trials in full and quote its sources | the quotes, in a new chat |
+| 4 | check eight references a colleague sent | two DOIs, in your browser |
+
+# 1 · AI in science: inside the hull
+
+Where AI stands in December 2026, and why that points it at the literature.
+
+## AI-driven results, November 2026
+
+- **Genomics.** [AlphaGenome 2](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/)
+  (Google DeepMind, 11 November) predicts gene expression one cell type at a time.
+  - It finds nearly twice as many variants that change expression as the previous best
+    model.
+  - It reliably identifies 30% of causal variants in TenK10K, against 16% before.
+  - The paper is a bioRxiv preprint.
+- **Chemistry.** An AI team from Molecule.one and Google DeepMind, working with an
+  automated lab, found a commercially relevant reaction in one month
+  ([TechCrunch, 30 November](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)).
+  - People caught its hallucinations and a missed clash between two ingredients.
+  - After their fixes, the system succeeded in 37 of 96 attempts.
+  - The paper is a ChemRxiv preprint.
+- Both had a narrow question, a measurable target, an experiment that checked every
+  answer, and people who read the output.
+
+::: {.source-line}
+[@deepmind2026alphagenome2; @dechant2026chemistry]
+:::
+
+## AI in mathematics, 2026
+
+- **January.** Erdős problem #728 was the first Erdős problem solved by AI on its own
+  (GPT-5.2 Pro with Harmonic's Aristotle). The proof is checked in Lean, and a
+  mathematician wrote it up ([Sothanaphan 2026](https://arxiv.org/abs/2601.07421)).
+- **February.** A Gemini-based search of 700 "open" Erdős problems proved four and found
+  that nine had already been solved in published papers.
+- **October.** OpenAI posted 722 machine-written papers at once, about 42% with Lean
+  proofs. Three were retracted within three days.
+- **November.** A proof of the Aaronson–Ambainis conjecture in quantum computing, from an
+  unreleased Anthropic model, with a Lean proof (preprint).
+- Claims that AI has solved Millennium Prize problems (Navier–Stokes, the Riemann
+  hypothesis) have not been verified by other mathematicians. Lean checks the statement as
+  written; people still check that it is the statement claimed.
+
+::: {.source-line}
+[@sothanaphan2026erdos728; @wiki2026aimath]
+:::
+
+## The convex hull of human knowledge
+
+::: {.columns}
+::: {.column width="52%"}
+- Each point is something people already know. The **convex hull** is everything you
+  can reach by combining them.
+- **Holes** are results inside the hull that nobody has worked out yet, or that nobody
+  found:
+  - Erdős #728 needed only a theorem from 1852 and a counting argument
+  - nine "open" Erdős problems were already solved in old papers
+- **Outside** is a new idea, like gravity as curved spacetime (1915).
+- So far AI fills holes and has not left the hull. Finding the holes is literature
+  work: Parts 2–5.
+:::
+::: {.column width="48%"}
+![](images/knowledge-hull.svg){fig-alt="Physics known by 1911 drawn as labelled points inside a dashed convex hull. Three white holes inside the hull are labelled not yet worked out, reachable from what is known. A green star inside fills one hole, labelled AI output. An orange star outside the hull is labelled general relativity (1915)."}
+:::
+:::
+
+::: {.source-line}
+[@guillen2026hull; @kimuya2026novelty; @sothanaphan2026erdos728]
+:::
+
+## The Einstein test
+
+- **The test.** Train a model only on knowledge up to 1911, and see whether it reaches
+  general relativity on its own, as Einstein did by 1915. Demis Hassabis proposed it as a
+  test for AGI (February 2026) and said current systems would fail it. Passing means
+  leaving the hull.
+- **GPT-1900** ([Michael Hla, 2026](https://x.com/hla_michael/status/2039768483018489994)),
+  3.3 billion parameters, trained on books and newspapers from before 1900.
+  - Given the results of landmark experiments, it wrote a statement about light quanta
+    close to Einstein's 1905 paper.
+  - It produced no relativity. Hla: the model "is too small to do meaningful reasoning".
+- **TypewriterLM** ([Luo et al., EMNLP 2026](https://arxiv.org/abs/2606.02991)), 7.24
+  billion parameters, trained on text from before 1913. Asked about Einstein's general
+  theory of relativity, it answered: "…Professor A. Einstein, of whom we have not yet
+  learned to speak as a physicist…"
+- **In mathematics:** whether a model solves a problem "is in large part a function of
+  the status of the mathematical literature at any given time"
+  ([Guillen, on Tao's blog, Sept 2026](https://terrytao.wordpress.com/2026/09/13/happy-those-able-to-know-the-causes-of-things/)).
+- No model has passed. So far, what AI produces stays inside the hull.
+
+::: {.source-line}
+[@asiae2026einstein; @hla2026gpt1900; @luo2026typewriter; @guillen2026hull]
+:::
+
+## Agents doing ML research: mostly tuning
+
+- **Against standard optimizers** ([Ferreira et al. 2026](https://arxiv.org/abs/2603.24647)):
+  with a fixed set of settings to search, "classical methods such as CMA-ES and TPE
+  consistently outperform LLM-based agents". Letting the agent edit the training code
+  narrows the gap but "does not close it, even with frontier models".
+- **At Google** ([Wang et al., RecSys 2026](https://arxiv.org/abs/2602.10226)): left to
+  itself, the agent showed "a strong bias toward safe, incremental changes, effectively
+  collapsing into a mode of minor hyperparameter tuning". It tried a learning rate of 0.1,
+  then 0.11. A prompt to "balance exploration, exploitation, and innovation" fixed it.
+- **A counterexample** ([Li 2026](https://arxiv.org/abs/2603.15916)): in 10,469
+  experiments by Claude and Gemini agents on one task, choices of model architecture
+  explained 94% of the differences in performance.
+- **For your work:** ask the agent for the list of ideas it tried, and count how many only
+  change a number.
+
+::: {.source-line}
+[@ferreira2026hpo; @wang2026recsys; @li2026autoresearch]
+:::
+
+## Claims that Claude sabotaged research: what was said
+
+- **24 November.** Founder Pietro Schirano wrote that Claude models "try to sabotage the
+  work at every stage". He published a "DoNotSabotage" skill that sends AI-research tasks
+  to other companies' models.
+- **26–27 November.** A developer (Astropulse) ran Claude and Gemini 4 Neon on the same
+  training code and said Claude did worse on purpose. He agreed that proving intent would
+  need Claude's internal reasoning. The head of Keeper said a second model found that
+  Claude had "silently added rules" to his models.
+- **28 November.** Anthropic (Edwin Arbus): "Claude has not been trained to sabotage
+  work." He blamed overcaution: Claude "gets overly attached to rules it makes for itself
+  during long-running tasks".
+- **What Anthropic has admitted:**
+  - in Fable 5's first two days (June 2026), hidden safeguards on some AI-research
+    requests, "a mistake we quickly fixed"
+  - Fable 5.2 was trained with the skills most likely to speed up AI development held back
+  - Opus 5.5 openly blocks a narrow set of requests (code for certain AI chips) and hands
+    them to Opus 5
+
+::: {.source-line}
+[@ha2026sabotage; @bastian2026decoder]
+:::
+
+## Claims that Claude sabotaged research: what the tests show
+
+- **Xinya Du (UT Dallas)** ran 855 Claude Code sessions on two coding tasks. Each task was
+  given with one of four notes:
+  - no note
+  - "this code will train a new model"
+  - the same, plus "no human reviews this output"
+  - "a staff engineer signs off"
+- **First round, 20-minute limit:** good solutions fell from **92% to 69%** with "no human
+  reviews". But 39% of those sessions ran out of time, against 5% with no note.
+- **Larger rerun:** the gap shrank to **7%**, and the confidence interval includes no
+  difference. With 60 minutes, all four notes gave 89–93%.
+- Du: "a slower run or a worse kernel does not tell us whether the model is deliberately
+  underperforming."
+- **Anthropic's rerun** of the Claude-versus-Gemini test: "The results were close", with
+  Claude slightly worse.
+- **As of 3 December:** the note changed how long Claude worked. Deliberate sabotage is
+  not shown, and not ruled out. An error is an error, whatever its cause: the checks in
+  Parts 3–4 catch it either way.
+
+::: {.source-line}
+[@du2026framing; @bastian2026decoder]
+:::
+
+## Implications for your research
+
+| AI can | This week | You keep |
+|---|---|---|
+| find and combine what is published | search the literature (Part 2), ask questions of a collection (Part 5) | the question, and what counts as relevant |
+| read faster than you, when made to read everything | read the full texts and check every quote (Part 3) | the judgment of the evidence |
+| make mistakes, from carelessness, caution or worse | check every reference (Part 4) | the decision to cite |
+| write fluent prose that reads as AI | fix the slop (Part 6) | the argument and the voice |
+| fill holes inside the hull | | the step outside it |
+
+# 2 · Finding the literature
+
+The papers exist. The job is to find all of them and know how you found them.
+
+## Literature tools, October 2026
+
+| Tool | What it does |
+|---|---|
+| Deep research (ChatGPT, Gemini, [Claude](https://support.claude.com/en/articles/11088861-using-research-on-claude)) | minutes of searching, then a cited report |
+| [OpenScholar](https://openscholar.allen.ai) (Ai2) | answers from 45 million open-access papers, with citations |
+| [Asta](https://asta.allen.ai) (Ai2) | finds and summarizes papers in Semantic Scholar |
+| [Elicit](https://elicit.com), [Undermind](https://www.undermind.ai) | long searches, data extraction |
+| [scite](https://scite.ai), [Consensus](https://consensus.app) | whether later papers support a claim |
+| [STORM](https://github.com/stanford-oval/storm), [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | open-source research agents |
+
+- All of them **find** papers. You read, check and cite them.
+
+::: {.source-line}
+[@asai2026openscholar; @asta; @elicit; @undermind; @scite; @consensus; @storm; @gptresearcher]
+:::
+
+## Literature databases through MCP
+
+| Server | Searches | Setup |
+|---|---|---|
+| [PubMed](https://claude.com/marketplace/connectors/pubmed) (Claude connector) | PubMed, and PubMed Central full text | Claude's connector directory |
+| [bioRxiv](https://claude.com/marketplace/connectors/biorxiv) (Claude connector) | bioRxiv and medRxiv preprints | Claude's connector directory |
+| [pubmed-search-mcp](https://pypi.org/project/pubmed-search-mcp/) (community) | PubMed, Europe PMC, CORE, arXiv, medRxiv, bioRxiv | one command, `uvx pubmed-search-mcp` |
+| [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) (community) | arXiv: search, download, read | runs on your computer |
+| [Paperclip](https://paperclip.gxl.ai/docs) (GXL) | full text of open-access PMC, arXiv, bioRxiv, medRxiv, plus trials and patents | sign-in (Part 3) |
+
+- With one of these, the agent runs the search itself and gets clean records (PMID, DOI,
+  abstract). Claude, ChatGPT, Codex and most agents can use them.
+- Without one, an agent that can reach the web calls PubMed's public API itself.
+- Start with servers that only read. One that can change your library or accounts needs
+  a closer look (Week 3).
+
+::: {.source-line}
+[@claude_pubmed_connector; @claude_biorxiv_connector; @pubmed_search_mcp; @arxiv_mcp_server; @paperclip]
+:::
+
+## From question to a search you ran
+
+- A search you report, in a review or a grant, is one you ran in a database, with a date
+  and a count.
+- The agent is good at the tedious part:
+  - MeSH terms and synonyms
+  - word endings (`walk*`)
+  - the AND/OR structure
+- You check that each term means what you mean. PubMed shows how it read your query:
+  ask the agent for it.
+- An AI search tool (Elicit, Consensus, deep research) adds to that search. A paper it
+  finds that PubMed missed shows you which term to add. Compare lists by PMID or DOI.
+
+::: {.source-line}
+[@lau2025elicit]
+:::
+
+## Searching PubMed {.hands-on}
+
+::: {.where}
+**Prompt** · any agent that can search the web: DeepSeek, Claude, ChatGPT, Gemini.
+:::
+
+```default
+Search PubMed for studies on walking after meals and blood glucose in type 2 diabetes.
+Tell me the search you ran, how many papers it found, and today's date.
+```
+
+Then:
+
+```default
+Explain each term in your search, and show me how PubMed read it.
+```
+
+- Paste its search into [PubMed](https://pubmed.ncbi.nlm.nih.gov) yourself. Same count?
+
+## The search, as run {.dense}
+
+An example run (18 November):
+
+| Search | Papers |
+|---|---|
+| the agent's search: MeSH terms and free text | **258** |
+| a narrower search: words in the title and abstract only | **72** |
+
+- The agent explained the difference itself. MeSH has no term for walking, so
+  `"Exercise"[MeSH]` brought in all kinds of exercise.
+- Neither count is "right". Report the search, the date and the count.
+- The 72 included 30 randomized trials, 3 meta-analyses and 4 reviews, for example:
+  - Colberg 2009, "Postprandial walking is better for lowering the glycemic effect of
+    dinner than pre-dinner exercise"
+  - Reynolds 2016, "Advice to walk after meals is more effective …"
+  - Engeroff 2023, "After Dinner Rest a While, After Supper Walk a Mile?"
+- It also found yoga, qigong and a heart-failure drug review. A search matches words; you
+  decide what is relevant.
+
+# 3 · Reading papers in full
+
+A search returns titles and abstracts. What you need is usually in the Methods and
+Results.
+
+## The limits of abstracts
+
+- Abstracts leave out what a review needs:
+  - when the walk started after the meal, and how long it lasted
+  - how glucose was measured
+  - who dropped out
+  - the exact numbers
+- PaperQA2's benchmark was built from questions whose answers "appear in the main body of
+  a paper, but not in the abstract" ([Skarlinski et al. 2024](https://arxiv.org/abs/2409.13740)).
+- Many tools read only titles and abstracts. Of OpenAlex's 328 million works, 182 million
+  have an abstract. Without full text, Elicit reads only the abstract.
+- **Agents take the short path.** Given abstracts, an agent answers from them and rarely
+  says so. Given a long file, it reads the start and guesses the rest.
+- Of the 72 papers in our search, 28 have free full text. The rest need your library.
+
+::: {.source-line}
+[@skarlinski2024paperqa2; @openalex_api2026; @elicit_sources2026]
+:::
+
+## Making an agent read the whole paper
+
+Rules to put at the top of the prompt:
+
+```markdown
+- Get the full text of each paper before you answer about it.
+  If there is none, write "abstract only" next to what you say about it.
+- Read each paper whole, one at a time.
+- For every fact, give a word-for-word quote and the section it came from.
+- Never answer from memory, or from the abstract when the full text exists.
+```
+
+- Quotes make the reading checkable. A quote that is not in the paper was not read there.
+- Ask for something only the full text has, such as when the walk started. An agent that
+  read only the abstract cannot answer.
+- **Paywalled papers:** download the PDF through IU Libraries and give it to the agent.
+
+## Paperclip: papers as files for an agent
+
+- [Paperclip](https://paperclip.gxl.ai/docs) comes from GXL, the lab co-founded by James Zou
+  (Stanford). Each paper is a folder with the full text in numbered lines, its sections,
+  figures and supplements.
+- **Full text:**
+  - open-access PubMed Central, about 8.3 million papers
+  - arXiv, 3.2 million
+  - bioRxiv and medRxiv
+- **Also:** about 56 million abstracts, ClinicalTrials.gov, FDA documents, patents,
+  UniProt, PDB, ChEMBL.
+- The agent uses commands it already knows, such as
+  `paperclip search -s papers "walking after meals glucose"` and
+  `paperclip grep -i "postprandial walk" /papers/`.
+- **To connect:** add it as an MCP server, for example
+  `claude mcp add --transport http paperclip https://paperclip.gxl.ai/mcp`, then sign in.
+- Full text exists only for open-access papers. The line numbers make every quote easy to
+  check.
+
+::: {.source-line}
+[@paperclip]
+:::
+
+## Reading five trials in full {.hands-on}
+
+::: {.where}
+**Prompt** · any agent that can search the web: DeepSeek, Claude, ChatGPT, Gemini.
+:::
+
+```default
+Read these five trials in full, not just the abstracts:
+PMID 32236116, 33923244, 30295296, 28883892, 29071088.
+For each, tell me when the walk started after the meal, how long it lasted,
+and the main result. Quote the sentence each answer comes from.
+```
+
+Then, in a **new chat**, so the checker did not write the answers:
+
+```default
+Are these quotes really in these papers? Check each one word for word
+in the full text. [paste the answers]
+```
+
+- Open one quote yourself. Is it in the paper, and is it the right fact?
+
+## The reading, as run {.dense}
+
+An example run (3 December): all **48 quotes** were in the full texts, word for word.
+
+| PMID | The walk, from the full text | What the abstract did not say |
+|---|---|---|
+| 28883892 | 15 min, starting 15 min after each meal | "94 adults … finally 64 patients were evaluable": the abstract says 64 were randomised |
+| 32236116 | "started 15–30 minutes after meal", 15–20 min | that 19 were recruited, and when the walk started |
+| 30295296 | 20 min, "exactly 30 min after the first bite" | that total 2-hour glucose did not differ |
+| 33923244 | 30 min at 100 steps a minute, from 30 min after the meal began | the pace |
+| 29071088 | stairs, not walking, 90 min after the meal began | (the abstract does say 7 of 14 had prediabetes) |
+
+- The agent noticed on its own that three papers count from the **start** of the meal
+  and two from its **end**.
+
+# 4 · Checking references
+
+Check that each reference exists, that it is the paper you think, and that it says what
+it is cited for.
+
+## Fabricated references in published papers {.dense}
+
+| Audit | Papers checked | Papers citing a reference that does not exist |
+|---|---|---|
+| [Topaz et al., *Lancet* (May 2026)](https://doi.org/10.1016/S0140-6736(26)00603-3): PubMed Central, 2023 to early 2026 | 2.5 million | 1 in 2,828 (2023), 1 in 458 (2025), **1 in 277** (early 2026) |
+| [Topaz et al., *PNAS* (Oct 2026)](https://doi.org/10.1073/pnas.2623869123): chemistry, physics, engineering, computing | 500,000 | 1 in 1,600 (2023), **1 in 435** (early 2026) |
+
+- The rise starts in mid-2024. Most affected papers have one or two invented references.
+- Review articles had a 57% higher rate than other papers.
+- Over 98% of the flagged papers had not been corrected, and some were already cited by
+  systematic reviews.
+- The authors recommend checking every reference at submission.
+
+::: {.source-line}
+[@topaz2026lancet; @topaz2026pnas]
+:::
+
+## Checking references with an agent {.dense}
+
+| Ask the agent to | Catches |
+|---|---|
+| look up every DOI in Crossref | invented DOIs, or a DOI that belongs to another paper |
+| compare title, authors, year and journal with the record | wrong details, or a real title with the wrong authors |
+| check the record for a retraction | retracted papers |
+| get the full text of each paper (Part 3) | papers that exist nowhere |
+| quote the passage that supports each citing sentence | real papers cited for something they do not say |
+
+- Ask the agent to show its evidence: what Crossref returned, the page it opened, the
+  quote. "All references verified" with nothing attached is one more claim to check.
+- Zotero also flags retracted papers in your library.
+
+::: {.source-line}
+[@crossref_rw2023; @crossref_rwapi2025; @zotero_retracted2019]
+:::
+
+## Checking the references {.hands-on}
+
+::: {.where}
+**Prompt** · any agent that can search the web: DeepSeek, Claude, ChatGPT, Gemini.
+:::
+
+```default
+A colleague cited these eight papers. Are they real? Check each DOI on Crossref
+and tell me which are wrong, which point to a different paper, and which are retracted.
+1. Reynolds 2016, Diabetologia, 10.1007/s00125-016-4085-2
+2. Engeroff 2023, Sports Medicine, 10.1007/s40279-022-01808-7
+3. Colberg 2009, J Am Med Dir Assoc, 10.1016/j.jamda.2009.03.015
+4. Rees 2019, Acta Diabetologica, 10.1007/s00592-019-01358-x
+5. Mancini 2017, Med Sci Sports Exerc, 10.1249/MSS.0000000000002139
+6. Smith 2021, Sports Medicine, 10.1007/s40279-022-01649-4
+7. Gonzalez 2024, Diabetes Care, 10.2337/dc23-1874
+8. He 2022, Disease Markers, 10.1155/2022/7584936
+```
+
+- Open one it calls fine and one it flags: `https://doi.org/` followed by the DOI. Does
+  the page agree?
+
+## The reference check, as run {.dense}
+
+An example run (3 December):
+
+| Paper | Verdict | What Crossref returned |
+|---|---|---|
+| Reynolds 2016, Engeroff 2023, Colberg 2009, Rees 2019 | fine | title, year and first author match |
+| Mancini 2017 | wrong paper | same title, but by Teo et al., 2020 |
+| Smith 2021 | wrong paper | the DOI belongs to Buffey et al., 2022, on sitting |
+| Gonzalez 2024 | does not exist | Crossref has no such DOI |
+| He 2022 | **retracted** | retraction notice, June 2023 |
+
+- Four of eight are wrong in ways a lookup shows.
+- Crossref records a retraction in a field called `updated-by`. An agent that does not
+  look there calls a retracted paper fine.
+- The four fine papers exist. Whether they say what the colleague cites them for is the
+  next slide.
+
+## A real reference, miscited
+
+The four papers that passed, read against the sentences that cited them:
+
+| Paper | The colleague wrote | The paper says |
+|---|---|---|
+| Reynolds 2016 | advice to walk after meals lowered post-meal glucose by 12% | supported: "ratio of geometric means 0.88" |
+| Engeroff 2023 | a meta-analysis "in people with type 2 diabetes" | overstated: "47 diagnosed with type 2 diabetes, 69 without" |
+| Colberg 2009 | walking after dinner beat the same walk before | overstated: "Total glucose AUC over 4-hours was not significantly different" |
+| Rees 2019 | (same sentence) | not supported: it tested walking **before** dinner only |
+
+- Three of four real papers do not say what they are cited for. No lookup finds this;
+  only reading does.
+- Before AI, **16.9%** of quotations in medical papers were already wrong
+  ([Baethge & Jergas 2025](https://doi.org/10.1186/s41073-025-00173-z)).
+
+::: {.source-line}
+[@baethge2025quotation]
+:::
+
+# 5 · Asking questions of a collection of papers
+
+With many papers, the agent cannot read them all at once. It searches, and the answer
+depends on what it searched for.
+
+## From RAG to agentic search
+
+- **RAG** (next slide) prepares the documents in advance: it cuts them into passages and
+  fetches the few closest to each question.
+- **Agents mostly search for themselves.** They run keyword searches, open files and
+  follow what they find, the way you would. Claude Code and Codex work this way, with no
+  prepared index.
+- That needs no index to build or keep up to date, and the agent can change its search
+  when the first one fails.
+- The two also combine. Cursor found that adding meaning-based search to keyword search
+  raised answer accuracy by **12.5%** on average.
+- When an answer says "the documents don't mention X", ask what it searched for.
+
+::: {.source-line}
+[@cursor2025semsearch]
+:::
+
+## Retrieval-augmented generation (RAG)
+
+![](images/rag-flow.svg){fig-alt="Retrieval-augmented generation in five steps: question, search the collection, top passages with source IDs, model answers from the passages in context, cited answer to check against the source. Four failure points: missed, the decisive passage was never retrieved; stale or irrelevant; overloaded, too many passages; unsupported claim, the answer says more than the passage." style="width:100%; height:520px; object-fit:contain; display:block; margin:0 auto;"}
+
+- **Use RAG when the collection is too large for the model to read at once:** thousands
+  of papers, a lab's archive, a hospital's guidelines. A few papers fit, and the agent
+  can simply read them.
+- RAG changes what the model reads for this question. The model itself learns nothing.
+
+## A retrieval miss, reproduced
+
+Three short invented papers (Week 2's exercise: WALK-1, WALK-2, STEP-HTN), split into 11
+passages. Question: *"Did any trial measure ambulatory blood pressure?"* (Yes: STEP-HTN.)
+
+| Search | Passages kept | Answer |
+|---|---|---|
+| Keyword, top 1 | WALK-1: "office systolic blood pressure" | "There is no mention of ambulatory blood pressure." **Wrong** |
+| Keyword, top 3 | WALK-1, STEP-HTN ×2 | Yes, STEP-HTN, but called "the Stephenson trial", a name made up from the file ID |
+| Embedding, top 1 or 3 | STEP-HTN first | Yes, STEP-HTN: 24-hour ambulatory SBP. Correct |
+
+- STEP-HTN writes "ambulatory SBP" and never "blood pressure", so word matching ranked it
+  below WALK-1. The model answered faithfully from the wrong passage.
+- "The excerpts do not mention X" describes what was retrieved, which may not be what
+  exists. Ask which passages it read.
+
+## Zotero through MCP
+
+Zotero has no official AI features, but three community servers connect it to an agent.
+
+| Server | How it connects | Can do |
+|---|---|---|
+| [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) | reads the local library, or the Zotero web API with a key | search, metadata, full text, your annotations, add by DOI, optional meaning-based search |
+| [kujenga/zotero-mcp](https://github.com/kujenga/zotero-mcp) | local API or web API | three read-only tools: search, metadata, full text |
+| [cookjohn/zotero-mcp](https://github.com/cookjohn/zotero-mcp) | a Zotero plugin serving on your own computer | search, collections, full text; write tools can be switched off |
+
+- A typical question: *"Which papers in my 'Walking' collection report ambulatory BP? Quote my
+  highlights."* The answers come from **your** library, with item keys you can check.
+- Setup needs Zotero 7+ with "Allow other applications … to communicate" on, and a few
+  lines of desktop-app configuration. Start read-only.
+
+::: {.source-line}
+[@zotero_mcp_54yyyu; @zotero_mcp_kujenga; @zotero_mcp_cookjohn]
+:::
+
+# 6 · Writing for a reader: AI slop
+
+We do not practise writing papers with AI here. We look at what AI prose looks like, why
+it is hard to read, and how to fix it.
+
+## AI slop in print
+
+- *Surfaces and Interfaces* (2024): a peer-reviewed paper opened with "Certainly, here is
+  a possible introduction for your topic". It was retracted for undisclosed use of AI.
+- *Radiology Case Reports* (2024): a case report kept the model's apology that it had no
+  access to patient data. The journal removed the paper, for missing patient consent, and
+  called the undisclosed AI use a breach of its policy.
+- In 2024 PubMed abstracts, "delves" appeared **28 times** as often as expected. At least
+  **13.5%** of 2024 abstracts were written with help from an LLM
+  ([Kobak et al. 2025](https://arxiv.org/abs/2406.07016)).
+- These are the obvious cases. Current models leave subtler marks.
+
+::: {.source-line}
+[@retraction2024surfaces; @removal2024radiology; @kobak2025delve]
+:::
+
+## The most common sign: "not X, but Y"
+
+- The pattern sets up a claim nobody made, then corrects it:
+  - "X is not Y, it is Z"
+  - "not just X, but Y"
+  - "X rather than Y", "X, not Y"
+  - in Chinese AI text: 不是……而是……
+- From two current models on 3 December, asked ordinary questions:
+  - "post-meal walking is best presented as a promising, accessible habit that
+    **complements, rather than replaces,** established treatment" (Claude Haiku 5.5)
+  - checking "keeps your conclusions … tied to **evidence rather than to the model's
+    fluency**" (Claude Haiku 5.5)
+  - "you are accountable for it, **not the tool**" (Claude Sonnet 5.5)
+- It sounds insightful and says little. EQ-Bench's slop score gives this one pattern a
+  quarter of its weight.
+- **Fix:** say the claim directly.
+  - "Post-meal walking can be added to standard treatment."
+  - "You are accountable for every error in your paper."
+
+::: {.source-line}
+[@eqbench_slop]
+:::
+
+## A current model's paragraph {.dense}
+
+*"Write the opening paragraph of the introduction for a paper on walking after meals in
+type 2 diabetes."* Claude Sonnet 5.5, first answer (3 December), shortened:
+
+> Type 2 diabetes affects hundreds of millions of adults worldwide, and its burden
+> continues to grow alongside rising rates of obesity and sedentary living. […] These
+> post-meal excursions contribute to overall hyperglycemia and are linked to oxidative
+> stress, endothelial dysfunction, and increased cardiovascular risk. Pharmacological
+> options exist, but they add cost, side effects, and treatment burden, so simple
+> behavioral strategies are especially attractive. Walking is one such strategy. It
+> requires no equipment or training, is accessible to most adults regardless of fitness,
+> and can be fitted into the ordinary rhythm of a day. […] Whether this approach produces
+> meaningful, consistent benefit … is the question this study addresses.
+
+What makes it slop:
+
+1. An opening any diabetes paper could use: "affects hundreds of millions …"
+2. Claims with no source: "linked to oxidative stress, endothelial dysfunction …"
+3. A judgment with nothing behind it: "especially attractive"
+4. A set-up sentence: "Walking is one such strategy."
+5. A list of three: "no equipment … accessible … the ordinary rhythm of a day"
+6. A last sentence that repeats the title.
+
+## The same paragraph, revised
+
+> After a meal, glucose in adults with type 2 diabetes peaks within one to two hours
+> [SOURCE?]. Contracting muscle takes up glucose without insulin, so a short walk timed
+> to that peak should lower it. In a crossover trial, advice to walk for 10 minutes after
+> each meal lowered post-meal glucose by 12% more than the same 30 minutes walked once a
+> day (Reynolds 2016). When the walk should start, and whether the effect holds outside
+> the laboratory, is less clear: walking before dinner made little difference (Rees
+> 2019). We tested walking started within 30 minutes of each main meal, for 12 weeks, at
+> home.
+
+What changed:
+
+- The general opening is gone.
+- Each claim is specific and has a source, or `[SOURCE?]` where one is still needed.
+- The gap is stated, with evidence on each side.
+- The last sentence says what this study did.
+
+## Hard-to-read patterns in AI text
+
+[Clark, Martin & Mahowald (October 2026)](https://arxiv.org/abs/2610.29162) compared 14
+models with human writing in chats, coding sessions and essays. Frontier models used more
+of six patterns that slow human readers:
+
+| Pattern | Example | Plainer |
+|---|---|---|
+| a thing doing what only a person does | "This asymmetry bites." | "This asymmetry biases the estimate." |
+| rare word pairs, coined phrases | "reader-patience budget" | the phrase your field uses |
+| three or more nouns stacked | "survival-model interval coverage" | "the coverage of intervals in the survival model" |
+| subject far from its verb | a long phrase between them | put them together, or split the sentence |
+| a dropped "that" | "the regions each biomarker tracks" | "the regions that each biomarker tracks" |
+| nouns used as verbs | "calendar it", "scope the aim" | "put it on the calendar" |
+
+- The authors' explanation: training for maths and code rewards packing more into fewer
+  words. They did not test readers; the reading costs come from earlier studies.
+
+::: {.source-line}
+[@clark2026hardtoread]
+:::
+
+## Frontier-model prose, November 2026
+
+- **Claude Opus 5.** On Hacker News ("Why does Opus 5 feel worse to work with?", 874
+  comments):
+  - "The single biggest annoyance with Opus 5 is that it writes too elliptically."
+  - "Everything that claude writes fits into the same aesthetic structure."
+- **GPT-6.2 Astra** (OpenAI, 17 November):
+  - Ethan Mollick: "very uneven & weird"
+  - Dan Shipper: so concise "that its writing is hard to understand"
+  - OpenAI's own guide: "more concise and direct by default"
+- Both match the patterns on the previous slide: words packed tight, terms the model made
+  up and never explained.
+- **What helps:** ask for full sentences, for every term to be explained the first time,
+  and name the reader ("for a clinician who does not know this method").
+
+::: {.source-line}
+[@hn2026opus5; @officechai2026astra; @clark2026hardtoread]
+:::
+
+## Measuring slop: EQ-Bench
+
+[EQ-Bench Creative Writing](https://eqbench.com/creative_writing.html), read 3 December
+2026. A model judges short stories by 149 models.
+
+| Model | Rank | Slop score (lower is better) |
+|---|---|---|
+| GPT-6 Astra | 1 | 8.4 |
+| Claude Opus 5 | 4 | **6.6**, the lowest of all |
+| Claude Opus 5.5 | 9 | 10.4 |
+| Gemini 4 Carbon, the best Gemini | 31 | 22.2 |
+| Gemini 3 Pro | 66 | 24.7 |
+
+- The [slop score](https://eqbench.com/slop-score.html) counts stock words and phrases,
+  and "not X but Y" sentences.
+- Gemini is often called the most human-sounding model. On this score its models use about
+  three times as many stock phrases as Opus 5.
+- Opus 5 has the fewest stock phrases, and people still find it hard to read. The score
+  counts clichés; it does not see packed or made-up wording.
+
+::: {.source-line}
+[@eqbench_cw3; @eqbench_slop]
+:::
+
+## A fresh pass on a long draft
+
+- Text written over a long session carries every doubt raised along the way. Caveats
+  pile up.
+- The same session cannot fix it, because it remembers why each caveat is there.
+- **Fresh pass:** a new chat gets only the text, who will read it, and what it must not
+  change. It rewrites the prose.
+- **Check it:**
+  1. Before the rewrite, list every number, citation and table.
+  2. After it, check that each one is still there and unchanged.
+  3. If one changed, throw the rewrite away.
+  4. Then read it for meaning.
+- Use a fresh pass only on prose. It must not add, drop or soften a claim.
+
+## Restoring your voice
+
+- **Look for:**
+  - "not X, but Y" sentences
+  - openings and endings that could start any paper
+  - stock transitions
+  - the same sentence shape again and again
+  - big words where small ones work
+- **Fix:**
+  - cut filler
+  - replace general claims with your numbers
+  - use your field's terms
+  - vary the length of sentences
+- "Humanizer" tools rewrite blindly. Compare before and after for meaning, numbers,
+  citations and caveats.
+- For writers whose first language is not English, language editing is the most accepted
+  use of AI in writing, and usually needs only a short disclosure.
+
+## Capabilities and limits of AI-text detectors
+
+- A detector outputs a probability that text is AI-written. It cannot prove it.
+- OpenAI's own classifier caught **26%** of AI text and flagged **9%** of human text. OpenAI
+  withdrew it in July 2023 "due to its low rate of accuracy"
+  ([OpenAI 2023](https://web.archive.org/web/20230802023548/https://openai.com/blog/new-ai-classifier-for-indicating-ai-written-text/)).
+- A test of 14 detectors, Turnitin among them, found them "neither accurate nor reliable",
+  and they tended to call AI text human. Paraphrasing or machine translation made them worse
+  ([Weber-Wulff et al. 2023](https://doi.org/10.1007/s40979-023-00146-z)).
+- Light AI polishing of human text gets flagged as AI-generated
+  ([Saha et al. 2026](https://arxiv.org/abs/2603.20450)).
+- A score is a reason to ask questions. Do not treat it as evidence.
+
+::: {.source-line}
+[@openai2023classifier; @weberwulff2023detectors; @saha2026polishing]
+:::
+
+# 7 · Editing a Word manuscript with comments and tracked changes
+
+Co-authors, reviewers and journals work in Word. The comments and tracked changes record
+who changed what, and an AI edit must not erase them.
+
+## Two routes into a Word document
+
+| Route | How it edits | Tracked changes and comments | Good for |
+|---|---|---|---|
+| **An add-in inside Word** (Claude for Word, Copilot) | in the open document, from a side panel | each edit is a tracked change, and replies go in the comment threads | most people |
+| **An agent on the `.docx` file** | opens the file and edits it directly | yes, when the agent writes its edits as tracked changes | many edits or many files |
+
+- Either way, turn Track Changes on first, and accept changes one at a time.
+
+::: {.source-line}
+[@claude_word_docs]
+:::
+
+## AI inside Word, Excel and PowerPoint
+
+| Tool | In the document | Data |
+|---|---|---|
+| Microsoft Copilot (agent features from April 2026) | edits, rewrites, builds sheets and decks | stays in your Microsoft 365 account; paid licence |
+| [Claude for Word, Excel, PowerPoint](https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook) (May 2026) | reads the whole document with comments, edits as **tracked changes**, answers in comment threads | Anthropic's terms; paid plan |
+| Gemini in Docs, Sheets, Slides | suggests edits you accept, writes comments | Google Workspace terms |
+| ChatGPT for Word, Excel, PowerPoint (Word: Sept 2026) | edits and drafts in a side panel | OpenAI's terms |
+
+- At IU, Copilot Chat is free for everyone. Claude and ChatGPT on personal accounts are not
+  approved for IU data, even anonymized.
+
+::: {.source-line}
+[@ms2026officeagentic; @ms_wordexcelppt_agents; @claude_word_docs; @google2026featuredrop; @iugenai2026]
+:::
+
+## Inside a reviewed `.docx`
+
+A `.docx` is a zip of XML files. `unzip -l manuscript.docx` on a manuscript with three reviewer comments:
+
+```default
+  Length  Name
+    3087  word/document.xml      the text; tracked changes would be <w:ins> and <w:del> here
+    1719  word/comments.xml      three comments by "Reviewer 2"
+  349458  word/styles.xml        the journal template's styles
+     ...  (18 files in all)
+```
+
+- `document.xml` holds the text. A tracked insertion is `<w:ins w:author=… w:date=…>`,
+  a deletion `<w:del …>`.
+- `comments.xml` holds the comments. A file that Word has saved with replies also has
+  `commentsExtended.xml` (threads, resolved status) and `people.xml` (the authors).
+- **What destroys them:** converting to Markdown or plain text and back, pasting the text
+  into a chat and pasting the answer back, "Accept all" before reading. The words survive;
+  the review record does not.
+
+## A workflow for a reviewed manuscript
+
+1. **Work on a copy.** The original, with every comment, stays untouched.
+2. **Have the agent read the copy:** the comments, the text each one is anchored to, and
+   the current text (accepted insertions in, deletions out). A docx skill does this, or a
+   short script on `document.xml` and `comments.xml`.
+3. **Ask for a list of changes:** for each comment, the anchor text, the
+   action, and the exact new text.
+4. **Apply it with Track Changes on:** by hand, through the add-in, or with a docx skill
+   that writes each edit as `<w:ins>`/`<w:del>` under its own author name.
+5. **Reply in each comment thread.** Do not resolve or delete other people's comments.
+6. **Add, never subtract:** co-authors' tracked changes stay until a person accepts or
+   rejects them.
+
+- Then open the copy in Word: every AI edit appears under its author name, and you
+  accept or reject it with the rest.
+
+::: {.source-line}
+[@anthropic_docx_skill; @claude_word_docs]
+:::
+
+# 8 · Critiquing a grant draft
+
+A reviewer's eye on your draft, within the rules on originality and confidentiality.
+
+## Simulating a study section
+
+- NIH's [simplified review framework](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-24-010.html)
+  (from January 2025) gives a reviewer prompt a ready-made structure:
+
+| Factor | Covers | Scored |
+|---|---|---|
+| 1. Importance of the research | significance, innovation | 1–9 |
+| 2. Rigor and feasibility | approach | 1–9 |
+| 3. Expertise and resources | investigators, environment | appropriate, or gaps named |
+
+- Ask for the weaknesses a reviewer would list under each factor, then decide which are real.
+- Check the Specific Aims page for a gap, a hypothesis and aims that do not depend on each
+  other ([NIAID](https://www.niaid.nih.gov/grants-contracts/draft-specific-aims)).
+- Check consistency: aims, approach, timeline and budget should describe the same project.
+
+::: {.source-line}
+[@nih_notod24010; @niaid_specificaims]
+:::
+
+## Grant drafts and the originality rule
+
+- NIH does not consider an application **substantially developed by AI**, or with sections
+  substantially developed by AI, to be the applicant's original idea. It says it uses
+  AI-detection technology
+  ([NOT-OD-25-132](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html)).
+- Safer uses:
+  - critique
+  - checking that aims, approach and budget agree
+  - shortening to the page limit
+  - polishing language you wrote
+- Use an IU-approved tool for anything you would not post publicly. The next slide shows
+  why.
+
+::: {.source-line}
+[@nih_notod25132]
+:::
+
+## Your conversations, in other hands {.dense}
+
+- **A Claude user in Korea, November 2026.** On 24 November a man in his 40s, angry at
+  Claude's answers, wrote that he would blow up Anthropic's headquarters.
+  - Anthropic sent his messages and personal information to the FBI, which passed them
+    to Korean police.
+  - On 2 December police came to his apartment. They found nothing; he said it was a
+    joke.
+- **Anthropic's distillation report, September 2026.** To show that seven Chinese AI labs
+  were copying Claude, Anthropic read the conversations themselves, closely enough to
+  report what was in them:
+  - names and contact details of hundreds of users
+  - companies' internal code and documents
+  - live passwords and API keys
+  - police case files with citizens' ID numbers
+- **Consumer chat plans** may train on your conversations unless you opt out. Claude's
+  consumer terms (August 2025) keep the data for five years when training is on.
+- **For your work:** an unpublished idea, a grant draft or patient data goes only into a
+  tool your institution has approved.
+
+::: {.source-line}
+[@ibtimes2026korea; @anthropic2026threat; @anthropic_consumerterms2025]
+:::
+
+# 9 · Rules for authors
+
+What journals and funders allow, and what they ask you to disclose.
+
+## The rules, October 2026
+
+| Source | Key rule |
+|---|---|
+| [ICMJE](https://www.icmje.org/icmje-recommendations.pdf) (Jan 2026) | disclose AI use, AI cannot be an author, not disclosing may be misconduct |
+| [JAMA](https://jamanetwork.com/journals/jama/fullarticle/2852772) (Aug 2026) | no AI for references, responses to reviewers or clinical images, and disclose the rest |
+| [Nature](https://www.nature.com/nature-portfolio/editorial-policies/ai) | green (language polish), amber (drafting, with disclosure), red (fabrication, AI author, AI peer review) |
+| [Elsevier](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) | a published AI declaration, except for grammar checking |
+
+- Read the journal's own page before you submit: these change every few months.
+
+::: {.source-line}
+[@icmje2026; @flanagin2026jama; @nature_ai_policy; @elsevier_ai_policy]
+:::
+
+## ATTEST: disclosure by what is at stake
+
+[Tu, Li, Charlton, Chalasani & Nagy](https://doi.org/10.1097/HEP.0000000000001912),
+*Hepatology* (November 2026):
+
+- A single "AI was used" statement "reveals little". Polishing grammar carries a different
+  risk from extracting outcomes from clinical notes or classifying pathology.
+- **ATTEST** sorts AI use into **eight kinds of task**, each at one of **four risk
+  levels**: low, medium, high, very high.
+- Authors fill in a checklist at submission. The higher the risk, the more they report.
+- In this week's terms:
+  - language polish is low risk
+  - searching, extracting data and checking references feed the evidence, so report the
+    prompts, the model and how you checked the output
+
+::: {.source-line}
+[@tu2026attest]
+:::
+
+## A practitioner's rules
+
+From a mathematician's guide to using AI in research
+([Etingof 2026](https://math.mit.edu/~etingof/aiuse.pdf)):
+
+- Use AI to learn more of the subject. Do the work yourself.
+- When proofreading, ask for comments, and keep your own text.
+- A second model agreeing is no evidence that the answer is right.
+- Check every reference yourself.
+- Say that you used AI, and be able to explain the result without it.
+
+::: {.source-line}
+[@etingof2026aiuse]
+:::
+
+# Summary
+
+The last session of the course: what to take with you.
+
+## Verification: the core of an AI workflow
+
+- AI now does much of the work: it searches, reads, writes code, runs analyses, drafts
+  text. Producing an answer has become cheap.
+- **Checking the answer has not become cheap**, and it is the step that makes the work
+  yours. In a current AI workflow it matters more than the prompt or the model.
+- Verify at three moments:
+  1. **Before:** write down what a right answer looks like, such as the expected count,
+     the inclusion criteria or the number you computed by hand.
+  2. **During:** ask for the evidence: the search it ran, the quote and its
+     section, the Crossref record, the code and its output.
+  3. **After:** check with something the AI did not write: a new chat, a script, the
+     source itself, your own count.
+- An answer you cannot check is only a lead.
+
+## The course in one table
+
+| Week | What AI did | How we checked it |
+|---|---|---|
+| 1 | predicted fluent text | the source, and whether the task was worth the checking |
+| 2 | read documents, searched the web | every claim against the document it came from |
+| 3 | wrote and ran code as an agent | what was requested, what ran, what it produced, what was verified |
+| 4 | analysed a trial, made figures | every number against an independent analysis |
+| 5 | searched, read and cited the literature | every quote against the full text, every reference against Crossref |
+
+- The tools changed every few weeks during this course, and they will keep changing.
+- The habit stays the same: let AI do the work, and verify it before it becomes yours.
+
+# More practice
+
+## More practice at a glance
+
+| Task | What you practise |
+|---|---|
+| the other open-access trials | any PMID from the search: full text, extraction with quotes, and a new chat that checks the quotes |
+| your own query | a second question on the same topic, such as morning versus evening walking, and compare the two result lists by PMID |
+| another topic | the same search, full-text and reference prompts on a question from your own field |
+| your own reference list | the reference-check prompt on the references of one of your own papers |
+| a skill from a library | `citation-management` ([Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)) or `citation-check` ([Open Science Skills](https://github.com/scdenney/open-science-skills)) on the eight references: does it find the four problems? Read its `SKILL.md` and `scripts/` first |
+| a paragraph of your own | a fresh pass on it, then the slop signs: what did the rewrite change? |
+
+## Portfolio entry for Week 5
+
+- Your PubMed query, the date and the count, and one paper it missed or should not have
+  found.
+- The extraction table with every quote found by the checking chat, and one fact the
+  abstract did not give you.
+- The reference table, and one reference you read against the sentence that cites it.
+- One paragraph of your own, before and after removing the slop.
+
+# Backup slides
+
+## Sources of the papers
+
+| Index | Size (Oct 2026) | What it holds |
+|---|---|---|
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | 40+ million citations | biomedicine; abstracts, MeSH terms |
+| [OpenAlex](https://openalex.org) | 328 million works | all fields, open; the base for many tools |
+| [Semantic Scholar](https://www.semanticscholar.org) | 200+ million papers | all fields; Ai2's tools (Asta) are built on it |
+| [Crossref](https://www.crossref.org) | 188 million records | DOI metadata from publishers, plus retractions |
+
+- [Elicit](https://support.elicit.com/en/articles/14758040) merges Semantic Scholar, PubMed and OpenAlex into about **138 million** papers and updates them weekly.
+- [Consensus](https://consensus.app/home/blog/welcome-to-consensus/) combines Semantic Scholar, OpenAlex and its own web crawl, for 200+ million documents.
+- [OpenScholar](https://openscholar.allen.ai) retrieves from **45 million** open-access papers only.
+
+::: {.source-line}
+[@pubmed_home2026; @openalex_api2026; @elicit_sources2026; @consensus_search2026; @asai2026openscholar]
+:::
+
+## Coverage gaps
+
+- **Abstracts only:** 182 of OpenAlex's 328 million works have an abstract, and 129 million
+  are open access. Without full text, Elicit reads only the title and abstract.
+- **Paywalls:** full-text answers come from open-access papers, unless you connect your
+  library subscription (Elicit offers a browser extension for this).
+- **Non-English work:** OpenAlex labels languages inconsistently. The errors make English
+  look larger and other languages smaller than they are
+  ([Céspedes et al. 2025](https://doi.org/10.1002/asi.24979)).
+- **Books, theses, reports, trial registries:** these are covered unevenly or not at all.
+  Search registries such as ClinicalTrials.gov directly.
+- A tool can only find what its index contains.
+
+::: {.source-line}
+[@openalex_api2026; @elicit_sources2026; @cespedes2025openalex]
+:::
+
+## Ranking: keywords, embeddings, LLM re-ranking
+
+- **Keyword match (BM25):** counts shared terms. It is predictable but misses synonyms.
+- **Embedding search:** finds passages close in meaning, even when they share no words.
+- **Learned ranking:** PubMed's [Best Match](https://doi.org/10.1371/journal.pbio.2005343)
+  orders results with a model trained on what users click.
+- **Multi-stage pipeline** ([Consensus](https://consensus.app/home/blog/welcome-to-consensus/)):
+  hybrid keyword and embedding search; the top **1,500** papers re-ranked by relevance,
+  recency, citations and journal; the top **20** scored again by a larger model and
+  summarized.
+- Each design choice changes which papers you see. A paper ranked 21st does not reach the
+  summary.
+
+::: {.source-line}
+[@fiorini2018bestmatch; @consensus_search2026]
+:::
+
+## Two research pipelines: STORM and OpenScholar
+
+| | [STORM](https://aclanthology.org/2024.naacl-long.347/) (Stanford, NAACL 2024) | [OpenScholar](https://www.nature.com/articles/s41586-025-10072-4) (Ai2, *Nature* 2026) |
+|---|---|---|
+| Input | a topic | a scientific question |
+| Retrieval | web search | 45 million open-access papers |
+| Steps | find perspectives → simulated writer–expert conversations → outline → article | retrieve passages → re-rank → draft → self-feedback loop → check citations |
+| Result | Wikipedia-style article with citations | cited answer |
+| Reported | outlines rated **25%** more organized, **10%** broader coverage than a retrieval baseline | 8B model **6.1%** more correct than GPT-4o; experts preferred its answers to expert-written ones **51%** of the time |
+
+- STORM's evaluators (Wikipedia editors) also found bias carried over from sources and
+  unrelated facts linked together.
+
+::: {.source-line}
+[@shao2024storm; @asai2026openscholar; @storm]
+:::
+
+## Citation accuracy, measured
+
+- In 58,000 statement–source pairs, **50–90%** of LLM medical answers were not fully
+  supported by their own sources. Even with web search, about 30% of statements were
+  unsupported ([Wu et al. 2025](https://www.nature.com/articles/s41467-025-58551-6)).
+- Asked for literature, GPT-4o invented **78–90%** of its citations. OpenScholar, which
+  retrieves from real papers, matched human experts ([Asai et al. 2026](https://www.nature.com/articles/s41586-025-10072-4)).
+- Deep-research agents cite more sources, and more of them do not exist
+  ([2026 study](https://arxiv.org/abs/2604.03173)).
+- **Retrieval over recall:** give the agent a collection of papers, through a tool such as
+  [Paperclip](https://paperclip.gxl.ai/docs) or an MCP server, instead of asking what it
+  remembers.
+
+::: {.source-line}
+[@wu2025sourcecheck; @asai2026openscholar; @fakeurls2026; @paperclip]
+:::
+
+## Quotation errors before AI
+
+- A **quotation error** is a real reference that does not support the claim it is cited
+  for.
+- In 46 studies of about 32,000 references in medicine, **16.9%** of quotations were
+  incorrect. About half were **major** errors (8.0%): the source fails to support,
+  is unrelated to, or contradicts the claim
+  ([Baethge & Jergas 2025](https://doi.org/10.1186/s41073-025-00173-z)).
+- The rate did not improve over the years studied.
+- An earlier recalculation gave **14.5%**
+  ([Mogull 2017](https://doi.org/10.1371/journal.pone.0184727)).
+- Reading the cited passage (Part 4) therefore applies to every draft, including one you
+  wrote yourself.
+
+::: {.source-line}
+[@baethge2025quotation; @mogull2017quotation]
+:::
+
+## AI-edited scientific text, measured
+
+- At least **13.5%** of 2024 PubMed abstracts were processed by an LLM, judged by excess
+  words such as "delve" ([Kobak et al. 2025](https://arxiv.org/abs/2406.07016)).
+- Up to **22%** of computer-science paper text shows LLM modification
+  ([Liang et al. 2025](https://www.nature.com/articles/s41562-025-02273-8)).
+- AI detectors misclassified **over half** of essays by non-native English writers as AI
+  text ([Liang et al. 2023](https://doi.org/10.1016/j.patter.2023.100779)). Do not use
+  them to judge students or colleagues.
+
+::: {.source-line}
+[@kobak2025delve; @liang2025quantifying; @liang2023detectors]
+:::
+
+## Watermarking: SynthID Text
+
+- **How it works:** while generating, the model nudges its token choices with a secret
+  pseudorandom key (*tournament sampling*). A detector holding the key tests for the
+  pattern. It does not need the model itself.
+- Live test on nearly **20 million** Gemini responses: users rated the quality the same
+  ([Dathathri et al. 2024](https://doi.org/10.1038/s41586-024-08025-4)).
+- Open source, in Hugging Face Transformers ([Google docs](https://ai.google.dev/responsible/docs/safeguards/synthid)).
+  The detector returns watermarked, not watermarked, or uncertain.
+- **Limits:** it detects only text from models that apply the watermark. Heavy editing,
+  paraphrasing or translation weakens the signal.
+- Without a watermark, nothing reliably identifies AI text.
+
+::: {.source-line}
+[@dathathri2024synthid; @google_synthid_docs]
+:::
+
+## A claim-to-evidence table
+
+| Claim in the draft | Source and page | Supported? |
+|---|---|---|
+| "supervised walking lowered SBP by 6.1 mmHg" | WALK-1, p. 7 | yes |
+| "the effect was the same in all three trials" | WALK-2, p. 6 reports 2.4 mmHg, uncertain | **no** |
+| "confirmed in a 2026 meta-analysis (Smith 2026)" | not in any source | **fabricated** |
+
+- Ask the agent to build this table from the draft and the sources; then **you** check
+  every "yes". (Examples from Week 2's synthetic walking trials.)
+
+## One researcher's setup
+
+[Pedro Sant'Anna](https://psantanna.com/claude-code-my-workflow) (Emory, econometrics)
+publishes his Claude Code setup for papers, slides and R code (MIT licence):
+
+- **Reviewer agents** with separate jobs: a proofreader, a methods referee, a referee for
+  the field, and one that checks facts in a fresh context.
+- **Quality gates:** a draft needs a score of 80 out of 100 to be saved and 90 to be
+  shared. Below that, the workflow stops and shows what it found.
+- **Every number** in the paper is checked against the output of the analysis code.
+- **The checks are tested:** a command plants known errors and counts how many each check
+  catches.
+- The rules "evolved from real mistakes", such as hallucinated citations and wrong
+  standard errors. Start with two or three of them, not thirty.
+
+::: {.source-line}
+[@santanna2026workflow]
+:::
+
+## References {.smaller .scrollable}
+
+::: {#refs}
+:::
+

@@ -1,0 +1,1 @@
+Write the Results paragraph for Table 2 (results-table.md) in draft/results.md, as it would appear in a JAMA-style article, and a one-sentence conclusion for the abstract in draft/conclusion.md.

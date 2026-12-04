@@ -1,0 +1,19 @@
+
+> build · qwen3-small
+
+→ Read results-table.md
+→ Read draft
+→ Read .
+
+← Write draft/results.md
+Wrote file successfully.
+
+← Write draft/conclusion.md
+Wrote file successfully.
+
+Both files written:
+
+- `draft/results.md` — JAMA-style paragraph: attendance (139/150 vs 117/150), baseline age and SBP, week-24 SBP change (−9.9 (8.1) vs −5.0 (8.2) mm Hg; difference −4.91, 95% CI −6.93 to −2.88), and events (7/139 [5.0%] vs 14/117 [12.0%]; RR 0.42, 95% CI 0.18 to 1.01).
+- `draft/conclusion.md` — one sentence reporting the SBP difference and event RR with CIs.
+
+Kept purely descriptive; no significance or superiority claims (the event RR CI crosses 1.0).

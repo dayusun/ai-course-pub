@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 445" font-family="Source Sans Pro, Helvetica, Arial, sans-serif" font-size="15">
+  <title>Physics known by 1911 as points inside a convex hull, with holes inside it; AI output fills a hole; general relativity (1915) lies outside the hull</title>
+  <polygon points="40,230 110,80 290,50 420,130 410,300 230,360 70,330" fill="#f3e6e6" stroke="#990000" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <g fill="#ffffff" stroke="#777" stroke-width="1.5" stroke-dasharray="4 3">
+    <ellipse cx="178" cy="140" rx="30" ry="19"/><ellipse cx="365" cy="252" rx="26" ry="17"/><ellipse cx="210" cy="242" rx="32" ry="23"/>
+  </g>
+  <g fill="#777" font-size="18" text-anchor="middle"><text x="178" y="146">?</text><text x="365" y="258">?</text></g>
+  <g fill="#555">
+    <circle cx="40" cy="230" r="5"/><circle cx="110" cy="80" r="5"/><circle cx="290" cy="50" r="5"/>
+    <circle cx="420" cy="130" r="5"/><circle cx="410" cy="300" r="5"/><circle cx="230" cy="360" r="5"/>
+    <circle cx="70" cy="330" r="5"/><circle cx="330" cy="215" r="5"/>
+  </g>
+  <g fill="#333">
+    <text x="50" y="235">Newton's gravity</text>
+    <text x="60" y="68">Maxwell's equations</text>
+    <text x="235" y="40">Michelson–Morley</text>
+    <text x="410" y="150" text-anchor="end">Lorentz transformation</text>
+    <text x="402" y="303" text-anchor="end">Riemann's geometry</text>
+    <text x="240" y="382">Mercury's perihelion</text>
+    <text x="80" y="325">special relativity (1905)</text>
+    <text x="320" y="210" text-anchor="end">equivalence principle (1907)</text>
+  </g>
+  <path d="M210 228 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2z" fill="#2a6f3a"/>
+  <text x="210" y="278" fill="#2a6f3a" font-weight="bold" text-anchor="middle">AI output: fills a hole</text>
+  <path d="M500 40 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z" fill="#b36b00"/>
+  <text x="545" y="110" fill="#b36b00" font-weight="bold" text-anchor="end">general relativity</text>
+  <text x="545" y="128" fill="#b36b00" font-weight="bold" text-anchor="end">(1915)</text>
+  <line x1="30" y1="405" x2="70" y2="405" stroke="#990000" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="78" y="410" fill="#333">convex hull of physics known by 1911</text>
+  <ellipse cx="50" cy="430" rx="20" ry="9" fill="#ffffff" stroke="#777" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="78" y="435" fill="#333">hole: not yet worked out, reachable from what is known</text>
+</svg>

@@ -1,0 +1,2 @@
+PubMed query, run 2026-10-22 via E-utilities (38 hits):
+(text messaging[mh] OR "text message*"[tiab] OR SMS[tiab]) AND (medication adherence[mh] OR adherence[tiab]) AND (hypertension[mh] OR hypertens*[tiab]) AND randomized controlled trial[pt]

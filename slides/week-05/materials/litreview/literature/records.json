@@ -1,0 +1,866 @@
+[
+ {
+  "pmid": "42688211",
+  "title": "A shared decision-making approach to individualized exercise management enhances glycemic control, self-care behaviors, and quality of life in type 2 diabetes: a retrospective cohort study.",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "doi": "10.3389/fpubh.2026.1867433",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVE: To evaluate the association between an individualized exercise management program based on shared decision-making (SDM) and short-term glycemic control, self-care behaviors, and quality of life in patients with type 2 diabetes mellitus (T2DM). METHODS: This retrospective cohort study used data from electronic medical records and a diabetes management platform (January 2019 - December 2023). After propensity score matching (1:1 nearest-neighbor, caliper = 0.02 SD), 178 patients were included (89 in SDM-based intervention group, 89 in routine care control group). The intervention group received an SDM-driven personalized exercise program plus routine care, while controls received routine care alone. Outcomes included HbA1c, fasting plasma glucose (FPG), 2 h postprandial glucose (2hPG), time in range (TIR), mean amplitude of glycemic excursions (MAGE), 6-meter walking speed, medication adherence, Summary of Diabetes Self-Care Activities (SDSCA) score, and Diabetes-Specific Quality of Life (DSQL) score. Assessments were performed at baseline, 1 month, and 2 months. RESULTS: At 1 and 2 months, the intervention group showed significantly greater reductions in HbA1c, FPG, 2hPG, and MAGE, and a significantly greater increase in TIR compared to controls (all p < 0.05). At 2 months, TIR was higher (67.72 ± 15.52% vs. 61.65 ± 23.12%, p = 0.004) and MAGE lower (5.35 ± 2.02 vs. 6.22 ± 1.86, p = 0.027) in the intervention group. The 6-meter walking speed also improved more in the intervention group (1.05 ± 0.11 vs. 0.98 ± 0.12 m/s, p = 0.003). Medication adherence across five domains (medication, diet, glucose monitoring, aerobic exercise, daily routine) was significantly better in the intervention group (all p < 0.05). The intervention group had significantly higher SDSCA scores and lower DSQL scores at 2 months (both p < 0.001), indicating enhanced self-management and improved quality of life. CONCLUSION: An individualized exercise management program based on the SDM model was associated with improved short-term glycemic control, treatment adherence, self-management behaviors, and quality of life in T2DM patients. Future prospective randomized studies with longer follow-up are needed to establish causality and determine the sustainability of these improvements."
+ },
+ {
+  "pmid": "41459183",
+  "title": "Assessing the Impact of Arm Rotation with Walking Exercise on Blood Glucose and HbA1c Levels in Patients with Diabetes Mellitus: A Hospital Based Study.",
+  "journal": "EJIFCC",
+  "year": "2025",
+  "doi": "",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Effective management of blood glucose levels is crucial for individuals with diabetes mellitus, and incorporating physical activity plays a vital role. Recent studies suggest that combining simple, low-impact exercises such as arm rotation and walking can enhance postprandial glycemic control. This study aims to evaluate the impact of a combined arm rotation and walking exercise regimen on postprandial blood glucose and HbA1c levels in people with type 2 diabetes. MATERIAL AND METHODS: A randomized controlled trial was conducted with 92 participants diagnosed with type 2 diabetes, aged 18-82 years. Participants were randomly assigned to an intervention group, which performed a structured exercise protocol involving arm rotation and walking, or a control group, which maintained usual activity. The intervention lasted for 24 weeks, with sessions held five times per week. Blood samples were collected at baseline and after the intervention to measure fasting blood glucose, postprandial blood glucose, and HbA1c levels. Data were analysed using paired t-tests and ANOVA to compare pre-and post-intervention results. RESULTS: The intervention group showed a significant reduction in postprandial blood glucose levels (mean decrease of 25 mg/dL, p < 0.01) and HbA1c levels (mean decrease of 0.5%, p < 0.05) after 24 weeks. In contrast, the control group exhibited no significant changes. Adherence to the exercise regimen was high, and no adverse events were reported, indicating good tolerability. DISCUSSION: The findings suggest that combining arm rotation with walking exercises is an effective and practical approach to improve glycemic control in individuals with type 2 diabetes. The improvements may be attributed to enhanced insulin sensitivity and increased muscle activity. These results support incorporating simple, accessible exercises into daily routines for better diabetes management. Further research is needed to assess long-term benefits and optimal exercise protocols."
+ },
+ {
+  "pmid": "41426839",
+  "title": "Effects of Yoga and Walking on Blood Glucose Levels and Quality of Life in Adults With Type 2 Diabetes Mellitus: A Pilot Study.",
+  "journal": "Cureus",
+  "year": "2025",
+  "doi": "10.7759/cureus.97023",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "Background Type 2 diabetes mellitus (T2DM) is a chronic metabolic disease primarily caused by a combination of two main factors: defective insulin secretion by pancreatic β-cells and the inability of insulin-sensitive tissues to respond to insulin. Yoga and walking are effective strategies for the management of T2DM and the promotion of wellness in diabetics. Materials and methods A quasi-experimental design was adopted to evaluate the effect of yoga and walking on blood glucose levels and quality of life in adults with T2DM. Data were collected from December 2, 2023, to March 3, 2024, from the Mirza areas of the Kamrup Rural district of Assam. This pilot study included 20 persons with type 2 diabetes who were divided into four groups of five each. Group I did yoga as an intervention, Group II did walking as an intervention, and Group III combined yoga and walking on alternate days as an intervention. Group IV was the control group. A multistage sampling technique was adopted to select samples that met specific inclusion criteria. Results There was a significant improvement in fasting blood sugar (FBS) levels for the yoga (F = 9.48, p = 0.002) and walking (F = 8.68, p = 0.002) groups. However, the postprandial blood sugar (PPBS) score was only significant in the yoga group (F = 35.34, p = 0.004). Over time, all three intervention groups had a statistically significant drop in HbA1c levels (p-values = 0.03, 0.03, and 0.02, respectively). Regarding quality-of-life scores, the differences between group categories were not statistically significant (p > 0.05). Concurrently with the group comparison, domains were also compared: in the psychological domain, the walking group exhibited a highly significant improvement (F = 28.89, p < 0.006). The walking group was the only one to demonstrate highly significant development in the social relationship domain (F = 28.89, p = 0.006). The yoga groups exhibited significant improvements in the environmental domain (F = 125.88, p = 0.001). Conclusion Across all intervention groups, the results suggest a substantial time-dependent decrease in acute blood glucose levels (FBS and PPBS), with the combined yoga and walking group exhibiting the most substantial improvements."
+ },
+ {
+  "pmid": "41235333",
+  "title": "From meal to malfunction: exploring molecular pathways, biomarkers and interventions in postprandial cardiometabolic health.",
+  "journal": "Front Cardiovasc Med",
+  "year": "2025",
+  "doi": "10.3389/fcvm.2025.1655889",
+  "publication_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Cardiometabolic diseases-including type 2 diabetes, cardiovascular disease, and metabolic dysfunction-associated steatotic liver disease-are increasingly driven by near-continuous after-meal exposure to glucose and lipid surges that traditional fasting tests often miss. This review prioritizes human studies from 2020 to 2025 and uses earlier work only as foundational anchors; non-English reports were excluded and preclinical findings are cited solely for mechanistic context. Evidence converges on six processes that amplify risk within hours after eating: impaired insulin signaling, delayed clearance of dietary lipids, mitochondrial and oxidative stress, loss of endothelial nitric oxide, inflammasome-mediated inflammation, and microbiome-hormone interactions. Dynamic, after-meal markers and simple composites such as the triglyceride-glucose index outperform fasting measures for identifying risk and guiding care. Practical strategies to shorten the \"damage window\" include Mediterranean-style meals with low glycemic index swaps and unsaturated fats, earlier distribution of daily energy and early time-restricted eating, a small pre-meal protein portion, and brief post-meal walking. Fast-acting medicines-glucagon-like peptide 1 and glucose-dependent insulinotropic polypeptide receptor agonists, rapid-acting insulin analogues, sodium-glucose cotransporter 2 inhibitors taken before meals, and proprotein convertase subtilisin/kexin type 9 inhibitors-further blunt peaks, while continuous glucose monitoring with algorithmic feedback enables timing-aware, person-specific adjustments. A tiered workflow-screen, stratify, and personalize-reframes prevention and treatment around after-meal physiology, with particular relevance to settings where resources are limited."
+ },
+ {
+  "pmid": "41176176",
+  "title": "Effects of Health Qigong Walking Practice on anxiety and serum metabolites in patients with Type 2 Diabetes Mellitus: A randomized controlled trial.",
+  "journal": "Complement Ther Med",
+  "year": "2025",
+  "doi": "10.1016/j.ctim.2025.103283",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVE: The aim of this study is to evaluate the clinical efficacy of Health Qigong Walking Practice in alleviating anxiety and improving metabolic profiles in patients with type 2 diabetes mellitus (T2DM), and to explore the underlying mechanisms using serum metabolomics. METHODS: 60 patients with a diagnosis of T2DM with anxiety were randomly assigned to a health education group (HEG), an aerobic exercise group (AEG), and a Health Qigong Walking Practice group （HQWPG） (n = 20 per group) using a table of random numbers. Self-Rating Anxiety Scale (SAS) scores and glucose-lipid metabolism markers-including fasting blood glucose (FBG), 2-hour postprandial blood glucose (PBG), glycosylated hemoglobin (HbA1c), triglycerides (TG), total cholesterol (TC), high-density lipoprotein (HDL), and low-density lipoprotein (LDL)-were assessed before and after a 12-week intervention. Untargeted serum metabolomics was conducted in the QTG to identify differential metabolites and metabolic pathways. RESULTS: After 12 weeks, both the HQWPG and AEG showed significant reductions in anxiety scores compared to the HEG (P < 0.05). However, the HQWPG demonstrated significantly greater improvements in glycemic control, particularly in PBG, compared to both control groups (P < 0.05). While conventional aerobic exercise showed limited effects on metabolic markers in this study, the holistic nature of Health Qigong Walking Practice, integrating movement, breathwork, and mindfulness, likely provided additional regulatory benefits. Metabolomics in the HQWPG revealed significant changes in metabolites, including glycyltyrosine, N-acetylmethionine, and glutamic acid, and pathway analysis highlighted alterations in histidine metabolism and nitrogen metabolism. CONCLUSION: Health Qigong Walking Practice significantly reduces anxiety and improves glucose-lipid metabolism in T2DM patients with anxiety. Its superiority over standard aerobic exercise in glycemic control may be mediated through the integrated regulation of movement, breath, and mind, which modulates key amino acid and nitrogen metabolism pathways. This mind-body intervention offers a promising adjunctive therapy for T2DM."
+ },
+ {
+  "pmid": "40709625",
+  "title": "Differential effects of lifestyle interventions on continuous glucose monitoring metrics in persons with type 2 diabetes: Potential for personalised treatment.",
+  "journal": "Diabetes Obes Metab",
+  "year": "2025",
+  "doi": "10.1111/dom.16654",
+  "publication_types": [
+   "Clinical Trial",
+   "Journal Article"
+  ],
+  "abstract": "AIMS: The effects of lifestyle on glucose metabolism significantly differ between individuals. Hyperglycaemia in type 2 diabetes is driven by tissue-specific insulin resistance and reduced beta-cell capacity, whose relative contribution varies between persons, potentially affecting the impact of lifestyle interventions. We quantified effects of lifestyle on continuously measured glucose (CGM) metrics and evaluated how these differ between type 2 diabetes subtypes. MATERIALS AND METHODS: This is a repeated-measures study with 40 persons with type 2 diabetes. Participants wore a CGM for 11 self-monitoring periods of 4 days, of which 3 were control and 4 were duplicated intervention periods (2× low carbohydrate diet, 2× Mediterranean diet, 2× walking after each meal and 2× 'active day' (hourly 5-min exercise bouts)). The order of the intervention periods was randomised. Tissue-specific insulin resistance and beta-cell function were quantified using an OGTT and were used to assign participants to diabetes subtypes or 'diabetypes'. A linear mixed effects model quantified lifestyle impact on CGM metrics. RESULTS: On average, a low carbohydrate diet, walking after meals, and an active day, but not the Mediterranean diet, resulted in lower mean glucose (-0.95 (CI: -1.13, -0.77), -0.28 (CI: -0.46, -0.1), -0.2 (CI: -0.38, -0.02) and -0.13 (CI: -0.13, 0.05) mmol/L, respectively) as compared with control (8.73 mmol/L, CI: 8.02-9.44) in participants who did not restrict carbohydrate intake at baseline. Preliminary analysis suggests the magnitude and direction of effects may vary between diabetypes. CONCLUSIONS: Traditional lifestyle interventions improved CGM metrics within 4 days. Preliminary analysis suggests the effects may vary depending on the diabetes phenotype."
+ },
+ {
+  "pmid": "40064299",
+  "title": "Combined effects of time-restricted eating and exercise on short-term blood glucose management in individuals with Type 2 Diabetes Mellitus: The TREx study, a randomised controlled trial.",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2025",
+  "doi": "10.1016/j.diabres.2025.112081",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "AIMS: Time-restricted eating (TRE) is a chrono-nutrition strategy where the daily 'eating window' is reduced to 8-10 h. We investigated the acute (14-h) effects of TRE, with and without post-meal exercise, on blood glucose and insulin concentrations in people with type 2 diabetes mellitus. METHODS: Fourteen participants (5 F, 9 M; HbA1c: 7.6 ± 1.0%) completed four conditions in this randomised crossover study: CON (eating window, 0800-2000 h), CON with exercise (CON + Ex; 0800-2000 h + 15 min walking at 60% VO2peak, 45 min post-meal), TRE (eating window 1000-1800 h), and TRE with exercise (TRE + Ex, 1000-1800 h + 15 min walking as per CON + Ex), with standardised meals. Venous blood samples were collected at 26-timepoints and analysed for glucose and insulin concentrations. Statistical analysis used linear mixed-effects models with P < 0.05. RESULTS: Reducing the eating window had little effect on plasma glucose 14-h area under the curve (AUC). Exercise reduced insulin 14-h AUC (P=0.01) with no additive effect of TRE. CONCLUSION: Post-meal exercise lowered 14-h insulin AUC, neither 8-h TRE nor post-meal exercise altered 14-h blood glucose compared with 12-h eating window. Future work should focus on long-term effects of TRE combined with exercise for enhancing blood glucose in people with type 2 diabetes mellitus."
+ },
+ {
+  "pmid": "39577210",
+  "title": "Modifying the timing of breakfast improves postprandial glycaemia in people with type 2 diabetes: A randomised controlled trial.",
+  "journal": "Diabetes Metab Syndr",
+  "year": "2024",
+  "doi": "10.1016/j.dsx.2024.103157",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "AIMS: Investigate the effects of breakfast timing on postprandial glycaemia in adults with type 2 diabetes (T2D), and the impact of a 20-min walk after breakfast. METHODS: Eleven adults with T2D (57 ± 7 y; HbA1c 7.4 ± 1%) participated in a six-week randomised crossover controlled trial comprising three 4-day conditions: Early (0700 h), Mid (0930 h) and Delayed (1200 h). After each condition, a second 4-day intervention of 20-min walk after each condition was undertaken. Standardised breakfast was provided. Interstitial glucose and physical activity were measured. Incremental area under the curve (iAUC) 2-h post-breakfast, 24-h iAUC, and fasting glucose were analysed with linear mixed-effects models. Cohen's d of the 2-h iAUC post-breakfast 20-min walk was calculated. RESULTS: Mid and Delayed had lower 2-h post-breakfast iAUC (p < 0.002, -57 mmol/L×2h; p < 0.02, -41 mmol/L×2h) compared to Early. There were no differences in fasting (0600 h) glucose or 24-h iAUC. There was a small effect of the 20-min walk on lowering 2-h post-breakfast iAUC for Early (d = 0.35) and Delayed (d = 0.37), with no effect in Mid. CONCLUSION: In people with T2D, delaying breakfast from 0700 h to mid-morning or midday reduced postprandial glycaemia. Additional post-meal walking for 20 min had a small effect in lowering postprandial glycaemia when breakfast was at 0700 h or midday, but provided no additional benefit when breakfast was at mid-morning."
+ },
+ {
+  "pmid": "39447126",
+  "title": "Effective Management of Type-2 Diabetes Mellitus with Unani Medications: A Case Report.",
+  "journal": "Adv Mind Body Med",
+  "year": "2024",
+  "doi": "",
+  "publication_types": [
+   "Case Reports",
+   "Journal Article"
+  ],
+  "abstract": "INTRODUCTION: Diabetes mellitus (DM) presents a formidable global health challenge, with conventional treatments often accompanied by limitations and adverse effects. Moreover, accessibility and affordability of conventional treatments remain barriers for many individuals, particularly in low-resource settings. Hence, there is a compelling need to explore alternative therapeutic modalities, such as Unani medicine, which offer the potential for effective management of type 2 diabetes mellitus (T2DM) while potentially mitigating these drawbacks. CASE PRESENTATION: A 35-year-old female patient presented with symptoms including fatigue, increased thirst, frequent urination, and a burning sensation in both feet. Her medical history revealed Type 2 Diabetes Mellitus (T2DM), with fasting blood glucose (FBS) levels at 276 mg/dl, postprandial blood glucose levels (PPBS) at 380 mg/dl, and a glycated haemoglobin percentage (HbA1c) of 11.2%. Initially prescribed with a combination of glimepiride (1mg) and metformin (500mg) twice daily, she discontinued the treatment due to discomfort. The patient was diagnosed with Dhayābῑtus Shakari and subsequently treated with Unani medications including Qurs Ziabetus (tablets), Zulal Ziabetus (decant), Safoof Darchini (powder), and Arq Zeera (distillate), commonly used in Unani Medicine for T2DM. Additionally, she received dietary recommendations and was advised to engage in a daily 30-minute walk. The patient underwent follow-up assessments every 2 weeks for a total of 12 weeks. Over this period, the patient exhibited positive responses to treatment, evidenced by notable improvements in glycaemic control. Specifically, fasting blood glucose (FBS) levels decreased to 139 mg/dl, postprandial blood glucose (PPBS) levels dropped to 179 mg/dl, and glycated hemoglobin percentage (HbA1c) decreased to 8.7%. Additionally, there was a significant amelioration in overall symptoms, as evaluated through the Asian Diabetes Quality of Life questionnaire scores and Diabetic Neuropathy Symptom score. At baseline, the AsianDQOL score indicated poor quality of life at 47, which notably improved to 85 post-treatment, indicating a shift towards a good quality of life. Furthermore, the Diabetic Neuropathy Symptom score reduced from 3 at baseline to 0 at the conclusion of treatment, indicative of alleviated pain and burning sensation in the feet. CONCLUSION: This case report highlights the potential effectiveness of Unani medications in managing T2DM, suggesting its viability as a treatment option within a comprehensive diabetes management strategy. The patient's positive response underscores Unani medicine's potential not only as a complementary treatment but also as an integrative approach. However, to substantiate these findings and explore the integration of Unani treatments with conventional therapies, further research, including controlled clinical trials, is imperative. Emphasizing the importance of a multidisciplinary approach, future studies should investigate the mechanisms of action, safety profile, and long-term efficacy of Unani medicine in T2DM management to optimize diabetes care."
+ },
+ {
+  "pmid": "39310505",
+  "title": "A Longitudinal Evaluation of the Effects of Moderate Physical Activity on Health, Metabolic, and Physiological Parameters in Individuals With Type 2 Diabetes Mellitus: A Comprehensive Study.",
+  "journal": "Cureus",
+  "year": "2024",
+  "doi": "10.7759/cureus.67370",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "Background Diabetes mellitus (DM), especially type 2 diabetes mellitus (T2DM), is a serious worldwide health concern that is becoming more common and often develops at a young age, particularly in developing countries. Given the increasing incidence of diabetes in India, efficient management techniques are advantageous. The aim of this study is to evaluate the impact of physical activity on body measurements, biochemical markers, and clinical outcomes in Indian individuals with T2DM. Methodology Utilizing a universal sampling approach, a longitudinal interventional study was performed with T2DM patients at a metropolitan health and training facility over an eight-month duration. Over the course of six months, they were told to walk briskly for 2.5 hours each week. Initial and follow-up evaluations included monitoring arterial pressure, body mass, abdominal circumference, and glucose concentrations. During monthly follow-ups, participants self-reported their compliance. Results The study of 210 participants shows a diverse age distribution with the majority in the 35-54 years range and a higher number of females (56.19%) compared to males (43.81%). Most were Hindu (77.6%), with varying education levels and a predominance of unemployment (69.5%) and marital status (91.0% married). Post-exercise, significant improvements were observed in fasting blood glucose (160.45 to 140.20 mg/dL; p = 0.004), postprandial blood glucose (270.35 to 240.55 mg/dL; p = 0.002), body weight (70.00 to 66.50 kg; p = 0.03), and waist circumference (95.00 to 90.50 cm; p = 0.01). Conclusion The outcomes of this prolonged study reveal that along with promoting weight reduction in T2DM patients, regular engagement in moderate exercise can substantially improve both fasting and post-meal blood glucose levels."
+ },
+ {
+  "pmid": "39293413",
+  "title": "Combination of Qi Benefiting and Blood Circulation Promoting Herbs with Dapagliflozin in the Treatment of Type 2 Diabetes Mellitus Combined with Heart Failure: A Systematic Evaluation and Meta-Analysis Based on a Randomized Controlled Trial.",
+  "journal": "Complement Med Res",
+  "year": "2024",
+  "doi": "10.1159/000541234",
+  "publication_types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "abstract": "INTRODUCTION: This systematic review examines the efficacy of a combination of Qi benefiting and blood circulation promoting herbs with Dapagliflozin in treating type 2 diabetes mellitus (T2DM) combined with heart failure (HF). METHODS: Randomized controlled trials (RCTs) assessing the combination of Qi benefiting and blood circulation promoting herbs with Dapagliflozin for T2DM and CHF was conducted. The search, spanning from the database's establishment to June 2023, included seven databases: China Knowledge Network (CNKI), Wanfang Database, VIP Database, PubMed, Embase, Cochrane Library, and the Chinese Biomedical Literature Database. Two researchers screened and extracted data based on inclusion and exclusion criteria. The Cochrane Handbook version 5.1 guided the quality assessment of studies, and the meta-analysis was performed using RevMan 5.4 software. RESULTS: Eleven articles, encompassing a sample size of 1,192 cases, were included. Meta-analysis results indicated that combining Qi benefiting and blood circulation promoting herbs with Dapagliflozin improved the clinical efficacy rate (OR = 4.35, 95% confidence interval [CI; 2.98, 6.35], p < 0.00001). It reduced blood glucose levels, evidenced by decreased fasting blood glucose (FBG) (mean difference [MD] = -1.19, 95% CI [-1.30, -1.09], p < 0.00001), 2-h postprandial blood glucose (2hPG) (MD = -1.95, 95% CI [-2.09, -1.80], p < 0.00001), and glycosylated hemoglobin (HbA1c) (MD = -1.40, 95% CI [-1.49, -1.31], p < 0.00001). Inflammatory factors also reduced, including C-reactive protein (CRP) (MD = -4.93, 95% CI [-5.38, -4.48], p < 0.00001), tumor necrosis factor (TNF-α) (MD = -2.91, 95% CI [-3.32, -2.49], p < 0.00001), and interleukin-6 (IL-6) (MD = -11.10, 95% CI [-12.43, -9.43], p < 0.00001). Additionally, left ventricular end-diastolic diameter (LVEDD) (standardized mean difference [SMD] = -1.25, 95% CI [-1.45, -1.05], p < 0.00001), left ventricular end-systolic diameter (LVESD) (SMD = -1.34, 95% CI [-1.51, -1.13], p < 0.00001), and improved left ventricular ejection fraction (LVEF) (SMD = 2.92, 95% CI [2.65, 3.19], p < 0.00001), 6-min walk test (6MWT) (MD = 35.59, 95% CI [29.72, 41.47], p < 0.00001), and Minnesota Living with Heart Failure Questionnaire (MLHFQ) scores (MD = 35.59, 95% CI [29.72, 41.47], p < 0.00001) were observed. The incidence of adverse events also decreased (RR = 0.25, 95% CI [0.11, 0.56], p = 0.0007). CONCLUSION: The combination of Qi benefiting and blood circulation promoting herbs with Dapagliflozin shows potential in treating patients with T2DM and HF, suggesting its use as adjunctive therapy in clinical practice. However, the limited number and quality of the included studies necessitate further high-quality research to confirm these findings."
+ },
+ {
+  "pmid": "39283231",
+  "title": "HbA1c and Liver Fat After 16 Weeks of Fasted versus Fed Exercise Training in Adults With Type 2 Diabetes.",
+  "journal": "Med Sci Sports Exerc",
+  "year": "2025",
+  "doi": "10.1249/MSS.0000000000003552",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "PURPOSE: Exercise-nutrient timing is of interest for people with type 2 diabetes (T2D) as a potential method to optimize glycemic control. However, the optimal nutritional environment for exercise is not well understood over the long term. The Fasted Exercise for Type 2 Diabetes (FED) Trial compared 16 wk of fasted versus postprandial morning exercise on glycated hemoglobin (HbA1c) and liver proton density fat fraction (PDFF). METHODS: Twenty adults with T2D were recruited and randomized to complete exercise after an overnight fast versus after their morning meal. Participants walked three mornings per week, progressing to 180 min·wk -1 over 16 wk. RESULTS: Groups were balanced with five males and five females each. Sixteen participants completed the trial (8 in each group, 50% female). Age, HbA1c, and PDFF were 59.8 ± 9.0 yr, 7.2 ± 0.7%, and 9.3 ± 4.1%, respectively. On average, both groups completed 98% of their walking sessions but there was no change in HbA1c (-0.2%, P = 0.588). However, one participant from each group had changes in their glucose-lowering medication during the trial, and when excluded, the fasted training group had greater improvements in HbA1c compared with the postprandial group (-0.3% vs 0.0%, P = 0.033). There was no difference in changes in liver PDFF between groups (-1.6% vs 0.3%, P = 0.221) but visceral fat and intramuscular fat decreased to a greater extent after fasted exercise. CONCLUSIONS: Although our study had a small sample size, it suggests that exercise after an overnight fast can have high adherence and represents an option for people with T2D to improve longer-term indicators of glycemia and ectopic fat depots."
+ },
+ {
+  "pmid": "39099807",
+  "title": "Dapagliflozin in heart failure and type 2 diabetes: Efficacy, cardiac and renal effects, safety.",
+  "journal": "World J Diabetes",
+  "year": "2024",
+  "doi": "10.4239/wjd.v15.i7.1518",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Heart failure (HF), especially HF with reduced ejection fraction (HFrEF), presents complex challenges, particularly in the aging population where it often coexists with type 2 diabetes mellitus (T2DM). AIM: To analyze the effect of dapagliflozin treatment on cardiac, renal function, and safety in patients with HFrEF combined with T2DM. METHODS: Patients with T2DM complicated with HFrEF who underwent treatment in our hospital from February 2018 to March 2023 were retrospectively analyzed as the subjects of this study. The propensity score matching method was used, and a total of 102 eligible samples were scaled. The clinical efficacy of the two groups was evaluated at the end of the treatment, comparing the results of blood glucose, insulin, cardiac function, markers of myocardial injury, renal function indexes, and 6-min walk test (6MWT) before and after the treatment. We compared the occurrence of adverse effects on the treatment process of the two groups of patients. The incidence of adverse outcomes in patients within six months of treatment was counted. RESULTS: The overall clinical efficacy rate of patients in the study group was significantly higher than that of patients in the control group (P = 0.013). After treatment, the pancreatic beta-cell function index, left ventricular ejection fraction, and glomerular filtration rate of patients in the study group were significantly higher than control group (P < 0.001), while their fasting plasma glucose, 2-h postprandial glucose, glycosylated hemoglobin, insulin resistance index, left ventricular end-systolic diameter, left ventricular end-diastolic diameter, cardiac troponin I, creatine kinase-MB, N-terminal pro b-type natriuretic peptide, serum creatinine, and blood urea nitrogen were significantly lower than those of the control group. After treatment, patients in the study group had a significantly higher 6MWT than those in the control group (P < 0.001). Hypoglycemic reaction (P = 0.647), urinary tract infection (P = 0.558), gastrointestinal adverse effect (P = 0.307), respiratory disturbance (P = 0.558), and angioedema (P = 0.647) were not statistically different. There was no significant difference between the incidence of adverse outcomes between the two groups (P = 0.250). CONCLUSION: Dapagliflozin significantly enhances clinical efficacy, cardiac and renal function, and ambulatory capacity in patients with HFrEF and T2DM without an increased risk of adverse effects or outcomes."
+ },
+ {
+  "pmid": "38849763",
+  "title": "The Relationship between physical activity, nutritional status, and sarcopenia in community- dwelling older adults with type 2 diabetes: a cross-sectional study.",
+  "journal": "BMC Geriatr",
+  "year": "2024",
+  "doi": "10.1186/s12877-024-05038-6",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "AIM: This study was conducted in Urumqi, Xinjiang, to assess the prevalence of sarcopenia and to determine the relationship between physical activity, nutritional status, and sarcopenia among community-dwelling patients with type 2 diabetes mellitus. METHODS: Four hundred eight cases of older people patients with type 2 diabetes mellitus in the community in Urumqi, Xinjiang, from May to August 2022 were selected for a cross-sectional on-site survey, and general information questionnaires, clinical information surveys, physical function measurements, and criteria developed by the Asian sarcopenia working group in 2019 were selected for diagnosis of sarcopenia, and unifactorial and multifactorial binary Logistic regression were applied to analyze the influencing factors of T2DM combined with sarcopenia in patients with sarcopenia. RESULTS: Among the 408 patients, 84 (20.6%) had sarcopenia, with a prevalence of 12.6%, 32.1%, and 51.9% in those aged 60-70, 71- 80, and 81 or older respectively. The prevalence increased significantly with age. Adjusting for variables, the study found that FFM of the Left Leg (OR: 0.710, 95% CI: 0.612-0.804, P = 0.024), FFM of the Right Arm (OR: 0.710, 95% CI: 0.612-0.804, P < 0.001), Age (OR: 1.246, 95% CI: 1.031-1.505, P = 0.023), Fasting Blood Glucose (OR: 1.649, 95% CI: 1.066-2.550, P = 0.025), and Post-Prandial Blood Glucose (OR: 1.455, 95% CI: 0.999-2.118, P = 0.025) were independent associated factors. An increase in MNA score (OR: 0.398, 95% CI: 0.244-0.6500, P < 0.001), ASMI (OR: 0.000, 95% CI: 0.00-0.01, P < 0.001) walking energy expenditure (MET-min) (OR: 0.998, 95% CI: 0.996-0.999, P = 0.001) reduced the prevalence of sarcopenia. CONCLUSION: This study shows that increased age, increased skeletal muscle mass index, decreased right arm FFM, increased postprandial glucose, increased MNA scores, and increased walking energy expenditure (MET-min) were associated with type 2 diabetes with sarcopenia."
+ },
+ {
+  "pmid": "38771888",
+  "title": "Effectiveness of structured exercise program on insulin resistance and quality of life in type 2 diabetes mellitus-A randomized controlled trial.",
+  "journal": "PLoS One",
+  "year": "2024",
+  "doi": "10.1371/journal.pone.0302831",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVE: Impaired glucose control & Insulin resistance are reported to be risk factors for the development of cardiovascular diseases. To find the effects of a structured exercise program on insulin resistance, glycaemic control, functional capacity, and quality of life in patients with Type 2 diabetes mellitus. DESIGN: Randomized, controlled trial. SETTING: Diabetic Foot Clinic, Department of Physiotherapy & Department of General Medicine, Kasturba Hospital in Manipal, Karnataka, India. PARTICIPANTS: 160 participants aged between 30-65 years with Type 2 diabetes mellitus. INTERVENTION: A set of structured exercise programs (aerobic, resistance, and combined) along with the standard hospital care was performed 3-5 times weekly for 12 weeks. MEASUREMENTS: PRIMARY OUTCOME MEASURES: Fasting Insulin Level, Homa-IR, Six-minute walk test (6MWT), and WHOQOL-BREF questionnaire at baseline and 12th week. SECONDARY OUTCOME MEASURES: Body composition analysis, Fasting Blood Sugar, Postprandial Blood Sugar, Glycated Haemoglobin (HbA1c), and GPAQ questionnaire at baseline and 12th week. RESULTS: Significant differences have been observed in Homeostasis model assessment for insulin resistance (Homa-IR) (F (1, 144) = 89.29, p < 0.001); Fasting insulin (FI) (F (1, 144) = 129.10, p < 0.001); Fasting blood sugar (FBS) (F (1, 144) = 12.193, p< 0.001); Post prandial blood sugar (PPBS) (F (1, 144) = 53.015, p< 0.001); glycated haemoglobin (HbA1c) (F (1, 144) = 80.050, p < 0.001); WHOQOL-Physical health (F (1, 144) = 20.008, p< 0.001), Psychological (F (1, 144) = 77.984, p< 0.001), Social relationship (F (1, 144) = 44.866, p< 0.001); Environmental (F (1, 144) = 69.974, p< 0.001); Six minute walk test (6MWT) (F (1, 144) = 84.135, p< 0.001) in the study group when compared with the control group from baseline to 12th week. CONCLUSIONS: The study reveals that a 12-week structured exercise training program effectively reduces insulin resistance, improves quality of life, enhances functional capacity, and improves glycaemic control in type 2 diabetes mellitus."
+ },
+ {
+  "pmid": "38045671",
+  "title": "Effect of Yoga and Walking on Glycemic Control for the Management of Type 2 Diabetes: A Systematic Review and Meta-analysis.",
+  "journal": "J ASEAN Fed Endocr Soc",
+  "year": "2023",
+  "doi": "10.15605/jafes.038.02.20",
+  "publication_types": [
+   "Meta-Analysis",
+   "Systematic Review",
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: A daily habit of yogic practice or walking, along with an oral hypoglycemic agent (OHA) could be beneficial for better control of type 2 diabetes mellitus (T2DM). We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) to find out the efficiency of yoga or walking on glycemic control in T2DM. METHODOLOGY: The present systematic review and meta-analysis were completed according to the PRISMA guidelines. The risk of bias in included studies was evaluated, by using the revised Cochrane risk-of-bias tool for randomized trials. Meta-analysis was implemented using RevMan software. Forest plots were used to illustrate the study findings and meta-analysis results. RESULTS: Sixteen studies were included in this systematic review, where 1820 participants were allocated to one of the following interventions: yoga, walking, and without any regular exercise (control group). Participants were between 17-75 years of age. Compared to the control group, the yoga group had a significant reduction in fasting blood glucose (FBG) by 31.98 mg/dL (95% CI = -47.93 to -16.03), postprandial blood glucose (PPBG) by 25.59 mg/dL (95% CI = -44.00 to -7.18], glycosylated hemoglobin (HbAlc) by 0.73% (95% CI = -1.24 to -0.22), fasting insulin by 7.19 μIU/mL (95% CI = -12.10 to -2.28), and homeostatic model assessment for insulin resistance (HOMA-IR) by 3.87 (95% CI = -8.40 to -0.66). Compared to the control group, the walking group had a significant reduction in FBG by 12.37 mg/dL (95% CI = -20.06 to -4.68) and HbA1c by 0.35% (95% CI = -0.70 to -0.01). Compared to the walking group, the yoga group had a significant reduction in FBG by 12.07 mg/dL (95% CI = -24.34 to - 0.20), HbA1c by 0.20% (95% CI = -0.37 to -0.04), fasting insulin by 10.06 μIU/mL (95% CI = -23.84 to 3.71) and HOMA-IR by 5.97 (95% CI = -16.92 to 4.99). CONCLUSIONS: Yoga or walking with OHA has positive effects on glycemic control. For the management of T2DM, yoga has relatively more significant effects on glycemic control than walking.Review registration number: PROSPERO registration number CRD42022310213."
+ },
+ {
+  "pmid": "37528510",
+  "title": "Efficacy of a basal insulin dose management smartphone application for controlling fasting blood glucose in patients with type-2 diabetes mellitus: A single-centre, randomised clinical study.",
+  "journal": "Clin Endocrinol (Oxf)",
+  "year": "2023",
+  "doi": "10.1111/cen.14956",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "OBJECTIVE: To explore the efficacy and safety of the 'Walk with you' application for titrating basal insulin (BI) doses in type-2 diabetes mellitus (T2DM) hospitalised patients. METHODS: This was a randomised, single-centre, open-label, controlled clinical trial to compare the changes in fasting blood glucose (FBG) and postprandial blood glucose (PBG), time to reach target FBG (FBG-TRT), incidence of hypoglycaemia events and FBG coefficient of variation in the application group (weight-based titration of BI dose regimen) and control group (typical adjustment regimen). PATIENTS: This study selected 173 patients with T2DM using basal-prandial insulin therapy who were admitted to Binhaiwan Central Hospital of Dongguan between December 2021 and December 2022. Patients were randomised to the control group or the application group (App group) and then titrated to achieve an FBG concentration of less than 7.0 mmol/L. RESULTS: There were 86 patients in the control group and 87 patients in the App group. The FBG concentrations in the control and App groups were decreased by 6.77 ± 4.75 and 5.95 ± 4.06 mmol/L, respectively. The FBG-TRTs in the control and App groups were 3.80 ± 1.52 and 2.82 ± 1.34 days, respectively (p < .001). Fewer patients in the control group reached the FBG-TRT within 3 days than in the App group, with 46.5% and 71.3% of patients reaching that target, respectively. There was no significant between-group difference in hypoglycaemia incidence. CONCLUSION: The use of this weight-based insulin dose titration protocol for BI app is effective and safe for achieving the target FBG in noncritically ill patients with T2DM and is free, easy to use and user friendly."
+ },
+ {
+  "pmid": "40757571",
+  "title": "The Chronic Effect of Stair Climbing-Descending Exercises after Meals on Glycemic Control in Individuals with Type 2 Diabetes: A Randomized Controlled Trial.",
+  "journal": "Muscles",
+  "year": "2023",
+  "doi": "10.3390/muscles2020018",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "This study aimed to examine the chronic effect of a stair climbing-descending exercise (ST-EX) program on glycemic control in individuals with type 2 diabetes (T2D). Sixteen T2D participants were randomly divided into two groups and followed up over 12 weeks: they either performed regular ST-EX after meals at home (n = 8) or maintained their daily routine (CON; no training) (n = 8). The participants in the ST-EX group were instructed to perform a minimum of 12 sessions/week of ST-EX for more than three days/week. One session of ST-EX consisted of two repetitions of 3 min bouts of climbing to the second floor, followed by walking down to the first floor. Fourteen participants completed the study (seven for each group). The decrease in glycoalbumin levels was significantly greater in the ST-EX group (mean value: -1.0%) than in the CON group (+0.4%). Moreover, the knee extension force increased greatly in the ST-EX group (+0.2 Nm/kg) compared with that in the CON group (-0.1 Nm/kg), with no significant change in the skeletal muscle mass. Performing regular ST-EX after meals may be an effective strategy to improve glycemic control and lower-extremity muscle strength in individuals with T2D."
+ },
+ {
+  "pmid": "36715875",
+  "title": "After Dinner Rest a While, After Supper Walk a Mile? A Systematic Review with Meta-analysis on the Acute Postprandial Glycemic Response to Exercise Before and After Meal Ingestion in Healthy Subjects and Patients with Impaired Glucose Tolerance.",
+  "journal": "Sports Med",
+  "year": "2023",
+  "doi": "10.1007/s40279-022-01808-7",
+  "publication_types": [
+   "Meta-Analysis",
+   "Systematic Review",
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: The most effective way to cope with high blood sugar spikes is to engage in physical activity in temporal proximity to food intake. However, so far, it is unclear as to whether there is an optimal time for physical activity around food intake. OBJECTIVES: We aimed to identify the impact of pre- and post-meal exercise on postprandial glucose excursions in humans with and without type 2 diabetes mellitus. METHODS: We conducted a systematic review with meta-analysis, PROSPERO registration number: CRD42022324070. We screened MEDLINE/PubMed, Cochrane/CINAHL/EMBASE, and Web of Knowledge until 1 May, 2022. We used the risk of bias rating with the crossover extension of the Cochrane risk of bias assessment tool II. Standardized mean differences (SMDs, Hedges' g) with 95% confidence intervals (CIs) were calculated as pooled effect estimates of a random-effects meta-analysis. Eligibility criteria included three-armed randomized controlled trials comparing the acute effects of pre- and post-meal exercise to a no-exercise control in humans. RESULTS: Eight randomized controlled trials (crossover trials, high risk of bias) with 30 interventions in 116 participants (47 diagnosed with type 2 diabetes, 69 without type 2 diabetes) were eligible. Exercise after meal ingestion (real food or meal replacement drinks) led to a reduction in postprandial glucose excursions compared with exercise before eating (15 effect sizes; SMD = 0.47 [95% CI 0.23, 0.70]) and an inactive control condition (15 effect sizes; SMD = 0.55 [95% CI 0.34, 0.75]. Pre-meal exercise did not lead to significantly lower postprandial glucose compared to an inactive control (15 effect sizes; SMD =  - 0.13 [95% CI - 0.42, 0.17]). The time between meal and exercise (estimate =  - 0.0151; standard error = 0.00473; Z =  - 3.19; p = 0.001; 95% CI - 0.024, - 0.006) had a moderating influence on postprandial glucose excursions. CONCLUSIONS: Exercise, i.e., walking, has a greater acute beneficial impact on postprandial hyperglycemia when undertaken as soon as possible after a meal rather than after a longer interval or before eating. CLINICAL TRIAL REGISTRATION: The review was pre-registered in the PROSPERO database (CRD42022324070). The date of submission was 07.04.2022, with the registration on 08.05.2022."
+ },
+ {
+  "pmid": "35981338",
+  "title": "[Complex effects of physical exertion with dietary supplements Cartilox in pain syndrome effectiveness and safety evaluation].",
+  "journal": "Vopr Kurortol Fizioter Lech Fiz Kult",
+  "year": "2022",
+  "doi": "10.17116/kurort20229904120",
+  "publication_types": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "abstract": "UNLABELLED: A promising direction of osteoarthritis (OA) therapy is currently being considered pharmaceutical compositions of Symptomatic Slow Acting Drugs for Osteoarthritis (SYSADOA), which include type II collagen. A clinical observational study was conducted. OBJECTIVE: To Identify the effect of physical activity complex effects with dietary supplements Cartilox (composition: hydrolyzed type II collagen, hyaluronic acid, boswellia, curcumin, piperine) on the severity of pain syndrome in OA knee and hip joint patients, low back pain (LBP); assessment of the need for the appointment of NSAIDs against the background of taking Cartilox. MATERIAL AND METHODS: The study included 60 patients aged 35-65 years, with a confirmed diagnosis of knee and hip OA I-II st., LBP with a slight degree of severity of pain syndrome - 4-5 points on a numerical rating scale (NRS). Patients with comorbid diseases: arterial hypertension (AH), type 2 diabetes mellitus (DM-2), hypothyroidism, diseases of the gastrointestinal tract (gastrointestinal tract). By randomization, the patients were divided into two groups: Main group (n=30; 54.36±8.57 years) received a complex effect of non-drug therapy (physical therapy complex) with dietary supplements Cartilox 1 sachet per day during or immediately after meals for 1 month, in combination with non-medical therapy (physical therapy complex). And Control group (n=30; 53.03±16.18 years) used only non-medical therapy (physical therapy complex). In both groups, topical NSAIDs were used «on demand». The patients included in the study had imaging data of the spine and joints. Clinical and neurological examination was used: day 0 (Visit 1), Day 14 (Visit 2), Day 30 (Visit 3) of therapy. The dynamics of the condition was assessed: 10-point NRS of pain assessment (at rest, while walking, palpation), functional status of Oswestry Disability Index (ODI), blood pressure (BP) was measured, the dynamics of biochemical parameters (before and after 30 days) of blood glucose, liver enzymes (AST, ALT), weight indicators, registration of adverse events (AEs). A sub-objective assessment (1 to 5 balls) was given to the patient and the physician. RESULTS: Against the background of taking Cartilox, a statistically significant decrease in the severity of pain syndrome was noted, an improvement on ODI (to a greater extent in the Main group vs the Control group). In no case has a registered AEs. Changes in the level of biochemical blood parameters (glucose, liver enzymes) and blood pressure levels were not observed. The topical NSAIDs use was observed only in the Control group. CONCLUSION: The complex effect of physical exertion with dietary supplements Cartilox can be recommended for patients with unexpressed pain syndrome (4-5 points on the NRS) with LBP and knee and hip OA (I-II st.). The absence of changes in the level of biochemical parameters of blood and blood pressure makes it possible to recommend Cartilox to patients with OA and comorbid diseases."
+ },
+ {
+  "pmid": "34925570",
+  "title": "EFFECTS OF ACUTE EXERCISE WITH DIFFERENT INTENSITIES ON GLYCEMIC CONTROL IN PATIENTS WITH TYPE 2 DIABETES MELLITUS.",
+  "journal": "Acta Endocrinol (Buchar)",
+  "year": "2021",
+  "doi": "10.4183/aeb.2021.212",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVE: Exercise intensity is one of the most important factors that determines the effects of exercise; however, there is little known about the acute glycemic control of different exercise intensities on patients with Type 2 Diabetes Mellitus (T2DM). Here we aimed at exploring the influence of a single bout of exercise with different intensities on blood glucose levels in T2DM patients. METHODS: Fifteen subjects (54.7 ± 5.8 years old) participated in a session of walking (WG), jogging (JG), or sedentary control (CG) in a randomized order on three different days. Distances in both WG and JG were set as 2 Km with a speed set as 4~4.5 Km/h for walking and 5~6 Km/h for jogging based on pretrial test. Blood glucose levels at fasting (~6:30am), pre-exercise (~8:30am), post-exercise (~9am), 11am and 4pm were detected. RESULTS: Walking and jogging reached approximately moderate and high intensity based on the immediate post-exercise heart rate and RPE scores. Blood glucose levels at fasting, pre-exercise and 4pm were not substantially different among all groups (p > 0.05). JG had a significantly lower post-exercise blood glucose level (p < 0.05) when compared with CG and WG. The blood glucose level at 11am was notably lower in WG and JG than in CG (p < 0.05). CONCLUSIONS: Both a single bout of jogging and walking can lower postprandial blood glucose levels in T2DM patients. When matched for exercise distance, jogging represents a more effective strategy to immediately lower postprandial glucose levels than walking."
+ },
+ {
+  "pmid": "34216833",
+  "title": "Postprandial interval walking-effect on blood glucose in pregnant women with gestational diabetes.",
+  "journal": "Am J Obstet Gynecol MFM",
+  "year": "2021",
+  "doi": "10.1016/j.ajogmf.2021.100440",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "BACKGROUND: During pregnancy, postprandial hyperglycemia may increase the risk of complications such as fetal macrosomia. However, evidence on beneficial effects of physical activity on postprandial hyperglycemia is sparse. OBJECTIVE: This study aimed to investigate the effect of 20 minutes of postprandial interval walking on glycemic control and glycemic variability in pregnant women diagnosed as having gestational diabetes mellitus. STUDY DESIGN: A crossover controlled trial including 14 pregnant women (gestational age 31.8±1.3 weeks) diagnosed as having gestational diabetes mellitus (75 g oral glucose load with 2-hour venous plasma glucose of ≥9.0 mmol/L) was conducted. Participants completed a 4-day intervention period and a 4-day control period with 3 days in between. In each study period, participants received a fixed and identical diet. In the intervention period, participants engaged in 20 minutes of postprandial interval walking after breakfast, lunch, and dinner. Interval walking comprised alternating 3 minutes of slow and fast intervals. Interstitial glucose concentrations were determined during both study periods with a continuous glucose monitor. The mixed effects model was used to compare differences between exercise and no exercise. RESULTS: Of note, 20 minutes of postprandial interval walking significantly reduced glycemic control during daytime hours relative to the control period (4-day mean glucose, 5.31 [5.04-5.59] vs 5.53 [5.25-5.81] mmol/L [95.6 (90.7-100.6) vs 99.5 (94.5-104.6) mg/dL]; P<.05). On each individual trial day, interval walking significantly reduced glycemic control during daytime hours on day 1 (mean glucose, 5.19 [4.92-5.47] vs 5.55 [5.27-5.83] mmol/L [93.4 (88.6-98.5) vs 99.9 (94.9-104.9) mg/dL]; P=.00), day 2 (mean glucose, 5.32 [5.05-5.60] vs 5.57 [5.29-5.84] mmol/L [95.8 (90.9-100.8) vs 100.3 (95.2-105.1) mg/dL]; P=.00), and day 3 (mean glucose, 5.27 [5.00-5.54] vs 5.46 [5.19-5.74] mmol/L [94.9 (90.0-99.7) vs 98.3 (93.4-103.3) mg/dL]; P=.00), but not on day 4. CONCLUSION: A total of 20 minutes of postprandial interval walking seems to be an effective way to control postprandial glucose excursions in women with gestational diabetes mellitus."
+ },
+ {
+  "pmid": "34081875",
+  "title": "Exercise-nutrient interactions for improved postprandial glycemic control and insulin sensitivity.",
+  "journal": "Appl Physiol Nutr Metab",
+  "year": "2021",
+  "doi": "10.1139/apnm-2021-0168",
+  "publication_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Type 2 diabetes (T2D) is a rapidly growing yet largely preventable chronic disease. Exaggerated increases in blood glucose concentration following meals is a primary contributor to many long-term complications of the disease that decrease quality of life and reduce lifespan. Adverse health consequences also manifest years prior to the development of T2D due to underlying insulin resistance and exaggerated postprandial concentrations of the glucose-lowering hormone insulin. Postprandial hyperglycemic and hyperinsulinemic excursions can be improved by exercise, which contributes to the well-established benefits of physical activity for the prevention and treatment of T2D. The aim of this review is to describe the postprandial dysmetabolism that occurs in individuals at risk for and with T2D, and highlight how acute and chronic exercise can lower postprandial glucose and insulin excursions. In addition to describing the effects of traditional moderate-intensity continuous exercise on glycemic control, we highlight other forms of activity including low-intensity walking, high-intensity interval exercise, and resistance training. In an effort to improve knowledge translation and implementation of exercise for maximal glycemic benefits, we also describe how timing of exercise around meals and post-exercise nutrition can modify acute and chronic effects of exercise on glycemic control and insulin sensitivity. Novelty: Exaggerated postprandial blood glucose and insulin excursions are associated with disease risk. Both a single session and repeated sessions of exercise improve postprandial glycemic control in individuals with and without T2D. The glycemic benefits of exercise can be enhanced by considering the timing and macronutrient composition of meals around exercise."
+ },
+ {
+  "pmid": "33923244",
+  "title": "The Effect of Different Postprandial Exercise Types on Glucose Response to Breakfast in Individuals with Type 2 Diabetes.",
+  "journal": "Nutrients",
+  "year": "2021",
+  "doi": "10.3390/nu13051440",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "Postprandial exercise represents an important tool for improving the glycemic response to a meal. This study evaluates the effects of the combination and sequence of different exercise types on the postprandial glycemic response in patients with type 2 diabetes. In this repeated-measures crossover study, eight patients with type 2 diabetes performed five experimental conditions in a randomized order: (i) uninterrupted sitting (CON); (ii) 30 min of moderate intensity aerobic exercise (walking) (A); (iii) 30 min of combined aerobic and resistance exercise (AR); (iv) 30 min of combined resistance and aerobic exercise (RA); and (v) 15 min of resistance exercise (R). All the exercise sessions started 30 min after the beginning of a standardized breakfast. All the exercise conditions showed a significant attenuation of the post-meal glycemic excursion (P < 0.003) and the glucose incremental area under the curve at 0-120 min (P < 0.028) and 0-180 min (P < 0.048) compared with CON. A greater reduction in the glycemic peak was observed in A and AR compared to RA (P < 0.02). All the exercise types improved the post-meal glycemic response in patients with type 2 diabetes, with greater benefits when walking was performed alone or before resistance exercise."
+ },
+ {
+  "pmid": "33186451",
+  "title": "Interrupting Prolonged Sitting Reduces Postprandial Glucose Concentration in Young Men With Central Obesity.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": "2021",
+  "doi": "10.1210/clinem/dgaa834",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "CONTEXT: Prolonged sitting elevates postprandial metabolic markers, resulting in increased risks of cardiovascular diseases and type 2 diabetes. Interrupting prolonged sitting may reduce these risks. However, more information is needed to understand the patterns of interrupting prolonged sitting to obtain metabolic health benefits. OBJECTIVE: This study examined the effects of interrupting prolonged sitting with different intensities and durations of walking with an equivalent energy expenditure on postprandial metabolic responses in young Chinese men with central obesity. DESIGN: A randomized crossover experimental trial was conducted. SETTING: Participants underwent three 6-hour experiments with a 7-day washout period between each experiment: prolonged sitting, 3 min of light-intensity walking every 30 minutes, and 1.5 minutes of moderate-intensity walking every 30 minutes. PARTICIPANTS AND SAMPLES: Baseline (fasting) and 6-hour postprandial metabolic glucose and lipid levels were analyzed among 18 young Chinese men with central obesity. MAIN OUTCOME MEASURES: Generalized estimating equations (adjusted for the potential confounders explaining residual outcome variance (body mass index) and age), trial order, preprandial values, and lead-in activity) were used, and the incremental areas under the curve (iAUC) of each outcome were compared between prolonged sitting and interrupted prolonged sitting conditions. RESULTS: Compared with prolonged sitting, both interrupting prolonged sitting conditions reduced the iAUCs for glucose (P < .05) but not insulin, C-peptide, triglycerides, or nonesterified fatty acids. CONCLUSIONS: Both conditions of interrupted prolonged sitting reduced postprandial glucose concentrations in young Chinese men with central obesity when the energy expenditure was equivalent."
+ },
+ {
+  "pmid": "33088646",
+  "title": "Effect of postprandial moderate-intensity walking for 15-min on glucose homeostasis in type 2 diabetes mellitus patients.",
+  "journal": "Diabetol Int",
+  "year": "2020",
+  "doi": "10.1007/s13340-020-00433-x",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "AIM: Diabetes patients usually have a low activity level and complain about lack of time. Therefore, we investigated the effect of short time, postprandial moderate-intensity exercise on glucose homeostasis in type 2 diabetes patients. METHODS: Eleven patients with type 2 diabetes were recruited. Patients spent the first day of the study without exercise (non-exercise day; NE day). In the second day, they walked at moderate-intensity (40% of the maximum heart rate reserve) for 15 min, 30 min after each meal (exercise day; E day). Glucose homeostasis was estimated by a continuous glucose monitor (CGM). All meals during the study were of standard composition. We compared NE day and E day concerning 24-h glucose homeostasis and 3 h postprandial glucose levels by the incremental area under the curve (iAUC) method. Medications were not changed during the study. RESULTS: The number of patients under basal supported oral therapy, intensive insulin therapy and oral hypoglycemic agents (OHA) were 5, 4 and 2, respectively. The blood glucose standard deviation over 24 h and the iAUC for the 24-h glycemic variability (NE day vs. E day; 34,765 [21,424-56,014] vs. 23,205 [15,323-39,779]) were smaller in E day than in NE day. CONCLUSION: These results suggest that postprandial moderate-intensity walking, easily performable in daily life activities, was effective for improving glucose homeostasis. Further study should be performed to clarify the relationship between postprandial walk and drug therapy (insulin and OHA), including insulin secretory ability."
+ },
+ {
+  "pmid": "32316418",
+  "title": "Effects of Acute Dietary Polyphenols and Post-Meal Physical Activity on Postprandial Metabolism in Adults with Features of the Metabolic Syndrome.",
+  "journal": "Nutrients",
+  "year": "2020",
+  "doi": "10.3390/nu12041120",
+  "publication_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Approximately 22% of U.S. adults and 25% of adults globally have metabolic syndrome (MetS). Key features, such as dysglycemia and dyslipidemia, predict type 2 diabetes, cardiovascular disease, premature disability, and death. Acute supplementation of dietary polyphenols and post-meal physical activity hold promise in improving postprandial dysmetabolism. To our knowledge, no published review has described the effects of either intervention on postprandial glucose, insulin, lipids, and markers of oxidative damage and inflammation in adults with features of MetS. Thus, we conducted this review of controlled clinical trials that provided dietary polyphenols from oils, fruits, teas, and legumes during a dietary challenge, or implemented walking, cycling, and stair climbing and descending after a dietary challenge. Clinical trials were identified using ClinicalTrials.gov, PubMed, and Google Scholar and were published between 2000 and 2019. Dietary polyphenols from extra virgin olive oil, grapes, blackcurrants, strawberries, black tea, and black beans improved postprandial glucose, insulin, and markers of oxidative damage and inflammation, but results were not consistent among clinical trials. Freeze-dried strawberry powder distinctly improved postprandial insulin and markers of oxidative damage and inflammation. Post-meal physical activity attenuated postprandial glucose, but effects on postprandial lipids and markers of oxidative damage and inflammation were inconclusive. Consuming dietary polyphenols with a meal and completing physical activity after a meal may mitigate postprandial dysmetabolism in adults with features of MetS."
+ },
+ {
+  "pmid": "32236116",
+  "title": "Glycemic effect of post-meal walking compared to one prandial insulin injection in type 2 diabetic patients treated with basal insulin: A randomized controlled cross-over study.",
+  "journal": "PLoS One",
+  "year": "2020",
+  "doi": "10.1371/journal.pone.0230554",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "Studies demonstrate that post-meal walking decreases postprandial hyperglycemia in type 2 diabetic patients but it has never been tested with the active treatment comparator. The objective of this study was to determine the effect of post-meal walking on glycemic control compared with one prandial insulin in type 2 diabetic patients who failed basal insulin. A randomized controlled cross-over study of post-meal walking or one prandial insulin was done in type 2 diabetic patients who were being treated with basal insulin between May 2017 and March 2018. In post-meal walking group, patients walked after meal for 15-20 minutes one meal a day every day for 6 weeks. In prandial insulin (basal plus) group, one prandial insulin was injected before breakfast or main meal with rapid-acting insulin. The primary outcome was a difference in HbA1c reduction in post-meal walking compared with basal plus groups. Fourteen patients completed the study. By intention-to-treat analysis, HbA1c was reduced by -0.05(range:-1.08 to 0.74) and -0.19(range:-0.8 to 0.56) % in post-meal walking and basal plus groups respectively. By per-protocol analysis, post-meal walking and basal plus groups decreased HbA1c by 0.13(range:-0.74 to 1.08) and 0.2(range:-0.56 to 0.8) %, respectively. There was were no significant differences in HbA1c reduction from baseline in each group and between groups in both intention-to-treat and per-protocol analysis. Fructosamine levels were decreased by 17.5(-59 to 43) and 10(-15 to 40) μmol/L, respectively at 3 and 6 weeks in post-meal walking group whereas the respective changes in basal plus group were 12.5(-17 to 64) and 17.5(-28 to 38) μmol/L and there were no significant differences in fructosamine reduction from baseline in each group and between groups. In conclusion, although post-meal walking might be as effective as one prandial insulin to improve glycemic control in type 2 diabetic patients who failed basal insulin but the magnitude of reduction was small. A longer-term study with a larger sample size or with a different walking protocol is required."
+ },
+ {
+  "pmid": "31661946",
+  "title": "High-Intensity Interval Training Versus Moderate-Intensity Continuous Training in Middle-Aged and Older Patients with Type 2 Diabetes: A Randomized Controlled Crossover Trial of the Acute Effects of Treadmill Walking on Glycemic Control.",
+  "journal": "Int J Environ Res Public Health",
+  "year": "2019",
+  "doi": "10.3390/ijerph16214163",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "BACKGROUND: This study aimed to compare the acute effects of high-intensity interval training (HIIT) versus moderate-intensity continuous training (MICT) on glycemic control in middle-aged and older patients with type 2 diabetes (T2D), using treadmill walking as aerobic exercise mode. METHODS: Fifteen patients with T2D (60.25 ± 3.14 years; glycated hemoglobin 7.03 ± 0.33%; medicated with metformin and/or gliptins), participated in a randomized controlled crossover trial. They underwent three experimental conditions (treadmill walking HIIT session (5 × (3 min at 70% of heart rate reserve (HRR) + 3 min at 30% HRR)); treadmill walking MICT session (30 min at 50% HRR); and a control session of rest (CON)) in random order and in the postprandial state. Measurements of capillary blood glucose (BG) were taken immediately before, during, and until 50 min after the experimental conditions. RESULTS: Both HIIT and MICT treadmill walking sessions reduced BG levels during exercise and laboratory 50 min recovery period compared to CON (time*condition interaction effect; p < 0.001). The effect of HIIT was greater compared with MICT (p = 0.017). CONCLUSIONS: Treadmill walking HIIT seems a safe and more effective exercise strategy on immediate acute glycemic control compared with MICT in middle-aged and older patients with T2D under therapy with metformin and/or gliptins. TRIAL REGISTRATION NUMBER: ISRCTN09240628."
+ },
+ {
+  "pmid": "31479004",
+  "title": "The Effect of Exercise Timing on Glycemic Control: A Randomized Clinical Trial.",
+  "journal": "Med Sci Sports Exerc",
+  "year": "2020",
+  "doi": "10.1249/MSS.0000000000002139",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "UNLABELLED: Despite the acknowledgment of exercise as a cornerstone in the management of type 2 diabetes (T2D), the importance of exercise timing has only recently been considered. PURPOSE: This study sought to determine the effect of diurnal exercise timing on glycemic control in individuals enrolled in a 12-wk supervised multimodal exercise training program. A secondary aim was to determine the effect of diurnal exercise timing on the circadian rhythm of wrist skin temperature. METHODS: Forty sedentary, overweight adults (mean ± SD, age = 51 ± 13 yr; body mass index = 30.9 ± 4.2 kg·m; women, n = 23) with and without (n = 20) T2D diagnosis were randomly allocated to either a morning (amEX) or an evening (pmEX) exercise training group. The supervised 12-wk (3 d·wk) program, comprised 30 min of moderate-intensity walking and 4 resistance-based exercises (3 sets, 12-18 repetitions each). Glycemic outcomes (glycated hemoglobin, fasting glucose, postprandial glucose) and wrist skin temperature were assessed at baseline and postintervention. RESULTS: Exercise training improved (main effect of time, all P < 0.01) all glycemic outcomes; however, this was independent of allocation to either the amEX (Hedge's g, 0.23-0.90) or the pmEX (Hedge's g, 0.16-0.90) group. Accordingly, the adopted exercise training program did not alter the circadian rhythm of skin temperature. When only T2D individuals were compared, amEX demonstrated greater effects (all Hedge's g) on glycated hemoglobin (amEX, 0.57; pmEX, 0.32), fasting glucose (amEX, 0.91; pmEX, 0.53), and postprandial glucose (amEX, 1.12; pmEX, 0.71) but was not statistically different. CONCLUSIONS: Twelve weeks of multimodal exercise training improved glycemic control and postprandial glycemic responses in overweight non-T2D and T2D individuals. However, no distinct glycemic benefits or alterations in circadian rhythm were associated with morning versus evening exercise, when performed three times per week in this cohort."
+ },
+ {
+  "pmid": "31434390",
+  "title": "[Efficacy of nasal CPAP and aerobic exercise of different intensity in patients with obstructive sleep apnea hypopnea syndrome and type 2 diabetes mellitus].",
+  "journal": "Zhonghua Yi Xue Za Zhi",
+  "year": "2019",
+  "doi": "10.3760/cma.j.issn.0376-2491.2019.28.007",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "Objective: To explore the therapeutic efficacy of nasal Continuous Positive Airway Pressure (CPAP) and aerobic exercise of different intensity in patients with Obstructive Sleep Apnea Hypopnea Syndrome (OSAHS) and Type 2 Diabetes Mellitus (T2DM). Methods: A total of 112 patients with OSAHS and T2DM, including 53 males and 59 females, with a mean age of (66.9±7.8) years old, from the Fourth Rehabilitation Hospital of Shanghai and the Second Affiliated Hospital of Soochow University from January 2017 to December 2018 were enrolled prospectively. There were divided into two groups based on whether received nasal CPAP therapy: 50 cases in nasal CPAP+aerobic exercise group and 62 cases in aerobic exercise group. Subsequently, patients in nasal CPAP+aerobic exercise group were randomly divided into two subgroups: moderate and low intensity aerobic exercise (26 and 24 cases respectively). All patients completed nasal CPAP and (or) aerobic exercise of different intensity for 20 weeks. The therapeutic efficacy of polysomnography (PSG) parameters, glycolipid metabolism, 6 minutes walking distance (6 MWD), and rate of perceived exertion (RPE) were compared between each group before and after treatment. Results: Pre-and post-intervention, PSG parameters, body mass index (BMI) [(26.6±3.7) vs (24.3±2.8) kg/m(2)], RPE [(16.4±1.3) vs (12.2±2.6) score], 6 MWD [(372.6±59.7) vs (441.5±75.6) m] and glucolipid metabolism indexes were improved significantly in nasal CPAP+aerobic exercise group (all P<0.05), such as fasting blood glucose [(7.4±2.4) vs (6.2±1.6) mmol/L], glycosylated hemoglobin [(7.6±1.2)% vs (6.6±0.7)%], fasting insulin [(10.8±4.4) vs (6.9±3.4) μU/L], insulin resistance index [(3.5±1.9) vs (1.9±1.2)], total cholesterol [(4.0±0.9) vs (3.5±0.9) mmol/L], low density lipoprotein cholesterol [(4.2±0.6) vs (3.1±0.8) mmol/L]; BMI, exercise endurance, some glucolipid metabolism indexes and PSG parameters were also improved in aerobic exercise group (P<0.05). After 20 weeks' intervention, it showed statistically significant differences in PSG parameters, glycometabolism, some lipid metabolism indexes and RPE (all P<0.05), and no significantly difference in BMI [(24.3±2.7) vs (24.3±2.8) kg/m(2)] between the two groups. Compared with the low intensity subgroup, there were significant improvement in 2 hours' postprandial insulin, insulin resistance index, low density lipoprotein cholesterol, lipoprotein A, RPE, 6 MWD in moderate subgroup (P<0.05). Conclusion: Nasal CPAP combined with moderate intensity aerobic exercise can effectively improve the glucolipid metabolism, insulin resistance and exercise tolerance in patients with OSAHS and T2DM."
+ },
+ {
+  "pmid": "31395858",
+  "title": "Impact of energy turnover on the regulation of glucose homeostasis in healthy subjects.",
+  "journal": "Nutr Diabetes",
+  "year": "2019",
+  "doi": "10.1038/s41387-019-0089-6",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "OBJECTIVE: Sedentary lifestyle increases the risk of type 2 diabetes. The aim of this study was to investigate the impact of different levels of energy turnover (ET; low, medium, and high level of physical activity and the corresponding energy intake) on glucose metabolism at zero energy balance, caloric restriction, and overfeeding. METHODS: Sixteen healthy individuals (13 men, 3 women, 25.1 ± 3.9 years, BMI 24.0 ± 3.2 kg/m2) participated in a randomized crossover intervention under metabolic ward conditions. Subjects passed 3 × 3 intervention days. Three levels of physical activity (PAL: low 1.3, medium 1.6, and high 1.8 achieved by walking at 4 km/h for 0, 3 × 55, or 3 × 110 min) were compared under three levels of energy balance (zero energy balance (EB): 100% of energy requirement (Ereq); caloric restriction (CR): 75% Ereq, and overfeeding (OF): 125% Ereq). Continuous interstitial glucose monitoring, C-peptide excretion, and HOMA-IR, as well as postprandial glucose and insulin were measured. RESULTS: Daylong glycemia and insulin secretion did not increase with higher ET at all conditions of energy balance (EB, CR, and OF), despite a correspondingly higher CHO intake (Δ low vs. high ET: +86 to 135 g of CHO/d). At CR, daylong glycemia (p = 0.02) and insulin secretion (p = 0.04) were even reduced with high compared with low ET. HOMA-IR was impaired with OF and improved with CR, whereas ET had no effect on fasting insulin sensitivity. A higher ET led to lower postprandial glucose and insulin levels under conditions of CR and OF. CONCLUSION: Low-intensity physical activity can significantly improve postprandial glycemic response of healthy individuals, independent of energy balance."
+ },
+ {
+  "pmid": "31093764",
+  "title": "Minimal effect of walking before dinner on glycemic responses in type 2 diabetes: outcomes from the multi-site E-PAraDiGM study.",
+  "journal": "Acta Diabetol",
+  "year": "2019",
+  "doi": "10.1007/s00592-019-01358-x",
+  "publication_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "AIM: To examine the effect of walking before dinner on 24-h glycemic control in individuals with type 2 diabetes using the standardized multi-site Exercise-Physical Activity and Diabetes Glucose Monitoring (E-PAraDiGM) Protocol. METHODS: Eighty participants were studied under two conditions (exercise vs. non-exercise control) separated by 72 h in a randomized crossover design. Each condition lasted 2 days during which standardized meals were provided. Exercise consisted of 50 min of treadmill walking at 5.0 km/h before the evening meal, while control involved 50 min of sitting. The primary outcome measure was mean glucose during the 24-h period following exercise (or sitting) measured by continuous glucose monitoring. RESULTS: Of the 80 participants who were initially randomized, 73 completed both exercise and control. Sixty-three participants [29 males, 34 females; age = 64 ± 8 years, body mass index = 30.5 ± 6.5 kg/m2 and HbA1c = 51 ± 8 mmol/mol (6.8 ± 0.7%), mean ± SD] complied with the standardized diets and had complete continuous glucose monitoring data. Exercise did not affect mean 24-h glucose compared to control (0.03 mmol/L; 95% CI - 0.17, 0.22, P = 0.778) but individual differences between conditions ranged from - 2.8 to +1.8 mmol/L. Exercise did not affect fasting glucose, postprandial glucose or glucose variability. Glucose concentrations measured by continuous glucose monitoring were reduced during the 50 min of walking in exercise compared to sitting in control (- 1.56 mmol/L; 95% CI - 2.18, - 0.95, p < 0.001). CONCLUSION: Contrary to previous acute exercise studies, 50 min of walking before dinner in the E-PAraDiGM protocol did not affect 24-h glucose profiles. However, highly heterogeneous responses to exercise were observed. TRIAL REGISTRATION: NCT02834689."
+ },
+ {
+  "pmid": "30845785",
+  "title": "Association of Glucose Fluctuations with Sarcopenia in Older Adults with Type 2 Diabetes Mellitus.",
+  "journal": "J Clin Med",
+  "year": "2019",
+  "doi": "10.3390/jcm8030319",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "Type 2 diabetes mellitus accelerates loss of muscle mass and strength. Patients with Alzheimer's disease (AD) also show these conditions, even in the early stages of AD. The mechanism linking glucose management with these muscle changes has not been elucidated but has implications for clarifying these associations and developing preventive strategies to maintain functional capacity. This study included 69 type 2 diabetes patients with a diagnosis of cognitive impairment (n = 32) and patients with normal cognition (n = 37). We investigated the prevalence of sarcopenia in diabetes patients with and without cognitive impairment and examined the association of glucose alterations with sarcopenia. Daily glucose levels were evaluated using self-monitoring of blood glucose, and we focused on the effects of glucose fluctuations, postprandial hyperglycemia, and the frequency of hypoglycemia on sarcopenia. Diabetes patients with cognitive impairment displayed a high prevalence of sarcopenia, and glucose fluctuations were independently associated with sarcopenia, even after adjusting for glycated hemoglobin A1c (HbA1c) levels and associated factors. In particular, glucose fluctuations were significantly associated with a low muscle mass, low grip strength, and slow walking speed. Our observation suggests the importance of glucose management by considering glucose fluctuations to prevent the development of disability."
+ },
+ {
+  "pmid": "30770192",
+  "title": "Dose-response between frequency of breaks in sedentary time and glucose control in type 2 diabetes: A proof of concept study.",
+  "journal": "J Sci Med Sport",
+  "year": "2019",
+  "doi": "10.1016/j.jsams.2019.01.017",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVES: This study aimed to investigate dose-response between frequency of breaks in sedentary time and glucose control. DESIGN: Randomised three-treatment, two-period balanced incomplete block trial. METHODS: Twelve adults with type 2 diabetes (age, 60±11years; body mass index, 30.2±4.7kg/m2) participated in two of the following treatment conditions: sitting for 7h interrupted by 3min light-intensity walking breaks every (1) 60min (Condition 1), (2) 30min (Condition 2), and (3) 15min (Condition 3). Postprandial glucose incremental area under the curves (iAUCs) and 21-h glucose total area under the curve (AUC) were measured using continuous glucose monitoring. Standardised meals were provided. RESULTS: Compared with Condition 1 (6.7±0.8mmolL-1×3.5h-1), post-breakfast glucose iAUC was reduced for Condition 3 (3.5±0.9 mmolL-1×3.5h-1, p˂0.04). Post-lunch glucose iAUC was lower in Condition 3 (1.3±0.9mmolL-1×3.5h-1, p˂0.03) and Condition 2 (2.1±0.7mmolL-1×3.5h-1, p˂0.05) relative to Condition 1 (4.6±0.8mmolL-1×3.5h-1). Condition 3 (1.0±0.7mmolL-1×3.5h-1, p=0.02) and Condition 2 (1.6±0.6mmolL-1×3.5h-1, p˂0.04) attenuated post-dinner glucose iAUC compared with Condition 1 (4.0±0.7mmolL-1×3.5h-1). Cumulative 10.5-h postprandial glucose iAUC was lower in Condition 3 than Condition 1 (p=0.02). Condition 3 reduced 21-h glucose AUC compared with Condition 1 (p<0.001) and Condition 2 (p=0.002). However, post-breakfast glucose iAUC, cumulative 10.5-h postprandial glucose iAUC and 21-h glucose AUC were not different between Condition 2 and Condition 1 (p˃0.05). CONCLUSIONS: There could be dose-response between frequency of breaks in sedentary time and glucose. Interrupting sedentary time every 15min could produce better glucose control."
+ },
+ {
+  "pmid": "30571292",
+  "title": "Managing free-living hyperglycemia with exercise or interrupted sitting in type 2 diabetes.",
+  "journal": "J Appl Physiol (1985)",
+  "year": "2019",
+  "doi": "10.1152/japplphysiol.00389.2018",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "Breaking up sitting with light physical activity (PA) is effective in reducing hyperglycemia in the laboratory. Whether the same effects are observed in the free-living environment remains unknown. We evaluated how daily and postprandial glycemia is impacted by 20, 40, or 60 min of activity performed as either breaks from sitting after each meal (BR) or as one continuous walk after breakfast (WALK). Thirty individuals with type 2 diabetes completed three experimental conditions [BR, WALK, and control (CON)] in a randomized crossover design. Conditions were performed in a free-living environment with strict dietary control over 7 days. Participants increased PA in BR and WALK by 20, 40, or 60 min ( n = 10 in each group) and maintained habitual levels of PA during CON. A continuous glucose monitor (iPro2) and activPAL activity monitor were worn to quantify glycemic control and PA. Using linear mixed models with repeated measures, we 1) compared postprandial glucose (PPG) across conditions and 2) assessed the relationship between activity volume and glucose responses. Whereas WALK tended to shorten the daily duration of hyperglycemia compared with CON ( P = 0.0875), BR was not different from CON. BR and WALK significantly attenuated the breakfast PPG versus CON ( P ≤ 0.05), but lunch and dinner PPG were unaffected by BR and WALK. In conclusion, continuous walking was more effective than breaks from sitting in lowering daily hyperglycemia for the group, but both conditions lowered breakfast PPG. In contrast to tightly controlled laboratory studies, breaks from sitting did not lower hyperglycemia in the free-living environment. NEW & NOTEWORTHY Our \"ecolabical\" approach is new and noteworthy. This approach combines the external validity of the free-living environment (ecological) with the control of key confounding variables in the laboratory and allows for highly translatable findings by minimizing confounding variables. We found that both postmeal continuous walking and short breaks from sitting similarly attenuated the postprandial glucose (PPG) response to breakfast. Unlike previous laboratory studies, neither condition (walk after breakfast or postmeal breaks) significantly impacted PPG at lunch or dinner."
+ },
+ {
+  "pmid": "30377118",
+  "title": "[Effect of moderate exercise for 30 min at 30 min versus 60 min after dinner on glycemic control in patients with type 2 diabetes: a randomized, crossover, self-controlled study].",
+  "journal": "Nan Fang Yi Ke Da Xue Xue Bao",
+  "year": "2018",
+  "doi": "10.3969/j.issn.1673-4254.2018.10.03",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVE: To compare the effectiveness of moderate exercise for 30 min at 30 min and 60 min after dinner on glycemic control in patients with type 2 diabetes. METHODS: This randomized, crossover, self-controlled pilot study was conducted in 15 inactive patients with type 2 diabetes without serious complications or use of exogenous insulin. The participants completed two randomly ordered exercise protocols (brisk walking for 30 min at 30 min or 60 min after dinner on the exercise day) spaced 1 week apart. All the exercise was performed while maintaining a heart rate reserve of 40%. The interstitial glucose level was monitored using a continuous glucose monitor (CGM) for all the participants, who maintained a standardized diet with routine medications. The 2-h postprandial mean glucose, peak glucose, and glucose area under the curve (AUC) were measured. The mean amplitude of glycemic excursions (MAGE) and other plasma glucose fluctuation parameters in 12 h after dinner, including the mean blood glucose (MBG) and the coefficient variation (CV) of glucose, were also calculated. The incidence of nocturnal hypoglycemia was recorded in all the participants. RESULTS: The participants had a mean age of 46±11 years with a mean BMI of 25.8±3.1 kg/m2 and a mean HbA1c of 7.7%. No significant differences were found between postprandial 30 min exercise group and postprandial 60 min exercise group in terms of 2-h postprandial mean glucose, peak glucose, glucose AUC, or in MBG, CV and MAGE during the 12-h period after dinner. No nocturnal hypoglycemia occurred in the participants after exercise at 30 or 60 min after dinner. However, significant reductions in the 2-h postprandial glucose levels were detected after exercise at 60 min after dinner as compared to exercise at 30 min. CONCLUSIONS: The timing (30 min vs 60 min after dinner) of moderate exercises for 30 min does not produce significant difference in the improvement of postprandial hyperglycemia in type 2 diabetic patients, and both exercise protocols are safe without a potential risk of hypoglycemia. Nevertheless, exercise at 60 min after dinner can be more effective to lower 2-h postprandial glucose, while exercise at 30 min after dinner might be safer for patients with a high risk of hypoglycemia."
+ },
+ {
+  "pmid": "30295296",
+  "title": "Twenty Minute Moderate-Intensity Post-Dinner Exercise Reduces the Postprandial Glucose Response in Chinese Patients with Type 2 Diabetes.",
+  "journal": "Med Sci Monit",
+  "year": "2018",
+  "doi": "10.12659/MSM.910827",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "BACKGROUND Postprandial hyperglycemia and glycemic fluctuations are significant cardiovascular disease risk factors for patients with type 2 diabetes. We investigated the effects of a single session of post-dinner moderate-intensity exercise on the postprandial glycemic response compared with a non-exercise condition in a study population of Chinese patients with type 2 diabetes. MATERIAL AND METHODS This randomized crossover self-controlled pilot study involved 29 patients with type 2 diabetes who participated in post-dinner exercise days using non-exercise days as a control. The interstitial glucose level was monitored using a continuous glucose monitoring system, with a standardized diet and medication. For the non-exercise control days, patients pursued normal daily activities but refrained from unusual strenuous physical activity. On the exercise days, participants walked on a treadmill for 20 minutes after dinner, with a heart rate reserve of 40%. RESULTS Post-dinner moderate-intensity exercise reduced the 2-hour postprandial glucose spike, mean glucose level, and peak glucose level compared to the control condition. The cumulative glucose total area under the curve during 1-hour post-exercise was lower with exercise than under the control condition. The 12-hour standard deviation of blood glucose and the coefficient variation of glucose were significantly lower in the with exercise day compared to the control day, although the 12-hour mean amplitude of glycemic fluctuations did not reach statistical significance. No nocturnal hypoglycemia subsequently occurred on the exercise day. CONCLUSIONS A short session of moderate-intensity post-dinner exercise can improve postprandial hyperglycemia and glycemic excursions in Chinese patients with type 2 diabetes, with no potential hypoglycemia risk at a later period."
+ },
+ {
+  "pmid": "30130144",
+  "title": "Yoga as a Complementary Therapy for Adults with Type 2 Diabetes: Design and Rationale of the Healthy, Active, and in Control (HA1C) Study.",
+  "journal": "Int J Yoga Therap",
+  "year": "2018",
+  "doi": "10.17761/2018-00026",
+  "publication_types": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "abstract": "Diabetes is the seventh leading cause of death in the United States. For most patients, medication alone is not sufficient to achieve glycemic control; attention must also be paid to multiple healthy behaviors including diet, regular physical activity, and stress management. Yoga, a mindfulness practice with emphasis on relaxation, meditation, and deep breathing, may have special relevance to people with type 2 diabetes mellitus (T2DM). Yoga practice may positively affect stress and other self-care tasks that will contribute to improved glycemic control. The Healthy, Active, and in Control (HA1C) study is designed to examine the feasibility and acceptability of yoga among adult patients with T2DM. In this pilot randomized controlled trial, adults with T2DM were randomly assigned to either a 12-week Iyengar Yoga intervention given twice weekly, or a twice-weekly 12-week program of traditional exercise (e.g., walking, stationary cycling). Assessments are conducted at the end of treatment (12 weeks) and at 3 and 6 months postintervention. The HA1C study will assess feasibility and acceptability (e.g., attendance/retention rates, satisfaction with program), glycemic outcomes (e.g., HbA1c, fasting blood glucose, postprandial blood glucose), and changes in physiological (e.g., salivary cortisol) and behavioral factors (e.g., physical activity, diet) relevant to the management of T2DM. Focus groups are conducted at the end of the intervention to explore participants' experience with the program and their perception of the potential utility of yoga for diabetes management."
+ },
+ {
+  "pmid": "30073171",
+  "title": "Targeting Postprandial Hyperglycemia With Physical Activity May Reduce Cardiovascular Disease Risk. But What Should We Do, and When Is the Right Time to Move?",
+  "journal": "Front Cardiovasc Med",
+  "year": "2018",
+  "doi": "10.3389/fcvm.2018.00099",
+  "publication_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "abstract": "Physical inactivity and excessive postprandial hyperglycemia are two major independent risk factors for type 2 diabetes and cardiovascular-related mortality. Current health policy guidelines recommend at least 150 min of physical activity per week coupled with reduced daily sedentary behavior by interrupting prolonged sitting with bouts of light activity every 30-min. This evidence-based strategy promotes health and quality of life. Since modern lifestyle enforces physical inactivity through motorized transportation and seated office working environments, this review examines the practical strategies (standing, walking, stair climbing, and strength-based circuit exercises) for reducing sitting time and increasing activity during the workday. Furthermore, since postprandial hyperglycemia poses the greatest relative risk for developing type 2 diabetes and its cardiovascular complications, this review examines a novel hypothesis that interrupting sitting time would be best focused on the postprandial period in order to optimize blood glucose control and maximize cardiometabolic health. In doing so, we aim to identify the science gaps which urgently need filling if we are to optimize healthcare policy in this critical area."
+ },
+ {
+  "pmid": "29673246",
+  "title": "Validity of the 6-minute walk test and step test for evaluation of cardio respiratory fitness in patients with type 2 diabetes mellitus.",
+  "journal": "J Exerc Nutrition Biochem",
+  "year": "2018",
+  "doi": "10.20463/jenb.2018.0008",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "PURPOSE: The purpose of this study was to evaluate the reliability, reproducibility, and validity of the 6-minute walk test and step test as substitutes for ergometer exercise in patients with type 2 diabetes mellitus. METHODS: The study included 54 women aged 50-70 years who had type 2 diabetes mellitus. All the patients performed a cycle ergometer-graded exercise test for cardiorespiratory fitness (V̇O2max), followed by 6-minute walk and step tests. RESULTS: The mean distance covered during the 6-minute walk test was 538 ± 54 m, and the mean recovery heart rate after the step test was 93 ± 11 beats/min. A significant correlation was found between the distances covered during the cardiorespiratory fitness test (V̇O2max) and those covered the 6-minute walk test (r = 0.542, p < 0.01) and step test (r = -0.490, p < 0.01) in the patients with type 2 diabetes mellitus. Regression equations for the prediction of V̇O2max were constructed from the distance covered, heart rate, age, weight, height, fasting blood glucose level, 2-hour postprandial glucose level, and glycated hemoglobin level during the 6-minute walk test and step test. CONCLUSION: The 6-minute walk and step tests are simple to perform and reliable for the evaluation of cardiorespiratory fitness in patients with type 2 diabetes mellitus."
+ },
+ {
+  "pmid": "29606547",
+  "title": "Effect of aerobic training on nerve conduction in men with type 2 diabetes and peripheral neuropathy: A randomized controlled trial.",
+  "journal": "Neurophysiol Clin",
+  "year": "2018",
+  "doi": "10.1016/j.neucli.2018.03.001",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVE: Peripheral neuropathy (PN) is one of the long-term complications of diabetes. Few studies have investigated the role of regular exercise on diabetic PN. We examined the effect of aerobic training on nerve conduction velocity and action potential amplitude in the lower limbs of men with type 2 diabetes and PN. METHODS: In a randomized controlled study, 24 volunteers diagnosed with diabetic PN were randomly assigned to exercise or control groups. Aerobic training consisted of 20-45min walking or running at 50-70% of heart rate reserve for three sessions per week over 12weeks. Before and 48h after the experimental period, nerve conduction studies were performed and blood samples were taken to be analyzed for HbA1c, fasting and 2h postprandial glucose concentration. Data were analyzed using repeated-measures ANOVA at significance level of P<0.05. RESULTS: Sural sensory nerve conduction velocity (NCV) in the exercise group significantly increased (from 35.2±4.3m/s to 37.3±6.2m/s) compared to the control group (P=0.007). Changes in peroneal and tibial motor NCV and nerve action potential amplitude (NAPA) in all nerves studied were not different between groups (P>0.05). Moreover, HbA1c decreased to a greater extent in the exercise group compared to the control (P=0.014). CONCLUSION: Aerobic exercise training may have the potential to hinder the progression of diabetic PN by improving NCV. Given the sparse evidence in this domain, exercise-related mechanisms need to be studied in the future."
+ },
+ {
+  "pmid": "29071088",
+  "title": "Stair ascending-descending exercise accelerates the decrease in postprandial hyperglycemia more efficiently than bicycle exercise.",
+  "journal": "BMJ Open Diabetes Res Care",
+  "year": "2017",
+  "doi": "10.1136/bmjdrc-2017-000428",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVE: Stair climbing-descending exercise (ST-EX) is a convenient method to increase exercise intensity. We compared the acute effect of ST-EX on lowering postprandial hyperglycemia with that of constant bicycle exercise (BI-EX) performed at the same heart rate (HR). RESEARCH DESIGN AND METHODS: Seven people with type 2 diabetes and seven with impaired glucose tolerance volunteered for this study. The step rate for ST-EX and work rate for BI-EX were individually determined to correspond to high-moderate to low-vigorous intensity (HR ~130 beats per minute). For the ST-EX trial, the subjects performed 16 repetitions of walking down one flight of stairs followed by climbing up to the starting point (~8 min in duration) 90 min after consuming a test meal. For the BI-EX trial, the subjects performed a constant pedaling exercise for the same duration at the same time after the meal. RESULTS: The reduction in blood glucose (BG) level between 90 and 105 min after a meal was significantly greater for ST-EX (-4.0±0.7mmol/L) than for BI-EX (-2.7±0.9mmol/L). The net reduction in BG between 90 and 105 min was also significantly greater for ST-EX (-3.2±0.7mmol/L) than for BI-EX (-2.0±0.6mmol/L). Serum insulin levels did not differ between the groups. Oxygen consumption for ST-EX was higher than that for BI-EX, but the blood lactate level and respiratory exchange ratio (RER) for ST-EX were lower than those for BI-EX. CONCLUSIONS: Compared with BI-EX performed at the same HR, ST-EX more rapidly decreased postprandial BG level with lower blood lactate and RER responses. A short bout of ST-EX may be clinically useful to acutely ameliorate BG levels after meals."
+ },
+ {
+  "pmid": "29030343",
+  "title": "Carbohydrate restriction with postmeal walking effectively mitigates postprandial hyperglycemia and improves endothelial function in type 2 diabetes.",
+  "journal": "Am J Physiol Heart Circ Physiol",
+  "year": "2018",
+  "doi": "10.1152/ajpheart.00524.2017",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "Postprandial hyperglycemia has deleterious effects on endothelial function. Restricting carbohydrate intake and postmeal walking have each been shown to reduce postprandial hyperglycemia, but their combination and subsequent effects on endothelial function have not been investigated. Here, we sought to examine the effect of blunting postprandial hyperglycemia by following a low-carbohydrate diet, with or without postmeal walking exercise, on markers of vascular health in type 2 diabetes (T2D). In a randomized crossover design, individuals with T2D ( n = 11) completed three 4-day controlled diet interventions consisting of 1) low-carbohydrate diet alone (LC), 2) low-carbohydrate diet with 15-min postmeal walks (LC + Ex), and 3) low-fat control diet (CON). Fasting blood samples and brachial artery flow-mediated dilation (%FMD) were measured before and after each intervention. Total circulating microparticles (MPs), endothelial MPs, platelet MPs, monocyte-platelet aggregates, and adhesion molecules were assessed as biomarkers of vascular health. There was a significant condition × time interaction for %FMD ( P = 0.01), with post hoc tests revealing improved %FMD after LC + Ex (+0.8 ± 1.0%, P = 0.02), with no change after LC or CON. Endothelial MPs were significantly reduced with the LC diet by ~45% (from 99 ± 60 to 44 ± 31 MPs/μl, P = 0.02), with no change after LC + Ex or CON (interaction: P = 0.04). Total MPs were lower (main effect time: P = 0.02), whereas monocyte-platelet aggregates were higher (main effect time: P < 0.01) after all interventions. Plasma adhesion molecules and C-reactive protein were unaltered. Attenuating postprandial hyperglycemic excursions using a low-carbohydrate diet combined with postmeal walking appears to be an effective strategy to improve endothelial function in individuals with T2D. NEW & NOTEWORTHY Carbohydrate restriction and postmeal walking lower postprandial hyperglycemia in individuals with type 2 diabetes. Here, we show that the combination significantly improved endothelial function and that carbohydrate restriction alone reduced circulating endothelial microparticles in individuals with type 2 diabetes. Listen to this article's corresponding podcast at http://ajpheart.podbean.com/e/low-carb-diet-and-exercise-improve-endothelial-health/ ."
+ },
+ {
+  "pmid": "28883892",
+  "title": "Impact of post-meal and one-time daily exercise in patient with type 2 diabetes mellitus: a randomized crossover study.",
+  "journal": "Diabetol Metab Syndr",
+  "year": "2017",
+  "doi": "10.1186/s13098-017-0263-8",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: To evaluate the effectiveness of short-timed post-meal and one-time daily exercise on glycemic control in patients with T2DM. METHODS: Sixty-four T2DM patients were randomised into crossover design. Group A (n = 32) underwent post-meal exercise (moderate-intensity brisk walking covering 1500-1600 steps for 15 min, starting 15 min after each meal) from d1 to d60 followed by one-time daily exercise (45 min pre-breakfast brisk walking at stretch covering 4500-4800 steps) from d61 to d120, while it was vice versa for the group B (n = 32). The five-point blood glucose profile was performed on d1, d30, d60, d90 and d120, and HbA1c on d1, d60 and d120. Fitness wrist band was used for step-counting to ensure the intensity of exercise and compliance to exercise protocol. RESULTS: Group A patients showed a significant improvement in five point blood glucose profile and HbA1c after performing post-meal exercise (p < 0.001), which was mitigated after switchover to one-time daily exercise (p < 0.001). While, group B patients showed improvement in glucose profile and HbA1c (p < 0.001) after performing post-meal exercise, as compared to one-time daily exercise. Further, on pooled analysis (post-meal versus one-time daily exercise group) the beneficial effect of post-meal exercise on glucose profile and HbA1c was consistent as compared to one time daily exercise and the significance persisted on comparison between the two groups. No hypoglycemic events were noted between the groups during the study period. CONCLUSION: Post-meal exercise is more effective than routine one-time daily exercise for glycemic control in T2DM patients."
+ },
+ {
+  "pmid": "28584835",
+  "title": "Knowledge, attitude, and practice of urban Gujarati type 2 diabetics: Prevalence and impact on disease control.",
+  "journal": "J Educ Health Promot",
+  "year": "2017",
+  "doi": "10.4103/jehp.jehp_101_15",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "CONTEXT: Type 2 diabetes is the modern epidemic wherein patient care needs multiple approaches, education, and self-awareness being one of them. There are some knowledge, attitude, and practice (KAP) studies from India but very few relating it with disease control. AIMS: We tried to study KAP of treated type 2 diabetics and its correlation with glycemic control. SETTINGS AND DESIGN: Cross-sectional KAP study. SUBJECTS AND METHODS: We formulated KAP questionnaires in the form of KAP - 10 points for each and total 30. We recruited 200 type 2 diabetics (96 males, 104 females) treated by MD physicians with known current glycemic status. They were asked KAP questionnaires one to one by a direct interview in local language and results were associated with various factors and glycemic control. RESULTS: KAP score on was average 19 out of 30 in type 2 diabetics having mean age 58 years, mean duration 9 years. KAP score was unaffected by gender, occupation, duration of disease but significantly affected by current age, and education level. Only 40% patients had good glycemic control who scored better KAP than poor glycemic. There was positive correlation between KAP score and glycemic control, with significance for only glycosylated hemoglobin and not fasting blood sugar, postprandial blood sugar. CONCLUSIONS: Physician treated type 2 diabetics of our region had moderate KAP score, affected by age, education which suggested to affect glycemic control. Lacunae in knowledge regarding incurability of disease, attitudes toward complication, self-care, and good practices like walking, enriching knowledge need improvement so as an optimum glycemic control."
+ },
+ {
+  "pmid": "28284168",
+  "title": "Effects of postmeal exercise on postprandial glucose excursions in people with type 2 diabetes treated with add-on hypoglycemic agents.",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2017",
+  "doi": "10.1016/j.diabres.2017.02.015",
+  "publication_types": [
+   "Clinical Trial",
+   "Journal Article"
+  ],
+  "abstract": "AIMS: Type 2 diabetes treatment primarily focuses on reducing hyperglycemia, including postprandial glucose excursions. Hypoglycemic agents are used clinically to lower fasting and postprandial glucose. Metformin is the first-line therapy; however, if metformin is inadequate then 'add-on' hypoglycemic agents are implemented. Postmeal exercise has been shown to lower postprandial glucose. The aim of this study was to assess if postmeal exercise provides additional glucose-lowering benefit, beyond medication alone, in those on add-on hypoglycemic agents. METHODS: Postprandial glucose excursions in eight participants with type 2 diabetes (Age: 60±10.7, HbA1C: 7.9±2.3) being treated with add-on hypoglycemic agents were assessed during both drug-treated sedentary and drug-treated postmeal exercise conditions. Continuous glucose monitoring was used to assess peak and area under the glucose curve (AUC) during exercise, as well as peak within a 2-h time window, 2-h total and 2-h incremental AUC after a standardized breakfast meal. Postmeal exercise consisted of 3×10-min intervals of treadmill walking at 50% maximal oxygen uptake. RESULTS: Glucose peak (drug only: 13.8±3.7, drug/exercise: 9.9±2.7mmol/L; p=0.02) and AUC (drug only: 500±136, drug/exercise: 357±89mmol/L×40min; p=0.03) were reduced during postmeal exercise. Breakfast 2-h incremental AUC was also reduced (drug only: 585±291, drug/exercise: 330±294; p=0.047). DISCUSSION: Post-breakfast exercise lowered glucose during the exercise bout, although this effect was not sustained on later meals."
+ },
+ {
+  "pmid": "28177728",
+  "title": "Long-term effects of daily postprandial physical activity on blood glucose: a randomized controlled trial.",
+  "journal": "Appl Physiol Nutr Metab",
+  "year": "2017",
+  "doi": "10.1139/apnm-2016-0467",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "Previous studies have shown that a bout of moderate or light postprandial physical activity effectively blunts the postprandial increase in blood glucose. The objective of this study was to test whether regular light postprandial physical activity can improve glycemia in persons with hyperglycemia or with a high risk of hyperglycemia. We randomized 56 participants to an intervention or a control group. They were diagnosed as hyperglycemic, not using antidiabetics, or were categorized as high-risk individuals for type 2 diabetes. The intervention group was instructed to undertake a minimum 30 min of daily light physical activity, starting a maximum of 30 min after a meal in addition to their usual physical activity for 12 weeks. The control group maintained their usual lifestyle. Blood samples were taken pre- and post-test. Forty participants completed the study and are included in the results. The self-reported increase in daily physical activity from before to within the study period was higher in the intervention group compared with control (41 ± 25 vs. 2 ± 16 min, p < 0.001). Activity diaries and accelerometer recordings supported this observation. The activity in the intervention group started earlier after the last meal compared with control (30 ± 13 vs. 100 ± 57 min, p = 0.001). There were no within- or between-group differences in any glycemic variable from pre- to post-test. In conclusion, the present study does not seem to support the notion that regular light postprandial physical activity improves blood glucose in the long term in persons with hyperglycemia or with high risk of hyperglycemia."
+ },
+ {
+  "pmid": "27747394",
+  "title": "Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study.",
+  "journal": "Diabetologia",
+  "year": "2016",
+  "doi": "10.1007/s00125-016-4085-2",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "AIMS/HYPOTHESIS: Regular physical activity is a cornerstone of diabetes management. We conducted a study to evaluate whether specifying the timing of walking in relation to meals enhances the benefits conferred by current physical activity guidelines. METHODS: A total of 41 adults with type 2 diabetes mellitus (mean ± SD age 60 ± 9.9 years; mean diabetes duration 10 years) participated in this randomised, crossover study. Randomisation was by a computer-generated protocol. For periods of 2 weeks, advice to walk 30 min each day was compared with advice to walk for 10 min after each main meal. Both sets of advice met current physical activity guidelines for people with type 2 diabetes mellitus. Physical activity was measured by accelerometry over the full intervention, and glycaemia was measured using continuous glucose monitoring in 5 min intervals over 7 days. The primary outcome of postprandial glycaemia was assessed during the 3 h after a meal by the incremental area under the blood glucose curve (iAUC). RESULTS: The iAUC was significantly lower when participants walked after meals compared with on a single daily occasion (ratio of geometric means 0.88, 95% CI 0.78, 0.99). The improvement was particularly striking after the evening meal (0.78, 95% CI 0.67, 0.91) when the most carbohydrate was consumed and sedentary behaviours were highest. One participant died during the 30 day washout period between interventions, but participation in this study was not judged to contribute to this unfortunate event. CONCLUSIONS/INTERPRETATION: The benefits relating to physical activity following meals suggest that current guidelines should be amended to specify post-meal activity, particularly when meals contain a substantial amount of carbohydrate. TRIAL REGISTRATION: ACTRN12613000832774 FUNDING: : This study was supported by grants from the University of Otago and the New Zealand Artificial Limb Service. Glycated albumin reagents were provided by Asahi Kasei."
+ },
+ {
+  "pmid": "27695119",
+  "title": "The Acute Effects of Interval-Type Exercise on Glycemic Control in Type 2 Diabetes Subjects: Importance of Interval Length. A Controlled, Counterbalanced, Crossover Study.",
+  "journal": "PLoS One",
+  "year": "2016",
+  "doi": "10.1371/journal.pone.0163562",
+  "publication_types": [
+   "Clinical Trial",
+   "Journal Article"
+  ],
+  "abstract": "UNLABELLED: Interval-type exercise is effective for improving glycemic control, but the optimal approach is unknown. The purpose of this study was to determine the importance of the interval length on changes in postprandial glycemic control following a single exercise bout. Twelve subjects with type 2 diabetes completed a cross-over study with three 1-hour interventions performed in a non-randomized but counter-balanced order: 1) Interval walking consisting of repeated cycles of 3 min slow (aiming for 54% of Peak oxygen consumption rate [VO2peak]) and 3 min fast (aiming for 89% of VO2peak) walking (IW3); 2) Interval walking consisting of repeated cycles of 1 min slow and 1 min fast walking (IW1) and 3) No walking (CON). The exercise interventions were matched with regards to walking speed, and VO2 and heart rate was assessed throughout all interventions. A 4-hour liquid mixed meal tolerance test commenced 30 min after each intervention, with blood samples taken regularly. IW3 and IW1 resulted in comparable mean VO2 and heart rates. Overall mean postprandial blood glucose levels were lower after IW3 compared to CON (10.3±3.0 vs. 11.1±3.3 mmol/L; P < 0.05), with no significant differences between IW1 (10.5±2.8 mmol/L) and CON or IW3 and IW1 (P > 0.05 for both). Conversely blood glucose levels at specific time points during the MMTT differed significantly following both IW3 and IW1 as compared to CON. Our findings support the previously found blood glucose lowering effect of IW3 and suggest that reducing the interval length, while keeping the walking speed and time spend on fast and slow walking constant, does not result in additional improvements. TRIAL REGISTRATION: ClinicalTrials.gov NCT02257190."
+ },
+ {
+  "pmid": "27547414",
+  "title": "Stair climbing/descending exercise for a short time decreases blood glucose levels after a meal in people with type 2 diabetes.",
+  "journal": "BMJ Open Diabetes Res Care",
+  "year": "2016",
+  "doi": "10.1136/bmjdrc-2016-000232",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVE: We examined whether stair climbing-descending exercise (ST-EX), a convenient method to increase physical activity in daily life, for a short period would acutely improve the postprandial blood glucose (BG) response in people with type 2 diabetes (T2D). METHODS: 16 people with T2D (age 65.4±1.1 years) participated in 2 separate sessions. After an overnight fast, each participant consumed a test meal and then kept resting for 180 min, except when performing each 3 min bout of ST-EX at 60 and 120 min after the meal (ST-EX session), or kept resting for 180 min (REST session). ST-EX comprised 6 continuous repetitions of climbing to the second floor (21 steps) at a rate of 80-110 steps/min followed by walking down slowly to the first floor at a free step rate. RESULTS: The BG at 60 min after the meal during the ST-EX session (immediately before the first ST-EX) did not differ from that during the REST session, but analysis of variance revealed a significant interaction between time and treatment (p<0.01). The BG at 150 min after the meal (30 min after the second ST-EX) was significantly lower than that during the REST session (p<0.01). The area under the curve was also 18% lower during the ST-EX session than during the REST session (p<0.05). The heart rate and blood lactate levels indicated that the actual intensity of ST-EX was 'hard'. In contrast, the rating of perceived exertion (RPE) indicated that the overall intensity of ST-EX was 'moderate' because of decreased RPE scores during descent. CONCLUSIONS: The present findings suggest that performing 3 min ST-EX 60 and 120 min after a meal may be a useful strategy to accelerate the decrease in postprandial BG levels in people with T2D."
+ },
+ {
+  "pmid": "27421729",
+  "title": "Effects of exercise training alone vs a combined exercise and nutritional lifestyle intervention on glucose homeostasis in prediabetic individuals: a randomised controlled trial.",
+  "journal": "Diabetologia",
+  "year": "2016",
+  "doi": "10.1007/s00125-016-4051-z",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "abstract": "AIMS/HYPOTHESIS: Although the Diabetes Prevention Program (DPP) established lifestyle changes (diet, exercise and weight loss) as the 'gold standard' preventive therapy for diabetes, the relative contribution of exercise alone to the overall utility of the combined diet and exercise effect of DPP is unknown; furthermore, the optimal intensity of exercise for preventing progression to diabetes remains very controversial. To establish clinical efficacy, we undertook a study (2009 to 2013) to determine: how much of the effect on measures of glucose homeostasis of a 6 month programme modelled after the first 6 months of the DPP is due to exercise alone; whether moderate- or vigorous-intensity exercise is better for improving glucose homeostasis; and to what extent amount of exercise is a contributor to improving glucose control. The primary outcome was improvement in fasting plasma glucose, with improvement in plasma glucose AUC response to an OGTT as the major secondary outcome. METHODS: The trial was a parallel clinical trial. Sedentary, non-smokers who were 45-75 year old adults (n = 237) with elevated fasting glucose (5.28-6.94 mmol/l) but without cardiovascular disease, uncontrolled hypertension, or diabetes, from the Durham area, were studied at Duke University. They were randomised into one of four 6 month interventions: (1) low amount (42 kJ kg body weight(-1) week(-1) [KKW])/moderate intensity: equivalent of expending 42 KKW (e.g. walking ∼16 km [8.6 miles] per week) with moderate-intensity (50% [Formula: see text]) exercise; (2) high amount (67 KKW)/moderate intensity: equivalent of expending 67 KKW (∼22.3 km [13.8 miles] per week) with moderate-intensity exercise; (3) high amount (67 KKW)/vigorous intensity: equivalent to group 2, but with vigorous-intensity exercise (75% [Formula: see text]); and (4) diet + 42 KKW moderate intensity: same as group 1 but with diet and weight loss (7%) to mimic the first 6 months of the DPP. Computer-generated randomisation lists were provided by our statistician (G. P. Samsa). The randomisation list was maintained by L. H. Willis and C. A. Slentz with no knowledge of or input into the scheduling, whereas all scheduling was done by L. A. Bateman, with no knowledge of the randomisation list. Subjects were automatically assigned to the next group listed on the randomisation sheet (with no ability to manipulate the list order) on the day that they came in for the OGTT, by L. H. Willis. All plasma analysis was done blinded by the individuals doing the measurements (i.e. lipids, glucose, insulin). Subjects and research staff (other than individuals analysing the blood) were not blinded to the group assignments. RESULTS: Number randomised, completers and number analysed with complete OGTT data for each group were: low-amount/moderate-intensity (61, 43, 35); high-amount/moderate-intensity (61, 44, 40); high-amount/vigorous-intensity (61, 43, 38); diet/exercise (54, 45, 37), respectively. Only the diet and exercise group experienced a decrease in fasting glucose (p < 0.001). The means and 95% CIs for changes in fasting glucose (mmol/l) for each group were: high-amount/moderate-intensity -0.07 (-0.20, 0.06); high-amount/vigorous 0.06 (-0.07, 0.19); low-amount/moderate 0.05 (-0.05, 0.15); and diet/exercise -0.32 (-0.46, -0.18). The effects sizes for each group (in the same order) were: 0.17, 0.15, 0.18 and 0.71, respecively. For glucose tolerance (glucose AUC of OGTT), similar improvements were observed for the diet and exercise (8.2% improvement, effect size 0.73) and the 67 KKW moderate-intensity exercise (6.4% improvement, effect size 0.60) groups; moderate-intensity exercise was significantly more effective than the same amount of vigorous-intensity exercise (p < 0.0207). The equivalent amount of vigorous-intensity exercise alone did not significantly improve glucose tolerance (1.2% improvement, effect size 0.21). Changes in insulin AUC, fasting plasma glucose and insulin did not differ among the exercise groups and were numerically inferior to the diet and exercise group. CONCLUSIONS/INTERPRETATION: In the present clinical efficacy trial we found that a high amount of moderate-intensity exercise alone was very effective at improving oral glucose tolerance despite a relatively modest 2 kg change in body fat mass. These data, combined with numerous published observations of the strong independent relation between postprandial glucose concentrations and prediction of future diabetes, suggest that walking ∼18.2 km (22.3 km prescribed with 81.6% adherence in the 67 KKW moderate-intensity group) per week may be nearly as effective as a more intensive multicomponent approach involving diet, exercise and weight loss for preventing the progression to diabetes in prediabetic individuals. These findings have important implications for the choice of clinical intervention to prevent progression to type 2 diabetes for those at high risk. TRIAL REGISTRATION: ClinicalTrials.gov NCT00962962 FUNDING: The study was funded by National Institutes for Health National Institute of Diabetes and Digestive and Kidney Diseases (NIH-NDDK) (R01DK081559)."
+ },
+ {
+  "pmid": "27321343",
+  "title": "Physical activity patterns and gestational diabetes outcomes - The wings project.",
+  "journal": "Diabetes Res Clin Pract",
+  "year": "2016",
+  "doi": "10.1016/j.diabres.2016.04.041",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVE: To compare physical activity (PA) patterns in pregnant woman with and without gestational diabetes (GDM) and to assess the effects of an exercise intervention on change in PA patterns, blood glucose levels and pregnancy outcomes in GDM women. METHODS: For the first objective, PA patterns were studied in 795 pregnant women with and without GDM. For the second objective, the Women in India with Gestational Diabetes Strategy-Model of Care (WINGS-MOC) intervention were evaluated in 151 women out of 189 with GDM. PA was assessed using a validated questionnaire and a pedometer. Changes in PA patterns, glycemic parameters and neonatal outcomes were evaluated. RESULTS: Overall, only 10% of pregnant women performed recommended levels of PA. Women with GDM were significantly more sedentary compared to those without GDM (86.2 vs. 61.2%, p<0.001). After the MOC was implemented in women with GDM, there was a significant improvement in PA and a decrease in sedentary behaviour amongst women (before MOC, moderate activity: 15.2%, sedentary: 84.8% vs. after MOC-moderate: 26.5%, sedentary: 73.5%; p<0.001), and an increase in their daily step count from 2206/day to 2476/day (p<0.001). Fasting 1 and 2-h postprandial glucose values significantly decreased (p<0.001 for all). Sedentary behaviour was associated with a fourfold higher risk (p=0.02), and recreational walking with 70% decreased risk, of adverse neonatal outcomes (p=0.04) after adjusting for potential confounders. CONCLUSIONS: PA levels are inadequate amongst this group of pregnant women studied i.e. those with and without GDM. However, a low-cost, culturally appropriate MOC can bring about significant improvements in PA in women with GDM. These changes are associated with improved glycemic control and reduction in adverse neonatal outcomes."
+ },
+ {
+  "pmid": "27208318",
+  "title": "Benefits for Type 2 Diabetes of Interrupting Prolonged Sitting With Brief Bouts of Light Walking or Simple Resistance Activities.",
+  "journal": "Diabetes Care",
+  "year": "2016",
+  "doi": "10.2337/dc15-2336",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "abstract": "OBJECTIVE: To determine whether interrupting prolonged sitting with brief bouts of light-intensity walking (LW) or simple resistance activities (SRA) improves postprandial cardiometabolic risk markers in adults with type 2 diabetes (T2D). RESEARCH DESIGN AND METHODS: In a randomized crossover trial, 24 inactive overweight/obese adults with T2D (14 men 62 ± 6 years old) underwent the following 8-h conditions on three separate days (with 6-14 days washout): uninterrupted sitting (control) (SIT), sitting plus 3-min bouts of LW (3.2 km · h(-1)) every 30 min, and sitting plus 3-min bouts of SRA (half-squats, calf raises, gluteal contractions, and knee raises) every 30 min. Standardized meals were consumed during each condition. Incremental areas under the curve (iAUCs) for glucose, insulin, C-peptide, and triglycerides were compared between conditions. RESULTS: Compared with SIT, both activity-break conditions significantly attenuated iAUCs for glucose (SIT mean 24.2 mmol · h · L(-1) [95% CI 20.4-28.0] vs. LW 14.8 [11.0-18.6] and SRA 14.7 [10.9-18.5]), insulin (SIT 3,293 pmol · h · L(-1) [2,887-3,700] vs. LW 2,104 [1,696-2,511] and SRA 2,066 [1,660-2,473]), and C-peptide (SIT 15,641 pmol · h · L(-1) [14,353-16,929] vs. LW 11,504 [10,209-12,799] and SRA 11,012 [9,723-12,301]) (all P < 0.001). The iAUC for triglycerides was significantly attenuated for SRA (P < 0.001) but not for LW (SIT 4.8 mmol · h · L(-1) [3.6-6.0] vs. LW 4.0 [2.8-5.1] and SRA 2.9 [1.7-4.1]). CONCLUSIONS: Interrupting prolonged sitting with brief bouts of LW or SRA attenuates acute postprandial glucose, insulin, C-peptide, and triglyceride responses in adults with T2D. With poor adherence to structured exercise, this approach is potentially beneficial and practical."
+ },
+ {
+  "pmid": "27150854",
+  "title": "Impact of Physical Activity on Glycemic Control and Insulin Resistance: A Study of Community-dwelling Diabetic Patients in Eastern China.",
+  "journal": "Intern Med",
+  "year": "2016",
+  "doi": "10.2169/internalmedicine.55.4943",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "Objective The aim of this study was to evaluate the relationship of various intensities of physical activity with glycemic control and insulin resistance in eastern China. Methods A population-based, cross-sectional study was conducted in eastern China. The subjects included 604 community-dwelling people. The participants were classified as insufficiently active (IA); sufficiently active (SA) and very active (VA) according to the International Physical Activity Questionnaire (IPAQ). Insulin sensitivity was assessed using the homeostasis model assessment of insulin resistance (HOMA-IR). Related social, biological, lifestyle factors and clinical characteristics were recorded and used as potential confounders. Results The cohort of 604 type 2 diabetes patients were classified according to the activity level: 107 subjects who were classified as IA, 329 met the criteria for SA, and the rest were VA. The proportion of obese patients, smokers, patients with hypertension, and the body weight, body mass index (BMI), waist circumference, hemoglobin A1c protein (HbA1c), and 2-h postprandial blood glucose (2hPG) were significantly lower in the SA and VA groups than in the IA group (p<0.05 or 0.01). The SA group had lower levels of fasting blood glucose (FPG) and HOMA-IR than the IA and VA groups (p<0.05 or 0.01). HOMA-IR was positively correlated with FPG, 2hPG, HbA1c, waist circumference and BMI. HOMA-IR was negatively correlated with the total walking activity (p<0.05). After adjusting for FPG, 2hPG, HbA1c, waist circumference and BMI among the groups, a partial correlation analysis showed a correlation between HOMA-IR and the total walking activity. Conclusion Physical activity is a significant factor regarding glycemic control and insulin sensitivity, although SA and walking may be superior to VA for ameliorating insulin sensitivity."
+ },
+ {
+  "pmid": "26712605",
+  "title": "Exercise at lunchtime: effect on glycemic control and oxidative stress in middle-aged men with type 2 diabetes.",
+  "journal": "Eur J Appl Physiol",
+  "year": "2016",
+  "doi": "10.1007/s00421-015-3317-3",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "PURPOSE: Postprandial hyperglycemia and glycemic oscillations have been associated with increased oxidative stress. We sought to investigate the effect of two walking exercise protocols performed during lunchtime on glycemic control and oxidative stress in type 2 diabetic (T2D) patients. METHODS: Nine T2D patients participated in three randomized crossover trials; a control trial (Con), with participants having a standard lunch followed by their normal daily activities and two exercise trials (ContEx and Splitex). In ContEx, subjects performed 40 min of brisk walking 40 min after lunch, whereas in SplitEx the walking exercise was divided in two 20-min isoenergetic bouts, before and 40 min after meal. 24-h glycemic control was monitored by continuous glucose monitoring. 24-h urinary levels of 8-iso PGF2ɑ were measured as a marker of oxidative stress. RESULTS: SplitEx resulted in less time spent in moderate hyperglycemia after lunch vs ContEx (42.4 ± 38.7% vs 68.2 ± 32.7%, P = 0.04). ContEx reduced hyperglycemic time after breakfast consumed the morning after the exercise session (58.3 ± 29.6 Con vs 40.2 ± 33.4% ContEx, P = 0.02). Compared with Con, 24-h urinary isoprostanes were decreased both in ContEx (-68%, P = 0.02) and SplitEx (-63%, P = 0.04). CONCLUSIONS: Splitting an exercise session into two bouts, pre- and post-lunch, affects mainly the glycemic response to lunch, while a single-continuous isoenergetic session exerts its effect later in the 24-h period. Both exercise modalities effectively attenuate systemic oxidative stress with similar overall benefits."
+ },
+ {
+  "pmid": "26711719",
+  "title": "The Effect of Exercise with or Without Metformin on Glucose Profiles in Type 2 Diabetes: A Pilot Study.",
+  "journal": "Can J Diabetes",
+  "year": "2016",
+  "doi": "10.1016/j.jcjd.2015.08.015",
+  "publication_types": [
+   "Comparative Study",
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "The study's goals were 1) to confirm the previously observed increase in postprandial glucose levels immediately after exercise in people with type 2 diabetes who are being treated with metformin; 2) to determine how long the increased glucose persists; 3) to examine the effect of skipping a dose of metformin before or after exercise. We recruited 10 participants with type 2 diabetes who were taking metformin. They completed 4 experimental conditions in random order: 1) morning and evening metformin doses, without exercise (M-M); 2) morning and evening metformin doses, with exercise (M-Ex-M); 3) exercise with evening metformin dose only (Ex-M); and 4) morning metformin dose only, with exercise (M-Ex). Exercise consisted of walking for 50 minutes at a moderate intensity at 11 am on the first day of each condition. Glucose was measured for 72 hours using continuous glucose monitoring systems. Standardized breakfasts were provided for 3 days in each condition, and standardized lunches and dinners were provided on the first day. Compared to M-M, M-Ex-M increased the average 2-hour incremental postprandial area under the curve following the 5 standardized meals (p<0.01) but did not affect daily mean glucose or fasting glucose concentrations. M-Ex (p<0.05), but not Ex-M (p=0.08) increased mean glucose concentrations compared to M-Ex-M on day 1. There were no differences among the 3 exercise conditions for fasting or postprandial glucose concentrations. The addition of a bout of exercise to metformin led to an increase in postprandial glucose levels without affecting mean glucose concentrations. Removing a metformin dose before or after exercise did not attenuate this negative effect."
+ },
+ {
+  "pmid": "26628415",
+  "title": "Breaking Up Prolonged Sitting With Standing or Walking Attenuates the Postprandial Metabolic Response in Postmenopausal Women: A Randomized Acute Study.",
+  "journal": "Diabetes Care",
+  "year": "2016",
+  "doi": "10.2337/dc15-1240",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "OBJECTIVE: To determine whether breaking up prolonged sitting with short bouts of standing or walking improves postprandial markers of cardiometabolic health in women at high risk of type 2 diabetes. RESEARCH DESIGN AND METHODS: Twenty-two overweight/obese, dysglycemic, postmenopausal women (mean ± SD age 66.6 ± 4.7 years) each participated in two of the following treatments: prolonged, unbroken sitting (7.5 h) or prolonged sitting broken up with either standing or walking at a self-perceived light intensity (for 5 min every 30 min). Both allocation and treatment order were randomized. The incremental area under the curves (iAUCs) for glucose, insulin, nonesterified fatty acids (NEFA), and triglycerides were calculated for each treatment condition (mean ± SEM). The following day, all participants underwent the 7.5-h sitting protocol. RESULTS: Compared with a prolonged bout of sitting (iAUC 5.3 ± 0.8 mmol/L ⋅ h), both standing (3.5 ± 0.8 mmol/L ⋅ h) and walking (3.8 ± 0.7 mmol/L ⋅ h) significantly reduced the glucose iAUC (both P < 0.05). When compared with prolonged sitting (548.2 ± 71.8 mU/L ⋅ h), insulin was also reduced for both activity conditions (standing, 437.2 ± 73.5 mU/L ⋅ h; walking, 347.9 ± 78.7 mU/L ⋅ h; both P < 0.05). Both standing (-1.0 ± 0.2 mmol/L ⋅ h) and walking (-0.8 ± 0.2 mmol/L ⋅ h) attenuated the suppression of NEFA compared with prolonged sitting (-1.5 ± 0.2 mmol/L ⋅ h) (both P < 0.05). There was no significant effect on triglyceride iAUC. The effects on glucose (standing and walking) and insulin (walking only) persisted into the following day. CONCLUSIONS: Breaking up prolonged sitting with 5-min bouts of standing or walking at a self-perceived light intensity reduced postprandial glucose, insulin, and NEFA responses in women at high risk of type 2 diabetes. This simple, behavioral approach could inform future public health interventions aimed at improving the metabolic profile of postmenopausal, dysglycemic women."
+ },
+ {
+  "pmid": "26448856",
+  "title": "Effects of Breaking Sitting by Standing and Acute Exercise on Postprandial Oxidative Stress.",
+  "journal": "Asian J Sports Med",
+  "year": "2015",
+  "doi": "10.5812/asjsm.24902",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "BACKGROUND: Sedentary behavior, which includes sitting and TV viewing, has been identified as an independent risk factor for type 2 diabetes and cardiovascular disease. Breaking sedentary behavior improves metabolic health such as postprandial glycaemia and insulinemia. However, the mechanisms underlying this effect are unclear. OBJECTIVES: Here, we examined whether breaking sitting by standing and acute exercise reduces postprandial oxidative stress. PATIENT AND METHODS: Fifteen participants performed 3 trials (sitting, standing, and exercise), each lasting 2 days, in a randomised order. On day one of sitting trial, participants sat in a chair. For the standing trial, the participants stood 6 times, for a 45-minute period each time. For the exercise trial, the participants walked or ran at approximately 60% of age-predicted maximum heart rate for 30 minutes. On day two of each trial, participants rested and consumed the standardised breakfast and lunch. Blood samples were collected in the morning and afternoon on day one, and fasting and at 2, 4, and 6 hours postprandially on day two. RESULTS: The concentrations of serum derivatives of reactive oxygen metabolites (d-ROMs) measured at 4 hours (P = 0.064) and 6 hours (P = 0.071) tended to be higher than that in the fasting state in the sitting trial, but not standing and exercise trial (two-factor analysis of variance (ANOVA), trial × time interaction, P = 0.006). CONCLUSIONS: Our results indicate the importance of reducing sitting time for improving postprandial oxidative stress status."
+ },
+ {
+  "pmid": "26304972",
+  "title": "Peer Support for Diabetes Management in Primary Care and Community Settings in Anhui Province, China.",
+  "journal": "Ann Fam Med",
+  "year": "2015",
+  "doi": "10.1370/afm.1799",
+  "publication_types": [
+   "Evaluation Study",
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "PURPOSE: We evaluated a peer leader-support program (PLSP) for diabetes self-management in China in terms of acceptability and feasibility; implementation; perceived advantages; disadvantages and barriers; reach and recruitment; effectiveness in terms of diabetes knowledge and clinical impacts; adoption; and sustainability. METHODS: Within each of 3 cities in Anhui Province, 2 subcommunities were randomly assigned to usual care or PLSP. Peer leaders and staff of Community Health Service Centers (CHSCs) co-led biweekly educational meetings. Peer leaders also led biweekly discussion meetings, promoted regular care through the CHSCs, organized informal health promotion activities (eg, walking and tai chi groups), and provided informal individual support to participants through casual contact. RESULTS: Qualitative evaluations indicated acceptance of and positive responses to the program among patients, peer leaders, and CHSC staff. Implementation was successful in 2 of 3 subcommunities, the third failing for lack of staff resources. Reported advantages included peer support as a bridge between CHSCs and their patients. In 2 sites where the PLSP was implemented, analyses controlling for baseline differences and site showed significant benefits for PLSP relative to controls (P <0.05) for knowledge, self-efficacy, BMI, systolic blood pressure, diastolic blood pressure, and both fasting and 2-hour post-prandial blood glucose. The Anhui Provincial Health Bureau has extended the PLSP model to other communities and to cardiovascular disease prevention and management. CONCLUSION: The PLSP was well accepted, feasible given sufficient administrative and staff resources, effective for those who participated, and generalizable to other sites and health problems."
+ },
+ {
+  "pmid": "30603254",
+  "title": "Acute effect of fast walking on postprandial blood glucose control in type 2 diabetes.",
+  "journal": "Diabetol Int",
+  "year": "2016",
+  "doi": "10.1007/s13340-015-0217-z",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "PURPOSE: Several guidelines have recently recommended exercise for prevention and treatment of type 2 diabetes. However, determining the optimum exercise conditions, e.g., the intensity, amount, frequency, and type of exercise, is difficult, particularly by patients themselves. We have investigated the acute effect of fast walking on postprandial blood glucose levels among patients with type 2 diabetes. METHODS: Fourteen patients diagnosed with type 2 diabetes at least 1 year previously were eligible for inclusion in this study during educational hospitalization. Three walking programs, natural walking (walking at a natural speed), 10 % fast walking, and 20 % fast walking, were performed 1 h after lunch in a randomized sequence with a washout period of 1 day. Walking time was 30 min in all the programs. Primary outcome was determined by self-monitoring of blood glucose. Blood glucose levels were measured before walking, after walking for 15 min, and at the end of walking. Heart rate and systolic and diastolic pressure were also measured for safety reasons. RESULTS: All the participants completed the study with no adverse effects. Compared with natural walking, fast walking markedly improved postprandial glucose excursion in an intensity-dependent manner without any adverse effects. CONCLUSION: Fast walking acutely reduced postprandial blood glucose levels among patients with type 2 diabetes. Our method has major implications for the practice of diabetes education in clinical rehabilitation."
+ },
+ {
+  "pmid": "25975045",
+  "title": "Effect of transcutaneous electrical nerve stimulation at acupoints on patients with type 2 diabetes mellitus: a randomized controlled trial.",
+  "journal": "J Tradit Chin Med",
+  "year": "2015",
+  "doi": "10.1016/s0254-6272(15)30020-0",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "OBJECTIVE: To examine whether transcutaneous electric nerve stimulation at acupoints (Acu-TENS) improved the biochemical and physical indices of patients with type 2 diabetes mellitus (T2DM). METHODS: Ninety subjects with T2DM were divided randomly into a control group (n = 30), aerobic exercise group (n = 30), or Acu-TENS group (n = 30). In addition to conventional diabetes drug treatment, patients in the Acu-TENS group received acupoint stimulation, the aerobic exercise group engaged in walking exercises, and the control group was given sham electrical stimulation. All groups were treated for 30 min for each session and five times a week for 2 months. The indices of glycosylated hemoglobin, 2 h postprandial glucose, fasting serum insulin, triglyceride, total cholesterol, and body mass index were assessed at pre-treatment, post-treatment, and follow-up, which was 2 months after treatment. RESULTS: The indices of the control group were not changed (P > 0.05) at the three time points. At the pre-treatment measurement, there were significant differences (P > 0.05) in indices among the three groups. At post-treatment, each index of the two groups was lower than that of the control group (P < 0.05), and improved in comparison with the pre-treatment measurement (P < 0.05). In follow-up, each index of the aerobic exercise group and Acu-TENS group increased, but was still decreased compared with the pre-treatment value (P < 0.05), excluding body mass index. CONCLUSION: Acu-TENS could improve the state of patients with T2DM and be used as a therapy in clinical application."
+ },
+ {
+  "pmid": "25894262",
+  "title": "[Treatment of elderly diabetic patients].",
+  "journal": "Vnitr Lek",
+  "year": "2015",
+  "doi": "",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "Type 2 diabetes has become a pandemic disease over the past 50 years. Its incidence increases the most rapidly in the senior population, i.e. among people older than 65. In a number of countries 1/4 of the people with diabetes are now older than 65 years. Geriatrics now examines numerous differences regarding the senior patients, which often lead to somewhat different therapeutic procedures as compared to the treatment of other adult patients. This paper aims to show some different aspects of the treatment of an elderly patient with diabetes. The intensity of diabetes treatment in the elderly is mainly defined by the incidence of symptoms caused by diabetic decompensation which negatively affect quality of life and are likely to increase mortality. The treatment goals expressed by HbA1c, fasting and post-prandial glycemia, should be set individually based on age, initial HbA1c, present comorbidities and the level of frailty of an elderly patient. An effort to reduce weight regarding people at an older age is probably inappropriate and maybe even harmful, while physical activity reduces mortality and slows muscle catabolism at every age. Ideal is normal walking for 20-30 minutes a day. Except for \"very fit elders\" without renal insufficiency, the sulfonylurea treatment is unsuitable and perhaps even harmful. It significantly increases the incidence of different types of hypoglycemia and very likely overall mortality as well. The basis of diabetes treatment for the elderly is the effort to perform any regular exercise. In regard to medication treatment it is recommended to choose metformin or gliptin following the rule \"start low, go slow\", i.e. start with low medication doses and increase them at a slow pace. The main goal of the treatment is to maintain the good quality of life as long as possible, without symptoms associated with hyperglycemia with minimizing the risk of hypoglycemia development."
+ },
+ {
+  "pmid": "24980650",
+  "title": "A yoga intervention for type 2 diabetes risk reduction: a pilot randomized controlled trial.",
+  "journal": "BMC Complement Altern Med",
+  "year": "2014",
+  "doi": "10.1186/1472-6882-14-212",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "abstract": "BACKGROUND: Type 2 diabetes is a major health problem in many countries including India. Yoga may be an effective type 2 diabetes prevention strategy in India, particularly given its cultural familiarity. METHODS: This was a parallel, randomized controlled pilot study to collect feasibility and preliminary efficacy data on yoga for diabetes risk factors among people at high risk of diabetes. Primary outcomes included: changes in BMI, waist circumference, fasting blood glucose, postprandial blood glucose, insulin, insulin resistance, blood pressure, and cholesterol. We also looked at measures of psychological well-being including changes in depression, anxiety, positive and negative affect and perceived stress. Forty-one participants with elevated fasting blood glucose in Bangalore, India were randomized to either yoga (n = 21) or a walking control (n = 20). Participants were asked to either attend yoga classes or complete monitored walking 3-6 days per week for eight weeks. Randomization and allocation was performed using computer-generated random numbers and group assignments delivered in sealed, opaque envelopes generated by off-site study staff. Data were analyzed based on intention to treat. RESULTS: This study was feasible in terms of recruitment, retention and adherence. In addition, yoga participants had significantly greater reductions in weight, waist circumference and BMI versus control (weight -0.8 ± 2.1 vs. 1.4 ± 3.6, p = 0.02; waist circumference -4.2 ± 4.8 vs. 0.7 ± 4.2, p < 0.01; BMI -0.2 ± 0.8 vs. 0.6 ± 1.6, p = 0.05). There were no between group differences in fasting blood glucose, postprandial blood glucose, insulin resistance or any other factors related to diabetes risk or psychological well-being. There were significant reductions in systolic and diastolic blood pressure, total cholesterol, anxiety, depression, negative affect and perceived stress in both the yoga intervention and walking control over the course of the study. CONCLUSION: Among Indians with elevated fasting blood glucose, we found that participation in an 8-week yoga intervention was feasible and resulted in greater weight loss and reduction in waist circumference when compared to a walking control. Yoga offers a promising lifestyle intervention for decreasing weight-related type 2 diabetes risk factors and potentially increasing psychological well-being. TRIAL REGISTRATION: ClinicalTrials.gov Identified NCT00090506."
+ },
+ {
+  "pmid": "24905068",
+  "title": "The acute effects of interval- Vs continuous-walking exercise on glycemic control in subjects with type 2 diabetes: a crossover, controlled study.",
+  "journal": "J Clin Endocrinol Metab",
+  "year": "2014",
+  "doi": "10.1210/jc.2014-1837",
+  "publication_types": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "CONTEXT: Glycemic control improves with physical activity, but the optimal exercise mode is unknown. OBJECTIVE: The objective of the study was to determine whether interval-based exercise improves postprandial glucose tolerance and free-living glycemia more than oxygen consumption- and time duration-matched continuous exercise. DESIGN: This was a crossover, controlled study with trials performed in randomized order. SETTING: The study was conducted in hospitalized and ambulatory care. PATIENTS: PATIENTS diagnosed with type 2 diabetes mellitus (n=10, no withdrawals) participated in the study. INTERVENTIONS: Subjects performed three 1-hour interventions: 1) interval walking (IW; repeated cycles of 3 min of slow and fast walking); 2) continuous walking (CW); and 3) control (CON). Oxygen consumption (VO2) was measured continuously to match mean VO2 between exercise sessions (∼75% VO2peak). MAIN OUTCOME MEASURES: A mixed-meal tolerance test (MMTT; 450 kcal, 55% carbohydrate) with stable glucose isotopic tracers was provided after each intervention, and glucose kinetics were measured during the following 4 hours. Free-living glycemic control was assessed for approximately 32 hours after the MMTT using continuous glucose monitoring. RESULTS: VO2 was well matched between the exercise interventions. IW decreased the mean and maximal incremental plasma glucose during the MMTT when compared with the CON (mean 1.2 ± 0.4 vs 2.0 ± 0.5 mmol/L, P < .001; maximal 3.7 ± 0.6 vs 4.6 ± 0.7 mmol/L, P = .005) and mean when compared with CW (1.7 ± 0.4 mmol/L, P = .02). No differences in the mean or maximal incremental plasma glucose values were seen between the CW and CON. The metabolic clearance rate of glucose during the MMTT was increased in the IW compared with CW (P = .049) and CON (P < .001). Continuous glucose monitoring mean glucose was reduced in IW compared with CW for the rest of the intervention day (8.2 ± 0.4 vs 9.3 ± 0.7 mmol/L, P = .03), whereas no differences were found between IW and CW the following day. CONCLUSIONS: One interval-based exercise session improves glycemic control in type 2 diabetes mellitus subjects when compared with an oxygen consumption- and time duration-matched continuous exercise session."
+ },
+ {
+  "pmid": "24817675",
+  "title": "'Exercise snacks' before meals: a novel strategy to improve glycaemic control in individuals with insulin resistance.",
+  "journal": "Diabetologia",
+  "year": "2014",
+  "doi": "10.1007/s00125-014-3244-6",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "AIMS/HYPOTHESIS: The aim of this study was to investigate whether small doses of intense exercise before each main meal ('exercise snacks') would result in better blood glucose control than a single bout of prolonged, continuous, moderate-intensity exercise in individuals with insulin resistance. METHODS: Nine individuals completed three exercise interventions in randomised order. Measures were recorded across 3 days with exercise performed on the middle day, as either: (1) traditional continuous exercise (CONT), comprising 30 min moderate-intensity (60% of maximal heart rate [HRmax]) incline walking before dinner; (2) exercise snacking (ES), consisting of 6 × 1 min intense (90% HRmax) incline walking intervals 30 min before each meal; or (3) composite exercise snacking (CES), encompassing 6 × 1 min intervals alternating between walking and resistance-based exercise, 30 min before meals. Meal timing and composition were controlled within participants for exercise interventions. RESULTS: ES attenuated mean 3 h postprandial glucose concentration following breakfast (by 1.4 ± 1.5 mmol/l, p = 0.02) but not lunch (0.4 ± 1.0 mmol/l, p = 0.22), and was more effective than CONT following dinner (0.7 ± 1.5 mmol/l below CONT; p = 0.04). ES also reduced 24 h mean glucose concentration by 0.7 ± 0.6 mmol/l (p = 0.01) and this reduction persisted for the subsequent 24 h (lower by 0.6 ± 0.4 mmol/l vs CONT, relative to their baselines; p = 0.01). CES was just as effective as ES (p > 0.05 for all glycaemic variables) at improving glycaemic control. CONCLUSIONS/INTERPRETATION: Dosing exercise as brief, intense 'exercise snacks' before main meals is a time-efficient and effective approach to improve glycaemic control in individuals with insulin resistance."
+ },
+ {
+  "pmid": "24508328",
+  "title": "Exercise effects on postprandial glycemia, mood, and sympathovagal balance in type 2 diabetes.",
+  "journal": "J Am Med Dir Assoc",
+  "year": "2014",
+  "doi": "10.1016/j.jamda.2013.11.026",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "OBJECTIVES: To compare the impact of walking with a recreational activity on postprandial glycemia, heart rate variability, and mood state following the dinner meal. DESIGN: Participants with type 2 diabetes (T2D) participated in 3 trials on different days in random order after ingestion of a standardized dinner meal (300 ± 6 kcals). SETTING: University clinical testing laboratory. PARTICIPANTS: Twelve participants (9 female, 3 male; 58.7 ± 2.4 years) with uncomplicated T2D not taking insulin or beta-blocker medications. INTERVENTION: Thirty minutes of self-paced walking on a treadmill (TM), 30 minutes of table tennis played continuously against the iPong robot (TT), and 30 minutes of rest (CON) undertaken 30 minutes after the start of ingestion of the same dinner meal on three occasions within a week. MEASUREMENTS: Blood glucose was measured at 30-minute intervals through 180 minutes starting immediately prior to the dinner meal. Profile of Mood States was completed before and immediately following exercise or rest. Sympathovagal balance (heart rate variability) was measured prior to eating and 30 minutes after trial completion. RESULTS: Compared with TT or CON, TM resulted in significantly lower postprandial blood glucose (P < .05), as well as a greater quantity of physical activity than TT (+72%) or rest (+91%; P < .01). Mean heart rate during TM was significantly greater than during TT (+25.9 beats per minute; P < .01). However, neither mood state nor HRV were significantly different among trials. CONCLUSIONS: Thirty minutes of self-paced walking following the dinner meal may be more effective at lowering postprandial glycemia in T2D than a similar duration of table tennis played continuously against a robot."
+ },
+ {
+  "pmid": "27820154",
+  "title": "The effectiveness of physical leisure time activities on glycaemic control in adult patients with diabetes type 2: A Systematic Review.",
+  "journal": "JBI Libr Syst Rev",
+  "year": "2012",
+  "doi": "10.11124/jbisrir-2012-251",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "REVIEW QUESTION/OBJECTIVE: The objective of this systematic review is to synthesise the best available evidence on the effectiveness of physical leisure time activities on glycaemic control in adult patients with diabetes type 2.The specific review question is:What is the effectiveness of physical leisure time activities on glycaemic control in patients with diabetes type 2? BACKGROUND: Type 2 diabetes results from the body's ineffective use of insulin. Diabetes is a group of diseases marked by high levels of blood glucose resulting from defects in insulin production, insulin action, or both.Type 2 diabetes was previously called non-insulin-dependent diabetes mellitus (NIDDM) or adult-onset diabetes. According to 2011 National Diabetes Fact Sheet, diabetes affected 25.8 million people of all ages of United States population during 2005-2008, include 18.8 million diagnosed people and seven million undiagnosed people. Among United States residents ages 65 years and older, 10.9 million, or 26.9 percent, had diabetes in 2010. Recent World Health Organization (WHO) calculations indicate diabetes kills more than one million people annually, almost 80% of which occur in low- and middle-income countries. Almost half of diabetes deaths occur in people aged under 70 years; 55% of diabetes deaths are in women. WHO projects that diabetes deaths will double between 2005 and 2030.Type 2 diabetes is associated with older age, obesity, family history of diabetes, history of gestational diabetes, impaired glucose metabolism, physical inactivity, and race. It is a common outcome of uncontrolled blood sugar and over time leads to serious complications including hypertension, blindness, kidney damage, lower-limb amputations, heart disease, and stroke. Good glycaemic control is a major goal in the treatment of type 2 diabetes mellitus to prevent and delay those severe long-term complications. Physical activity is considered to be a substantial part of the treatment of type 2 diabetes mellitus, as well as diet and medication. Physical activity is a common physiological stressor that causes perturbation to glucose homeostasis and energy needs.Several studies have reported the effects of physical activity on improving insulin sensitivity, cardio-respiratory fitness, glycaemic control, and psychosocial well-being. The American Diabetes Association suggests that people with type 2 diabetes spend at least 150 minutes a week on moderate-intensity physical activity (50-70% of maximum heart rate), or at least 90 minutes a week on vigorous physical activity (>70% of maximum heart rate). Recent studies also indicate that moderate-intensity aerobic physical activity could help type 2 diabetes patients to maintain ideal glycaemic control. Boule et al found physical activity training could reduce haemoglobin A1c (HbA1c) (control group vs. exercise group: 8.31% vs. 7.65%) by 0.66%. This is close to the effect of intense glucose-lowering pharmacological treatment found in the United Kingdom Prospective Diabetes Study. A 1% absolute decrease in the HbA1c value is associated with a 15% to 20% decrease in major cardiovascular events and a 37% reduction in microvascular complications.According to Zhao, Ford, Chaoyang's report (2011), only 25-42% of older adults with diabetes mellitus met recommendations for total physical activity based on the 2007 American Diabetes Association and 2008 Department of Health and Human Services guidelines. Various barriers to regular physical activity had been described, such as health problems, lack of time or energy, no exercise partner, lack of family support, and motivation and working time. An active lifestyle does not require complex exercise programmes. Instead, regular daily physical activity is believed to enable individuals to reduce the risk of chronic diseases and may enhance their quality of life. Recently, it has been thought that, instead of structured physical activity, lifestyle physical activity is a better alternative for diabetes patients. Moderate or vigorous lifestyle or leisure time physical activities included jogging, walking, gardening, tai chi chuan, and qigong (an ancient Chinese breathing exercise that combines aerobics, isometric and isotonic movements and meditation). According to data from recent studies, moderate physical leisure time activities for at least 60 minutes every week can effectively improve glycaemic control in patients with diabetes type 2.Those measure indicators of glycaemic control including glycated hemoglobin A1c (HbA1c), fasting plasma glucose (FPG), and postprandial plasma glucose (PPG) were used to assess glycaemic control in diabetic patients. HbA1c value reflects the mean plasma glucose concentration over two to three months. Fasting plasma glucose (FPG) and postprandial plasma glucose (PPG) reflect short-term plasma glucose change. Glycated haemoglobin is a form ofhaemoglobin that is measured primarily to identify the averageplasmaglucoseconcentration over prolonged periods of time. The fasting plasma glucose test measures fasting blood sugar levels and the postprandial plasma glucose test is often used to test the effectiveness of the body's carbohydrate metabolism and the ability to produce insulin. In 2010, Psaltopoulou et al gathered current information from meta-analyses on dietary and lifestyle practices concerning reduction of risk to develop type 2 diabetes. In 2009, Thomas et al completed a systematic review in which fourteen randomised controlled trials involving a total of 377 participants comparing exercise against no exercise in type 2 diabetes were identified. Trials ranged from eight weeks to twelve months duration. Compared with the control, the exercise intervention significantly improved glycaemic control as indicated by a decrease in glycated haemoglobin levels of 0.6%. This systematic review will differ from these two previously published reviews in that it aims to explore the effectiveness of different kinds of moderate or vigorous physical leisure time activities in improving glycaemic control in patients with diabetes type 2. A search of MEDLINE, DARE database, CINAHL, the Cochrane Library of Systematic Reviews and Joanna Briggs Institute Library of Systematic Reviews found no existing reviews or review underway on this topic."
+ },
+ {
+  "pmid": "19560716",
+  "title": "Postprandial walking is better for lowering the glycemic effect of dinner than pre-dinner exercise in type 2 diabetic individuals.",
+  "journal": "J Am Med Dir Assoc",
+  "year": "2009",
+  "doi": "10.1016/j.jamda.2009.03.015",
+  "publication_types": [
+   "Journal Article"
+  ],
+  "abstract": "OBJECTIVES: In prior studies of exercise done before or after breakfast and lunch, postprandial activity generally reduces glycemia more than pre-meal. This study sought to examine the effects of exercise before or after an evening meal. DESIGN: Examined the differing effects of a single bout of pre- or postprandial moderate exercise or no exercise on the glycemic response to an evening (dinner) meal in individuals with type 2 diabetes. SETTING: Community-dwelling participants tested at a research university in Virginia. PARTICIPANTS: Twelve men and women subjects (mean age of 61.4+/-2.7 years) with type 2 diabetes treated with diet and/or oral medications. INTERVENTION: Three trials conducted on separate days consisting of a rest day when subjects consumed a standardized dinner with a moderate glycemic effect and 2 exercise days when they undertook 20 minutes of self-paced treadmill walking immediately before or 15 to 20 minutes after eating. MEASUREMENTS: Blood samples taken every 30 minutes over a 4-hour period and later assayed for plasma glucose; from these data both absolute and relative changes in glucose levels were determined, as well as the total glucose area under the curve (AUC) of the 4-hour testing period. Initial samples were additionally assayed for glycated hemoglobin and lipid levels. RESULTS: Twenty minutes of self-paced walking done shortly after meal consumption resulted in lower plasma glucose levels at the end of exercise compared to values at the same time point when subjects had walked pre-dinner. Total glucose AUC over 4-hours was not significantly different among trials. CONCLUSION: Postprandial walking may be more effective at lowering the glycemic impact of the evening meal in individuals with type 2 diabetes compared with pre-meal or no exercise and may be an effective means to blunt postprandial glycemic excursions."
+ },
+ {
+  "pmid": "17092507",
+  "title": "Effect of prior moderate exercise on postprandial metabolism in men with type 2 diabetes: heterogeneity of responses.",
+  "journal": "Atherosclerosis",
+  "year": "2007",
+  "doi": "10.1016/j.atherosclerosis.2006.10.007",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "UNLABELLED: Prior moderate exercise has been shown consistently to reduce postprandial triglyceride (TG) concentrations in non-diabetic adults, but its effects in men with type 2 diabetes are not known. This study aimed to determine the effect of moderate exercise on postprandial metabolism in men with type 2 diabetes. Ten middle-aged men with type 2 diabetes underwent two oral fat tolerance tests (blood taken fasting and for 8 h after a meal containing 80 g fat, 70 g carbohydrate) in random order. On the afternoon before one test, participants performed a 90-min treadmill walk (Exercise); no exercise was performed before the CONTROL test. Exercise significantly reduced fasting glucose ( CONTROL: 9.08+/-0.75 mmol l(-1), Exercise: 8.40+/-0.72 mmol l(-1), p=0.033) and insulin ( CONTROL: 8.01+/-0.98 microU ml(-1), Exercise: 6.81+/-0.93 microU ml(-1), p=0.046) and increased fasting 3-hydroxybutyrate ( CONTROL: 87.1+/-19.2 micromol l(-1), Exercise: 134.3+/-28.4 micromol l(-1), p=0.011); reduced postprandial insulin by 11.0% (p=0.04) and increased postprandial 3-hydroxybutyrate by 31.8% (p=0.03); but did not significantly change fasting or postprandial triglyceride or NEFA concentrations. However, the exercise-induced change in postprandial triglyceride concentration ranged from -32.3 to +28.3% and the exercise-induced change in fasting 3-hydroxybutyrate concentration (a marker of hepatic fatty acid oxidation) was highly correlated with the exercise-induced changes in fasting and postprandial triglyceride (r=0.68, p=0.03 for both). Thus, inter-individual variation in propensity to increase hepatic fatty acid oxidation following exercise may account for the considerable heterogeneity in triglyceride responses to moderate exercise observed in men with type 2 diabetes."
+ },
+ {
+  "pmid": "10459560",
+  "title": "Effect of exercise on postprandial insulin responses in Mexican American and non-Hispanic women.",
+  "journal": "Metabolism",
+  "year": "1999",
+  "doi": "10.1016/s0026-0495(99)90192-0",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "abstract": "Postprandial insulin responses (integrated area under the curve) to an oral glucose load after a period of aerobic exercise and no exercise (control) were compared in sedentary normoglycemic Mexican American and non-Hispanic women pair-matched (n = 9) on total body fat mass (21.8 +/- 3.5 kg). The age (27.4 +/- 3.0 years), body mass index (BMI) (23.6 +/- 1.4 kg/m2), waist to hip ratio (WHR) (0.85 +/- .02), waist circumference (83.5 +/- 4.5 cm), lean mass (36.2 +/- 1.5 kg), and maximal O2 consumption ([VO2 max] 32.9 +/- 1.6 mL x kg(-1) x min(-1)) were similar, although the centrality index (subscapular/triceps skinfolds) was significantly greater in Mexican Americans (0.88 +/- 0.06 v 0.70 +/- 0.05, P < .01). Exercise (treadmill walking for 50 minutes at 70% VO2 max) and control trials were performed 4 weeks apart and 5 to 12 days after the onset of menstruation. A 75-g oral glucose load was administered 15 hours after the completion of each trial, with the subjects 12 hours postprandial. Blood samples were drawn prior to glucose ingestion (fasting, 0 minutes) and at minutes 15, 30, 60, 90, 120, and 150 postingestion. The postprandial insulin response was calculated using a trapezoidal method. In Mexican Americans, significant (P < .02) reductions in the postprandial insulin response (exercise v control, 6.5 +/- 1.0 v 8.5 +/- 1.4 pmol/L x min x 10(4)) and fasting insulin (exercise v control, 77.4 +/- 7.0 v 88.5 +/- 10.3 pmol/L) occurred after exercise compared with the control condition. In non-Hispanics, neither the postprandial insulin response (exercise v control, 7.2 +/- 1.0 v 6.2 +/- 0.9 pmol/L x min x 10(4)) nor fasting insulin (exercise v control, 77.0 +/- 8.2 v 82.9 +/- 8.9 pmol/L) were significantly different between trials. The postprandial insulin response in the control trial was significantly correlated with the change in the insulin response (control minus exercise) in the 18 women (r = .56, P = .01). No trial or group differences were found for postprandial glucose and C-peptide responses. Mexican American women have a high risk of developing type 2 diabetes, and aerobic exercise may be valuable in the prevention or delay of onset of diabetes by reducing peripheral insulin resistance."
+ },
+ {
+  "pmid": "2653748",
+  "title": "Effect of life-style activity of varying duration on glycemic control in type II diabetic women.",
+  "journal": "Diabetes Care",
+  "year": "1989",
+  "doi": "10.2337/diacare.12.1.34",
+  "publication_types": [
+   "Journal Article",
+   "Research Support, U.S. Gov't, P.H.S."
+  ],
+  "abstract": "Life-style activities such as walking are often recommended for patients with type II (non-insulin-dependent) diabetes. Because many of these patients are overweight and sedentary, such low-intensity activity would appear most appropriate, especially during initial intervention. However, there has been little research on the effects of low-intensity life-style activity on glycemic control. This study examined the effects of varying the duration (0, 20, or 40 min) of low-intensity exercise (50-55% of age-predicted max heart rate) on glycemic responses during exercise and a subsequent meal in type II diabetic patients. Glycemic response to exercise was significantly related to the duration of activity; 20 min of activity decreased blood glucose (BG) by 6 mg/dl, whereas 40 min decreased BG by 16 mg/dl. The effect of exercise on glucose was maintained over a 30-min rest period but disappeared after a meal was consumed. Insulin and the insulin-to-glucose ratio were not affected by the length of activity. These data suggest that life-style activity of long duration (20-40 min) produces a significant, but modest, decrease in glucose levels in type II diabetic women."
+ }
+]

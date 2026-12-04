@@ -1,0 +1,1 @@
+number checker exit code=0
