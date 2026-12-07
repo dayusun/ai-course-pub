@@ -93,6 +93,32 @@ jobs:
             fi
           done
 
+      - name: Print each week deck to PDF
+        # Reveal.js's ?print-pdf view, printed by the runner's Chrome: one
+        # page per slide, fragments shown. Non-fatal, so a print failure never
+        # blocks the deploy; the landing page links only the PDFs that exist.
+        continue-on-error: true
+        run: |
+          set -uo pipefail
+          python3 -m http.server 8000 --directory _site --bind 127.0.0.1 &
+          server=$!
+          sleep 2
+          for dir in _site/slides/week-*/; do
+            week=$(basename "$dir")
+            timeout 300 google-chrome --headless --disable-gpu --no-sandbox \
+              --no-pdf-header-footer --run-all-compositor-stages-before-draw \
+              --virtual-time-budget=30000 \
+              --print-to-pdf="$dir$week.pdf" \
+              "http://127.0.0.1:8000/slides/$week/$week.html?print-pdf" \
+              || echo "::warning::PDF print failed for $week"
+            # A blank print is about 1 KB; drop it rather than publish it.
+            if [ -f "$dir$week.pdf" ] && [ "$(stat -c %s "$dir$week.pdf")" -lt 50000 ]; then
+              echo "::warning::$week.pdf looks empty; not publishing it"
+              rm -f "$dir$week.pdf"
+            fi
+          done
+          kill "$server"
+
       - name: Build the landing page
         run: |
           set -euo pipefail
@@ -123,6 +149,10 @@ jobs:
                 border-left:4px solid var(--line); border-radius:0 8px 8px 0;
                 color:var(--deep); text-decoration:none; font-weight:600; }
             a:hover { border-left-color:var(--crimson); }
+            li.deck { display:flex; gap:.45rem; }
+            li.deck a:first-child { flex:1; }
+            a.pdf { border-left-color:transparent; border-radius:8px;
+                    color:var(--crimson); font-weight:600; }
             a.inline { display:inline; padding:0; background:none; border:0;
                        border-radius:0; color:var(--crimson); font-weight:600;
                        text-decoration:underline; text-underline-offset:2px; }
@@ -141,7 +171,11 @@ jobs:
               for dir in _site/slides/week-*/; do
                 week=$(basename "$dir")
                 label="Week $((10#${week#week-}))"
-                echo "<li><a href=\"slides/$week/$week.html\">$label</a></li>"
+                if [ -f "$dir$week.pdf" ]; then
+                  echo "<li class=\"deck\"><a href=\"slides/$week/$week.html\">$label</a><a class=\"pdf\" href=\"slides/$week/$week.pdf\">PDF</a></li>"
+                else
+                  echo "<li><a href=\"slides/$week/$week.html\">$label</a></li>"
+                fi
               done
               if [ -f _site/slides/setup/setup.html ]; then
                 echo '<li><a href="slides/setup/setup.html">Cloud setup: NRP and Jetstream2</a></li>'
