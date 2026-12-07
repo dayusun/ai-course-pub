@@ -105,13 +105,18 @@ jobs:
           sleep 2
           for dir in _site/slides/week-*/; do
             week=$(basename "$dir")
-            timeout 300 google-chrome --headless --disable-gpu --no-sandbox \
-              --no-pdf-header-footer --run-all-compositor-stages-before-draw \
-              --virtual-time-budget=30000 \
-              --print-to-pdf="$dir$week.pdf" \
-              "http://127.0.0.1:8000/slides/$week/$week.html?print-pdf" \
-              || echo "::warning::PDF print failed for $week"
-            # A blank print is about 1 KB; drop it rather than publish it.
+            # The first launch on a fresh runner can print a blank page
+            # (about 1 KB), so try twice.
+            for attempt in 1 2; do
+              timeout 300 google-chrome --headless --disable-gpu --no-sandbox \
+                --no-pdf-header-footer --run-all-compositor-stages-before-draw \
+                --virtual-time-budget=30000 \
+                --print-to-pdf="$dir$week.pdf" \
+                "http://127.0.0.1:8000/slides/$week/$week.html?print-pdf" \
+                || echo "::warning::PDF print failed for $week (attempt $attempt)"
+              [ -f "$dir$week.pdf" ] && [ "$(stat -c %s "$dir$week.pdf")" -ge 50000 ] && break
+            done
+            # Still blank after two tries: drop it rather than publish it.
             if [ -f "$dir$week.pdf" ] && [ "$(stat -c %s "$dir$week.pdf")" -lt 50000 ]; then
               echo "::warning::$week.pdf looks empty; not publishing it"
               rm -f "$dir$week.pdf"
